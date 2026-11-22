@@ -450,6 +450,7 @@
           ]
         ],
         "related": [
+          "icra",
           "fintech"
         ]
       },
@@ -521,7 +522,8 @@
       "sovereign-debt": "Dette souveraine et énergie",
       "political-economy": "Économie politique",
       "sermaye-piyasasi": "Marchés de capitaux",
-      "bankacilik": "Droit bancaire"
+      "bankacilik": "Droit bancaire",
+      "icra": "Droit de l'exécution et des faillites"
     },
     "readMore": "Lire la suite",
     "back": "Retour à tous les articles",
@@ -534,6 +536,10 @@
       }
     ],
     "posts": {
+      "hgs-ihlalli-gecis-borclari-ve-icra-takipleri-6001-m30": {
+        "title": "Dettes de péage HGS et procédures d'exécution : l'article 30 de la loi n° 6001 et la portée juridique de l'annonce du 20 novembre 2026",
+        "summary": "Rédigé en turc, l'article analyse les poursuites engagées pour péages impayés en Turquie : la différence de régime entre les routes exploitées par l'État et les routes concédées au titre de l'article 30 de la loi n° 6001, la nature juridique de la pénalité égale à quatre fois le péage, le poids des frais d'exécution sur les petites créances et les raisons pour lesquelles l'annonce ministérielle du 20 novembre 2026 ne suspend pas le délai d'opposition de sept jours."
+      },
       "anthropic-halka-arzi-ve-turkiyede-yerlesik-yatirimci": {
         "title": "L'introduction en bourse d'Anthropic et l'investisseur résidant en Turquie : le cadre juridique de l'accès aux actions étrangères",
         "summary": "Les actions d'Anthropic sont cotées au Nasdaq depuis le 19 novembre 2026, mais elles n'ont pas fait l'objet d'une offre au public en Turquie. L'article examine l'accès de l'investisseur résidant en Turquie à ces actions sur le marché secondaire au regard du décret n° 32 et du communiqué III-37.1, la décision de principe i-SPK.37.9 du Conseil des marchés de capitaux, la structure de conservation et l'indemnisation des investisseurs, le pouvoir de vote des actions de catégorie A ainsi que les conséquences en matière d'impôt sur le revenu et de droits de succession américains."

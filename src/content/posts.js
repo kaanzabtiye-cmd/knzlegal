@@ -3,6 +3,108 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "hgs-ihlalli-gecis-borclari-ve-icra-takipleri-6001-m30",
+    date: "2026-11-22",
+    category: "icra",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Kasım 2026'da otoyol ve köprü geçiş ücretleri, tutarlarıyla orantısız büyüklükte bir tartışmanın konusu olmuştur. Basına yansıyan örneklerde 54,50 TL'lik bir geçiş için 2.157 TL, 210 TL'lik bir geçiş için 4.200 TL ödendiği ileri sürülmüş; birçok araç sahibi borçtan ilk kez icra dairesinden gelen ödeme emriyle haberdar olduğunu belirtmiştir. Şikayetvar verilerine dayanan haberlere göre Ekim 2026'da Karayolları Genel Müdürlüğüne (KGM) yönelik şikâyetler yüzde 311, Hızlı Geçiş Sistemine (HGS) ilişkin şikâyetler yüzde 24 artmıştır. Ulaştırma ve Altyapı Bakanı 20 Kasım 2026'da, özel otoyol şirketlerinin yürüttüğü avukatlık ve icra uygulamalarının durdurulacağını, mevzuat çalışması tamamlanana kadar da vatandaşlara yönelik icra takibi uygulanmayacağını açıklamıştır.
+
+Kamuoyundaki tartışma dört kat cezanın ölçülü olup olmadığı sorusunda yoğunlaşmıştır. Bu yazıda sorun iki başka noktadan ele alınmaktadır. Birincisi, "HGS cezası" diye anılan şey hukuken tek bir kurum değildir: geçilen yolu KGM'nin mi yoksa bir işletici şirketin mi işlettiğine göre alacağın niteliği, tahsil usulü ve başvuru yolu baştan sona değişir. İkincisi, 20 Kasım açıklaması derdest icra dosyalarındaki kanuni süreleri kendiliğinden durdurmamaktadır; ödeme emri tebliğ edilmiş bir araç sahibi bakımından yedi günlük itiraz süresi işlemeye devam eder.
+
+> Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz. Değerlendirme 22 Kasım 2026 itibarıyla yürürlükteki mevzuata ve basına yansıyan bilgilere dayanmaktadır. Basında yer alan borç tutarları ilgililerin beyanıdır ve dosya içerikleri kamuya açık değildir. Açıklanan kararların hukuki altyapısını oluşturacak bir metin bu tarih itibarıyla yayımlanmamıştır.
+
+## 2. İki Ayrı Rejim: KGM Yolları ve İşletici Şirket Yolları
+
+Dayanak hüküm, 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun'un 30. maddesidir. Madde, geçiş ücretini ödemeden geçen araç sahibini iki ayrı fıkrada düzenler.
+
+KGM'nin kendi işlettiği otoyol ve köprülerde birinci fıkra uygulanır. Yaptırım, geçiş ücretinin dört katı tutarında bir idari para cezasıdır. Cezayı KGM verir, ödenmeyen tutar 6183 sayılı Kanun'a göre vergi dairesince tahsil edilir ve cezaya karşı tebliğden itibaren on beş gün içinde sulh ceza hâkimliğine başvurulur (5326 sayılı Kabahatler Kanunu m.27).
+
+Yap-işlet-devret modeliyle yapılan veya işletme hakkı devredilen yollarda beşinci fıkra uygulanır. Osmangazi Köprüsü, Yavuz Sultan Selim Köprüsü, Kuzey Marmara Otoyolu ve Avrasya Tüneli bu grubun bilinen örnekleridir. Bu yollarda geçiş ücreti ile dört katı tutarındaki ceza, Kanun'un ifadesiyle genel hükümlere göre tahsil edilir. Bunun uygulamadaki karşılığı, işletici şirketin 2004 sayılı İcra ve İflas Kanunu (İİK) uyarınca başlattığı ilamsız icra takibi ve itiraz hâlinde hukuk mahkemesinde açtığı davadır. Kasım 2026'da tartışılan icra dosyaları bu ikinci gruba aittir; Bakanlık açıklamasının muhatabı da özel otoyol şirketleridir.
+
+Süreler bakımından iki rejim 2022'den beri aynı kademeyi izler. Geçişi izleyen on beş gün içinde ücretini ödeyen araç sahibine ceza uygulanmaz (m.30/7). On altıncı gün ile kırk beşinci gün arasında ödeme yapılırsa ücretle birlikte yalnızca bir kat ceza alınır. Dört kat ceza kırk beşinci günden sonra gündeme gelir. Bu kademeyi getiren 7417 sayılı Kanun, işletici şirketler bakımından bir koşul daha eklemiştir: dört kat ceza istenmeden en az on beş gün önce araç sahibine kısa mesaj, e-posta, ihbarname veya e-Devlet bildirimi gibi yollardan biriyle bilgi verilmelidir. Bildirim, ücret toplama sisteminde kayıtlı iletişim bilgilerine göre yapılır; HGS hesabındaki telefon numarasının veya adresin güncel olmaması bu nedenle araç sahibinin aleyhine sonuç doğurabilir.
+
+Yaptırımın oranı zaman içinde hafiflemiştir. 2018'e kadar ceza geçiş ücretinin on katıydı. O yıl 7144 sayılı Kanun'la dört kata indirilmiş, 2022'de yukarıdaki kademeli yapı kabul edilmiştir. Hazırlandığı açıklanan düzenleme, 2018'den bu yana aynı maddeye yapılacak üçüncü müdahale olacaktır.
+
+## 3. Şirketin Alacağının Hukuki Niteliği
+
+Kanun beşinci fıkrada da "ceza" sözcüğünü kullanır. Buna karşılık Anayasa Mahkemesi, on kat cezanın yürürlükte olduğu dönemde verdiği 18 Ocak 2018 tarihli kararında (E.2017/166, K.2018/8) işletici şirketin tahsil ettiği tutarı klasik anlamda bir idari para cezası saymamıştır. Mahkemeye göre tutar geçiş ücretine bağlıdır, işletme gelirini etkiler, süreci baştan sona şirket yürütür ve idare sürece karışmaz; ortada idari yaptırımdan çok özel hukuka yakın, kendine özgü bir yaptırım vardır. Karar oy çokluğuyla alınmıştır. Karşı oy kullanan iki üye tutarın idari para cezası olduğunu, ceza verme yetkisinin bir özel hukuk tüzel kişisine bırakılmasının Anayasa m.128 ile bağdaşmadığını savunmuştur.
+
+Bu nitelendirmenin araç sahibi bakımından sonuçları ağırdır. Şirketin talebi bir idari işlem olmadığından Kabahatler Kanunu'ndaki başvuru yolu işlemez; uyuşmazlık icra dairesinde ve hukuk mahkemesinde çözülür. İdari para cezalarına özgü güvenceler, başta cezanın bir idari yaptırım kararıyla tebliğ edilmesi ve bu karara karşı sulh ceza hâkimliğine başvurulabilmesi olmak üzere, burada uygulanmaz. Yargıtay 3. Hukuk Dairesi de 2022 tarihli kararlarında tutarın kanundan doğduğunu vurgulamış; 2022 değişikliğinden önceki bir geçişte araç sahibine bildirim yapılmamış olmasını şirketin talebine engel saymamıştır (28.11.2022, E.2022/7451, K.2022/8964).
+
+5 Temmuz 2022'den sonraki geçişlerde tablo farklıdır. On beş gün önceden bildirim artık kanun metninin parçasıdır ve bildirimin yapıldığını ispat yükü, bundan hak çıkaran şirkete düşer. Bildirim hiç yapılmamışsa veya ispat edilemiyorsa dört kat tutarın istenip istenemeyeceği konusunda, erişilebilen Yargıtay kararları arasında soruyu doğrudan çözen bir karara rastlanmamıştır. "Borcu ilk kez icradan öğrendim" şikâyetinin hukuki karşılığı bu sorudur.
+
+## 4. Küçük Bir Borç Nasıl Büyür?
+
+Tek bir geçiş üzerinden hesap yapıldığında kanuni tavan bellidir: 54,50 TL'lik bir geçişte ücret ile dört kat cezanın toplamı 272,50 TL eder. Basında anılan tutarlarla bu rakam arasındaki fark cezadan değil, takibin kendisinden doğar. İcra dosyasında asıl alacağa işlemiş faiz, başvurma harcı, peşin harç, tebligat gideri, tahsil harcı ve alacaklı vekili lehine vekâlet ücreti eklenir.
+
+Bu kalemlerin bir bölümü alacağın büyüklüğünden bağımsızdır. Başvurma harcı ve tebligat gideri maktudur; birkaç yüz liralık bir alacak için de birkaç yüz bin liralık bir alacak için de aynı tutarda ödenir. Küçük alacaklarda toplamı büyüten asıl unsur budur. Geçişlerin ayrı ayrı takibe konulması hâlinde maktu giderler geçiş sayısı kadar çoğalır.
+
+Vekâlet ücreti bakımından ise bir üst sınır vardır. 3 Kasım 2026 tarihli Resmî Gazete'de yayımlanan Avukatlık Asgari Ücret Tarifesi'ne göre takip miktarı 78.125 TL'yi geçmeyen icra takiplerinde maktu ücret uygulanır ve bu ücret takipte kesinleşen miktarı aşamaz (m.11/1). Önceki tarifede aynı sınır "asıl alacağı geçemez" biçiminde ifade edilmişti. Birkaç yüz liralık bir takipte vekâlet ücreti de kural olarak bu düzeyde kalmalıdır. Vekâlet ücretinin veya masrafların hatalı hesaplandığı düşünülüyorsa başvurulacak yol icra mahkemesine şikâyettir (İİK m.16).
+
+## 5. 20 Kasım Açıklamasının Hukuki Değeri
+
+Açıklamada beş karar sayılmıştır:
+
+- Özel otoyol şirketlerinin süresi geçmiş tahsilatlar için yürüttüğü avukatlık ve icra uygulamalarının derhal durdurulması ve bu uygulamanın yeniden düzenlenmesi.
+- HGS hesaplarının kredi kartına bağlanarak otomatik ödeme talimatı verilmesinin teşvik edilmesi.
+- Hatalı geçişler konusunda mevcut kanallara ek iletişim yöntemleriyle bilgilendirme yapılması.
+- Ödeme kanallarının, kişisel verilerin korunması kurallarına uygun biçimde çeşitlendirilmesi.
+- Bu başlıklara ilişkin mevzuat çalışması tamamlanana kadar vatandaşlara yönelik icra takibi uygulanmaması.
+
+Açıklamaya göre söz konusu icra takipleri toplam geçişlerin yüzde 0,43'üne karşılık gelmektedir. Metinde bir kanun veya madde numarası anılmamış, mevzuat çalışması için süre verilmemiştir.
+
+İlamsız icra takibi alacaklının talebiyle başlar ve onun talepleriyle ilerler; takibin tarafı Bakanlık değil, işletici şirkettir. Şirketin talep hakkı doğrudan Kanun'un 30. maddesinden doğar ve bir kanun hükmünün uygulanması açıklama yoluyla askıya alınamaz. Açıklama bu nedenle, idarenin görevlendirdiği şirketlerin bundan böyle takip işlemi talep etmeyeceğine ilişkin bir irade beyanı olarak anlaşılmalıdır. Şirketlerin bu yönde davranması beklenir. Bununla birlikte 22 Kasım 2026 itibarıyla icra dairelerini bağlayan bir kanun, yönetmelik veya mahkeme kararı yoktur. Bundan üç sonuç çıkar.
+
+Ödeme emri tebliğ edilmiş araç sahibi bakımından yedi günlük itiraz süresi işlemektedir (İİK m.62). Süre kanundan doğar ve kesindir. Açıklamaya güvenerek beklemek, itiraz edilmemiş takibin kesinleşmesi sonucunu doğurur.
+
+Kesinleşmiş takiplerde haciz istenmemesi şirketin tutumuna bağlıdır. Alacaklı bir yıl içinde haciz talep etmezse dosya işlemden kaldırılır; ancak alacak sona ermez ve takip yenilenebilir (İİK m.78). Durdurma, hukuki sonucu bakımından bir af değil, bir ertelemedir.
+
+Geçmişte ödenmiş tutarların akıbeti belirsizdir. 2022 değişikliğinde kanun koyucu yeni ve hafif hükümleri henüz ödenmemiş cezalara uygulamış, o tarihten önce tahsil edilmiş tutarların iade edilmeyeceğini ise açıkça hükme bağlamıştır (6001 sayılı Kanun geçici m.6). Hazırlanan düzenlemenin aynı yolu izleyip izlemeyeceği bilinmemektedir. İzlemesi hâlinde, borcunu ödemiş olanla ödememiş olan arasında ödememiş olan lehine bir fark doğacaktır.
+
+## 6. Araç Sahibinin Başvuru Yolları
+
+Başvuru yolu, talebin kimden geldiğine ve takibin hangi aşamada olduğuna göre belirlenir.
+
+- KGM'nin verdiği idari para cezası. Tebliğden itibaren on beş gün içinde sulh ceza hâkimliğine başvurulur.
+- İşletici şirketin gönderdiği ödeme emri. Tebliğden itibaren yedi gün içinde icra dairesine itiraz edilir. İtirazda sebep göstermek zorunlu değildir ve itirazla takip durur (İİK m.62, m.66). Geçiş ücreti kabul edilip yalnızca cezaya ve fer'ilerine itiraz edilecekse itiraz edilen tutar açıkça gösterilmelidir; aksi hâlde itiraz yapılmamış sayılır (m.62/4).
+- İtirazdan sonrası. Şirket bir yıl içinde itirazın iptali davası açabilir. Davayı kaybeden borçlu, hükmedilen tutarın yüzde yirmisinden az olmamak üzere icra inkâr tazminatına mahkûm edilebilir (m.67). İtirazın somut bir savunmaya dayanması bu nedenle önemlidir.
+- Süresi geçmiş itiraz. Ödeme emri usulsüz tebliğ edilmişse tebligatın öğrenildiği tarih esas alınır (7201 sayılı Tebligat Kanunu m.32). Kusursuz bir engel yüzünden süre kaçırılmışsa gecikmiş itiraz (İİK m.65), bunların dışında menfi tespit davası gündeme gelir. Takip sırasında ödemek zorunda kalan kişi, ödeme tarihinden itibaren bir yıl içinde istirdat davası açabilir (m.72).
+- Tüketici hakem heyeti. Araç ticari veya mesleki amaçla kullanılmıyorsa uyuşmazlık uygulamada tüketici uyuşmazlığı olarak görülmektedir; Yargıtay'a ulaşan dosyalarda ilk derece mahkemesi çoğunlukla tüketici mahkemesidir. Ödenmiş bir tutarın iadesi istenecekse, 2026 yılı için 186.000 TL'nin altındaki taleplerde tüketici hakem heyetine başvuru zorunludur (6502 sayılı Kanun m.68).
+
+Savunmanın içeriği olaya göre değişir: geçişin yapılmadığı veya plakanın yanlış okunduğu, aracın geçiş tarihinde başkasına ait olduğu, 2022 sonrasındaki bir geçişte bildirim yapılmadığı, geçiş anında hesapta yeterli bakiye bulunduğu ileri sürülebilir. HGS hesap hareketleri, yükleme dekontları, banka ve kart ekstreleri ile araç satış belgeleri bu savunmaların başlıca delilleridir. KGM'ye veya şirkete yapılan düzeltme başvurusu icra dosyasındaki süreleri durdurmaz.
+
+## 7. Sistem Kaynaklı Sorunlar ve Otomatik Ödeme Talimatı
+
+Şikâyetlerin bir bölümü, hesapta yeterli bakiye bulunduğu hâlde geçiş ücretinin tahsil edilmediği iddiasına dayanmaktadır. Bakan, eskiyen etiketlerin ve kirli veya deforme plakaların zaman zaman okuma sorununa yol açtığını, yanlışlık bildirildiğinde geriye dönük işlemlerin iptal edilebildiğini belirtmiştir. Kanun'un 30. maddesi ise ödememenin sebebine göre bir ayrım yapmaz. Erişilebilen ilk derece mahkemesi kararlarında HGS hesabını geçişe elverişli tutma yükümlülüğü araç sahibine yüklenmektedir. Ücretin tahsil edilememesi araç sahibine yüklenemeyen bir sistem hatasından ileri geliyorsa dört kat tutarın istenip istenemeyeceği, kanun metninin cevaplamadığı bir sorudur. Açıklamadaki "hatalı geçişler" başlığı bu boşluğun dolaylı bir kabulü sayılabilir.
+
+İkinci sorun sorgulama ve ödeme kanallarıyla ilgilidir. 15 Ekim 2026'dan itibaren ihlalli geçiş sorgulama ve ödeme işlemlerinin bir bölümü e-Devlet üzerinden kimlik doğrulamasına bağlanmıştır; Bakanlık değişikliği kişisel verilerin korunması gerekçesiyle açıklamıştır. Basına yansıyan şikâyetlere göre başkası adına kayıtlı araçların borcu ödenememekte, toplu ödeme yapılamamakta, ödenen borç sistemden düşmemektedir. On beş günlük cezasız ödeme süresi geçiş tarihinden başlar ve sorgulamadaki güçlük bu süreyi durdurmaz. Ödeme kanalının daraltılması ile sürenin işlemeye devam etmesi bir araya geldiğinde, ödeme iradesi bulunan kullanıcı da cezalı duruma düşebilmektedir.
+
+Açıklamanın otomatik ödemeye ilişkin başlığı sorunu bir bankacılık ilişkisine taşımaktadır. HGS hesabı ön ödemeli bir hesaptır ve çoğunlukla bir banka veya PTT aracılığıyla açılır. Hesap kredi kartına veya mevduat hesabına bağlanıp otomatik yükleme talimatı verildiğinde, bakiye yetersizliği riskinin önemli bir bölümü talimatı yerine getirecek kuruluşa geçer. Talimat geçerli, limit veya bakiye müsaitken yükleme yapılmamışsa araç sahibinin işletici şirkete olan borcu bundan etkilenmez. Uğradığı zararı talimatı yerine getirmeyen kuruluştan isteyip isteyemeyeceği ise ayrı bir sözleşmesel sorumluluk sorusudur. Otomatik ödeme yaygınlaştıkça bu tür uyuşmazlıkların bir bölümünün araç sahibi ile banka arasına taşınması beklenir.
+
+## 8. Sonuç
+
+HGS tartışması tek bir ceza rejimine ilişkin değildir. KGM'nin işlettiği yollarda bir idari para cezası ve ona özgü başvuru yolu vardır. İşletici şirket yollarında ise Anayasa Mahkemesinin kendine özgü saydığı, özel hukuk usulleriyle tahsil edilen bir alacak söz konusudur ve Kasım 2026'daki şikâyetlerin kaynağı bu ikinci rejimdir. Küçük tutarlı geçiş borçlarını büyüten unsur dört kat cezadan çok, alacağın büyüklüğünden bağımsız takip giderleridir.
+
+20 Kasım açıklaması şirketlerin takip işlemlerini fiilen durdurabilir; ancak kanuni süreleri durdurmaz ve alacağı ortadan kaldırmaz. Ödeme emri almış araç sahibinin yedi günlük itiraz süresi, yeni bir düzenleme yürürlüğe girene kadar olağan biçimde işlemektedir. Hazırlanacak düzenlemenin dört soruya cevap vermesi beklenir: bildirimin nasıl ispat edileceği ve yapılmamasının sonucu, küçük alacaklarda takip giderlerinin sınırı, sistem hatasından doğan ödememelerde sorumluluğun kime ait olduğu ve bugüne kadar tahsil edilmiş tutarların akıbeti.
+
+## Kaynakça
+
+- 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun m.30, geçici m.6; 7144 sayılı Kanun m.18; 7417 sayılı Kanun m.53, m.54.
+- Tahsilat Genel Tebliği (Seri: B, Sıra No: 13), 2022.
+- 2004 sayılı İcra ve İflas Kanunu m.16, m.62, m.65, m.66, m.67, m.72, m.78.
+- 5326 sayılı Kabahatler Kanunu m.27; 7201 sayılı Tebligat Kanunu m.32; 6502 sayılı Tüketicinin Korunması Hakkında Kanun m.68.
+- Avukatlık Asgari Ücret Tarifesi m.11, Resmî Gazete, 03.11.2026, sayı 33419.
+- Anayasa Mahkemesi, 18.01.2018, E.2017/166, K.2018/8, Resmî Gazete, 27.02.2018, sayı 30345.
+- Yargıtay 3. Hukuk Dairesi, 28.11.2022, E.2022/7451, K.2022/8964 (kanun yararına bozma), Resmî Gazete, 29.12.2022.
+- Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun 20.11.2026 tarihli açıklaması (Sözcü ve Yeni Asır haberleri üzerinden).
+- Cumhuriyet, "HGS şikâyetleri katlandı! Bakiye var, tahsilat yok: Borç icrada ortaya çıkıyor" (17.11.2026).
+- Nefes, "HGS tuzağına isyan büyüyor. Borç ancak icrada ortaya çıkıyor" (19.11.2026).
+- Sigorta Sözcü, "HGS Nedir, Cezaları Nereden Ödenir?" (18.11.2026).`,
+  },
+  {
     slug: "anthropic-halka-arzi-ve-turkiyede-yerlesik-yatirimci",
     date: "2026-11-19",
     category: "sermaye-piyasasi",

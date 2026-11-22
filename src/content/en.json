@@ -450,6 +450,7 @@
           ]
         ],
         "related": [
+          "icra",
           "fintech"
         ]
       },
@@ -521,7 +522,8 @@
       "sovereign-debt": "Sovereign Debt & Energy",
       "political-economy": "Political Economy",
       "sermaye-piyasasi": "Capital Markets",
-      "bankacilik": "Banking Law"
+      "bankacilik": "Banking Law",
+      "icra": "Enforcement and Bankruptcy Law"
     },
     "readMore": "Read more",
     "back": "Back to all posts",
@@ -534,6 +536,10 @@
       }
     ],
     "posts": {
+      "hgs-ihlalli-gecis-borclari-ve-icra-takipleri-6001-m30": {
+        "title": "HGS Toll Debts and Enforcement Proceedings: Article 30 of Law No. 6001 and the Legal Weight of the 20 November 2026 Announcement",
+        "summary": "This Turkish-language article examines the enforcement files opened over unpaid motorway and bridge tolls in Türkiye: the split between state-run roads and concession roads under Article 30 of Law No. 6001, the legal nature of the fourfold charge, why small toll debts multiply once enforcement costs are added, and why the Ministry's 20 November 2026 announcement does not stop the seven-day objection period from running."
+      },
       "anthropic-halka-arzi-ve-turkiyede-yerlesik-yatirimci": {
         "title": "The Anthropic IPO and the Türkiye-Resident Investor: The Legal Framework for Access to Foreign Shares",
         "summary": "Anthropic's shares began trading on Nasdaq on 19 November 2026 but were not offered to the public in Türkiye. This article examines how a Türkiye-resident investor can reach the shares on the secondary market under Decree No. 32 and Communiqué III-37.1, the Capital Markets Board's Principle Decision i-SPK.37.9, the custody structure and investor compensation, the voting power of Class A shares, and the income tax and US estate tax consequences."
