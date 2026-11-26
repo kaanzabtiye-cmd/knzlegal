@@ -3,6 +3,127 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari",
+    date: "2026-11-26",
+    category: "bankacilik",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Banka teminat mektubu, güvence altına aldığı sözleşme ifa edildiğinde kendiliğinden ortadan kalkmaz. Mektup muhatabın elinde kaldığı sürece banka riski kayıtlarında tutar, lehtarın gayrinakdî kredi limiti dolu görünür ve devre komisyonu işlemeye devam eder. Uygulamada sık rastlanan tablo şudur: iş teslim edilmiş, kabul yapılmış, kesin hesap kapanmıştır, fakat mektup aylarca, kimi zaman yıllarca iade edilmez.
+
+Bu çalışmada mektubun hangi hâllerde hükümsüz kaldığı, muhatabın iade yükümlülüğünün ne zaman doğduğu ve iadeden kaçınılması hâlinde lehtarın başvurabileceği yollar incelenmektedir. Mektubun haksız yere paraya çevrilmesi ve buna karşı ihtiyati tedbir ayrı bir inceleme konusudur. Burada yalnızca iade davasıyla bağlantılı olduğu ölçüde değinilmiştir.
+
+> Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz. Değerlendirme 26 Kasım 2026 itibarıyla yürürlükteki mevzuata ve erişilebilen yargı kararlarına dayanmaktadır. Anılan kararların bir bölümüne yayımlanmış özetleri üzerinden ulaşılmıştır.
+
+## 2. Kavramlar ve Hukuki Nitelik
+
+Teminat mektubu ilişkisinin üç tarafı vardır. Lehtar, bankanın müşterisi ve asıl sözleşmenin borçlusudur. Muhatap, asıl sözleşmenin alacaklısı ve mektubun hitap ettiği kişidir. Banka ise muhataba karşı garanti veren sıfatını taşır. Uluslararası metinlerde ve bazı yazılarda "lehtar" sözcüğü mektuptan yararlanan alacaklı için kullanılmaktadır. Bu çalışmada Yargıtay kararlarında ve Türk bankacılık uygulamasında yerleşmiş olan ilk kullanım esas alınmıştır.
+
+Yargıtay, 13.12.1967 tarihli ve E.1966/16, K.1967/7 sayılı İçtihadı Birleştirme Kararı ile 11.06.1969 tarihli ve E.1969/4, K.1969/6 sayılı İçtihadı Birleştirme Kararında teminat mektubunu, üçüncü kişinin fiilini üstlenme niteliğinde bir garanti sözleşmesi olarak nitelendirmiştir. Bu nitelendirmenin bugünkü kanuni dayanağı 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 128. maddesidir. Bankanın borcu asıl sözleşmeden bağımsızdır ve banka, lehtar ile muhatap arasındaki ilişkiden doğan savunmaları muhataba karşı ileri süremez.
+
+Bağımsızlık ilkesi iade bakımından da sonuç doğurur. Öğretide, asıl borcun ifasıyla riskin gerçekleşme ihtimali ortadan kalktığından garanti taahhüdünün de sona erdiği kabul edilmektedir (Koç, 2020). Ne var ki banka asıl ilişkinin tarafı değildir ve bu sonucu kendiliğinden tespit edemez. Riskin kalktığını gösteren bir belge ya da karar eline ulaşmadıkça mektubu kayıtlarında tutmayı sürdürür. İade sorununu doğuran, maddi hukuktaki sona erme ile banka kaydının kapanması arasındaki bu aralıktır.
+
+## 3. Banka Kaydının Kapanması
+
+Bankanın riski kayıtlarından çıkarması ve komisyon tahakkukunu durdurması uygulamada beş yoldan biriyle gerçekleşir.
+
+İlki mektup aslının bankaya iadesidir. Yargıtay 11. Hukuk Dairesi, 04.04.2019 tarihli ve E.2017/2572, K.2019/2649 sayılı kararında mektup aslının iade edilmiş olmasını kural olarak güvence altına alınan borcun sona erdiğine işaret saymıştır. İkincisi, aslın iade edilemediği veya kaybolduğu durumlarda muhatabın mektuptan doğan haklarından vazgeçtiğini bildiren yazılı ibrasıdır.
+
+Üçüncü yol vadeli mektuplara özgüdür. TBK m.128/2 uyarınca belirli süreli üstlenmelerde, sürenin bitimine kadar yazılı talepte bulunulmaması hâlinde üstlenenin sorumluluğunun sona ereceği kararlaştırılabilir. Mektup bu kaydı taşıyorsa ve vade içinde yazılı tazmin talebi bankaya ulaşmamışsa bankanın sorumluluğu vade ile birlikte sona erer.
+
+Dördüncü yol elektronik teminat mektuplarında iade işleminin elektronik ortamda yapılmasıdır. Merkezî yönetim kapsamındaki kamu idarelerine verilen mektuplar bakımından doğrulama, muhafaza, tazmin, iade ve vade güncelleme işlemleri, 02.03.2024 tarihli ve 32477 sayılı Resmî Gazete'de yayımlanan Muhasebat Genel Müdürlüğü Genel Tebliği (e-Teminat Mektubu İşlemleri) ile düzenlenmiştir. Kâğıt aslın dolaşmaması, mektubun muhatapta unutulması veya kaybolması riskini ortadan kaldırır.
+
+Beşinci yol, muhatabın bu adımlardan hiçbirini atmadığı durumda mektubun hükümsüzlüğünü tespit eden kesinleşmiş mahkeme kararıdır. Bu yol aşağıda altıncı bölümde ele alınmıştır.
+
+## 4. Vadeli ve Süresiz Mektup Ayrımı, Zamanaşımı
+
+Süresiz mektubun bir süre sonra kendiliğinden hükümsüz kalacağı düşüncesi yaygın, fakat yanlıştır. Teminat mektubuna özgü bir zamanaşımı hükmü bulunmadığından TBK m.146'daki on yıllık genel süre uygulanır. Bu süre mektubun düzenlendiği tarihte değil, riskin gerçekleşip alacağın muaccel olduğu tarihte işlemeye başlar.
+
+Konu 2021 yılında gümrük uygulamasında tartışılmıştır. Bazı bankalar düzenlenme tarihinden itibaren on yılı doldurmuş süresiz mektupların zamanaşımına uğradığını ileri sürmüş, Ticaret Bakanlığı Gümrükler Genel Müdürlüğü 05.11.2021 tarihli yazısında bu görüşü kabul etmemiştir. Yazıya göre zamanaşımı, riskin gerçekleşmesinden itibaren on yıl geçmesiyle dolar. Risk hiç gerçekleşmemişse süre işlemeye başlamaz. Süresiz mektupta beklemek bu nedenle lehtar için çözüm değildir.
+
+Vadeli mektupta da vade tek başına yeterli güvence sağlamaz. Yargıtay Hukuk Genel Kurulu'nun 26.01.1974 tarihli ve 1585/76 sayılı kararından bu yana, riskin vade içinde gerçekleşmesi koşuluyla muhatabın on yıllık zamanaşımı süresi içinde tazmin talebinde bulunabileceği kabul edilmektedir (Koç, 2020). Yargıtay 11. Hukuk Dairesi, 24.01.2013 tarihli ve E.2012/798, K.2013/1542 sayılı kararında, vade içermekle birlikte vadeden sonra hükümsüz kalacağına dair kayıt taşımayan mektuplarda bankanın sorumluluğunun zamanaşımı süresince devam ettiği sonucuna varmıştır. Aynı kararda mektup asılları iade edilmediği için lehtarın hesabındaki blokenin kaldırılması istemi reddedilmiştir.
+
+Belirleyici olan mektubun metnidir. Vade ile birlikte "bu tarihe kadar yazılı tazmin talebi ulaşmadığı takdirde hükümsüz olacaktır" kaydını taşıyan mektupta sorumluluk vadede sona erer. Kayıt yoksa vadeli mektup, iade bakımından süresiz mektuptan farklı bir konumda değildir.
+
+## 5. Muhatabın İade Yükümlülüğü
+
+Özel hukuk sözleşmelerinde iade borcunun kaynağı öncelikle sözleşmedir. İnşaat ve tedarik sözleşmelerinde iade çoğu zaman geçici kabul, kesin kabul, kesin hesabın onayı veya garanti süresinin dolması gibi bir aşamaya bağlanır. Sözleşmede hüküm bulunmadığında teminatın amacına bakılır. Güvence altına alınan borç ifa edilmiş ve muhatabın bu ilişkiden doğan bir alacağı kalmamışsa mektubu elde tutmanın hukuki sebebi de kalmaz. Mektubun bu aşamadan sonra alıkonulması 4721 sayılı Türk Medeni Kanunu'nun 2. maddesindeki dürüstlük kuralıyla bağdaşmaz.
+
+Yargıtay 19. Hukuk Dairesi'nin 21.02.2013 tarihli ve E.2012/15577, K.2013/3347 sayılı kararı bu yaklaşımın örneğidir. Bayilik sözleşmesi feshedilmiş, taraflar düzenledikleri fesih protokolünde aralarında alacak kalmadığını saptamış, buna rağmen muhatap dört teminat mektubunu iade etmemiş ve iptalini sağlamamıştır. Daire bu tutumu haksız bulmuştur.
+
+Kamu ihale sözleşmelerinde iade koşulları kanunla belirlenmiştir. 4735 sayılı Kamu İhale Sözleşmeleri Kanunu'nun 13. maddesi iki ön koşul arar: taahhüdün sözleşme ve ihale dokümanına uygun olarak yerine getirilmiş olması ve yüklenicinin bu işten dolayı idareye borcunun bulunmaması. Bu koşullar gerçekleştiğinde iade işin türüne göre yapılır.
+
+- Yapım işleri. Geçici kabul tutanağının onaylanmasıyla teminatın yarısı, Sosyal Güvenlik Kurumu'ndan ilişiksiz belgesi getirilmesi ve kesin kabul tutanağının onaylanmasıyla kalanı iade edilir.
+- Garanti süresi öngörülen diğer işler. İlişiksiz belgesinin getirilmesiyle teminatın yarısı, garanti süresinin dolmasıyla kalanı iade edilir.
+- Garanti süresi öngörülmeyen diğer işler. İlişiksiz belgesinin getirilmesiyle teminatın tamamı iade edilir.
+
+Piyasadan hazır hâlde alınıp satılan mal alımlarında ilişiksiz belgesi aranmaz. Yüklenicinin idareye veya Sosyal Güvenlik Kurumu'na borcu ile ücretlerden yapılan kanuni vergi kesintileri süresinde ödenmezse teminat paraya çevrilerek borçlara mahsup edilir ve kalanı yükleniciye verilir.
+
+Kanun'un 14. maddesi, iade koşulları oluştuğu hâlde yüklenicinin talepte bulunmadığı durumu düzenler. Yapım işlerinde kesin hesap ve kesin kabul tutanağının onaylanmasından, diğer işlerde kabul tarihinden veya garanti süresinin bitiminden itibaren iki yıl içinde idarenin yazılı uyarısına rağmen talep edilmeyen kesin teminat mektupları hükümsüz kalır ve bankasına iade edilir. Uygulamadaki gecikmelerin önemli bölümü ilişiksiz belgesinin geç alınmasından kaynaklanmaktadır. Kamu İhale Genel Tebliği'nin 18.4 numaralı bölümü idarelere bu süreçte mektubun geçerlilik süresinin dolmasına meydan vermeme yükümü getirir.
+
+## 6. İade Edilmeyen Mektupta İzlenecek Yol
+
+İlk adım muhataba yöneltilen yazılı ihtardır. İhtarda iade koşullarının hangi tarihte ve hangi belgeyle oluştuğu gösterilmeli, iade için belirli bir süre verilmelidir. Kabul tutanakları, onaylı kesin hesap, taraflar arasında düzenlenmiş ibraname veya mutabakat metni ile kamu işlerinde ilişiksiz belgesi dosyanın omurgasını oluşturur.
+
+TBK m.117 uyarınca muaccel borcun borçlusu alacaklının ihtarıyla temerrüde düşer ve komisyon zararının muhataptan istenebilmesi bu tarihe bağlıdır. Bankaya yapılan bildirim ise tek başına kaydı kapatmaz, çünkü banka muhatabın iradesi veya bir mahkeme kararı olmadan riski sona ermiş sayamaz.
+
+İhtar sonuç vermezse lehtar, muhataba karşı mektubun iadesini ve hükümsüzlüğünün tespitini talep eder. Kesinleşen karar bankaya ibraz edilerek kaydın kapatılması sağlanır. Bu dava türü yeni değildir. Yargıtay 11. Hukuk Dairesi'nin 05.07.1996 tarihli ve E.1996/1255, K.1996/5043 sayılı kararına konu olayda ihracat tamamlanmış ve bedeli tahsil edilmiş, yabancı alıcı ise mektubu iade etmemiştir. Mahkeme mektubun hükümsüzlüğünü tespit etmiş, Daire davanın Türkiye'de görülebileceğini kabul etmiştir.
+
+Dava açma hakkı lehtarla sınırlı değildir. Yargıtay 19. Hukuk Dairesi, 02.12.2015 tarihli ve E.2015/6405, K.2015/16041 sayılı kararında mektuplara kefil olan ve taşınmazı üzerinde ipotek kuran kişinin de hükümsüzlüğün tespitinde hukuki yararı bulunduğunu belirtmiştir.
+
+Görev bakımından 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 4. ve 5. maddeleri belirleyicidir. Uyuşmazlık her iki tarafın ticari işletmesiyle ilgiliyse dava asliye ticaret mahkemesinde, aksi hâlde asliye hukuk mahkemesinde görülür. Kamu ihale sözleşmelerinin uygulanmasından doğan iade uyuşmazlıkları da adli yargının görev alanındadır. Harç konusunda ihtiyatlı davranılmalıdır. Yargıtay 15. Hukuk Dairesi, 29.09.2016 tarihli ve E.2016/3008, K.2016/4081 sayılı kararında, iade isteminin dinlenebilmesi için mektup bedeli üzerinden nispi harç yatırılması gerektiğini ve peşin alınacak tutarın karar ve ilam harcının dörtte biri olduğunu belirtmiştir.
+
+İade davası açılması muhatabın mektubu paraya çevirme imkânını ortadan kaldırmaz. Somut olayda bu yönde bir tehlike varsa dava ile birlikte 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 389. maddesi uyarınca ödemenin durdurulmasına yönelik ihtiyati tedbir de talep edilmelidir. Mahkemelerin bu talebi, garanti taahhüdünün bağımsızlığı nedeniyle dar yorumladığı ve teminat karşılığında kabul ettiği unutulmamalıdır.
+
+## 7. Arabuluculuk Dava Şartı
+
+TTK m.5/A, 7445 sayılı Kanun'la yapılan ve 01.09.2023 tarihinde yürürlüğe giren değişiklikten sonra, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında arabulucuya başvuruyu dava şartı saymaktadır. Yalnızca iade ve hükümsüzlük tespiti istenen davanın bu kapsama girip girmediği lafzen açık değildir. Bununla birlikte mektup belirli bir paranın ödenmesi taahhüdünü içerdiğinden talebin menfi tespit olarak nitelendirilmesi mümkündür. Komisyon tazmini de istendiğinde davanın kapsamda olduğu tartışmasızdır.
+
+Yargıtay 6. Hukuk Dairesi, 01.07.2024 tarihli ve E.2022/5267, K.2024/2376 sayılı kararında hak ediş alacağı ile teminat mektubunun iadesinin birlikte istendiği davada arabuluculuk şartını aramış, dava açıldıktan sonra yapılan başvurunun eksikliği gidermediği sonucuna oy çokluğuyla varmıştır. Şartın sonradan tamamlanamaması karşısında, talep yalnızca iadeden ibaret olsa bile dava öncesinde arabulucuya başvurmak güvenli yoldur.
+
+## 8. Komisyon Yükü ve Muhataptan Tazmini
+
+Komisyon, lehtar ile banka arasındaki gayrinakdî kredi sözleşmesinden doğar ve mektup kayıtlarda kaldığı sürece tahakkuk eder. Muhatabın mektubu haksız yere alıkoyması lehtara bankaya karşı ödemeden kaçınma imkânı vermez, çünkü bankanın riski hukuken devam etmektedir. Zarardan, iade borcunda temerrüde düşen muhatap sorumludur. TBK m.118 uyarınca temerrüde düşen borçlu, kusursuzluğunu ispat etmedikçe geç ifadan doğan zararı gidermekle yükümlüdür.
+
+Yargıtay 15. Hukuk Dairesi'nin 10.01.2019 tarihli ve E.2018/4591, K.2019/106 sayılı kararı bu talebin nasıl inceleneceğini gösterir. Yüklenici, teminat mektuplarının geç iade edilmesi nedeniyle ödediği komisyonları idareden talep etmiştir. Daire üç hususun araştırılmasını aramıştır: sözleşme hükümlerine göre mektubun iade edilmesi gereken tarih, bu tarihten sonra bankaya fiilen ödenen komisyon tutarları ve muhatabın usulüne uygun biçimde temerrüde düşürülüp düşürülmediği. Ödenen tutarların bankadan sorulması gerektiği de kararda belirtilmiştir.
+
+Bu ölçütler ispat yükünün çerçevesini çizer. Lehtar iade koşullarının oluştuğu tarihi belgelemeli, ihtarın tebliğ tarihini ortaya koymalı ve bu tarihten sonraki komisyon ödemelerini banka kayıtlarıyla göstermelidir. Hükümsüzlüğün tespit edilmesi komisyon talebinin kabulünü kendiliğinden getirmez. 1996 tarihli kararda mektubun hükümsüzlüğü tespit edilmiş, davacının diğer istemleri ise reddedilmiştir. Komisyon talebi ayrıca ileri sürülmeli ve ayrıca temellendirilmelidir.
+
+## 9. Sözleşme Aşamasında Alınabilecek Önlemler
+
+İade uyuşmazlıklarının büyük bölümü mektup metni ve asıl sözleşme hazırlanırken önlenebilir. En etkili araç, mektubun vadeli düzenlenmesi ve TBK m.128/2'ye uygun hükümsüzlük kaydını taşımasıdır. Kamu ihalelerinde kullanılan standart kesin teminat mektubu metni bu kaydı zaten içerir. Özel sözleşmelerde ise muhataplar çoğu zaman süresiz mektup talep eder ve lehtarın pazarlık gücü belirleyici olur.
+
+Süresiz mektuptan kaçınılamadığında asıl sözleşmeye üç hüküm konulması lehtarın konumunu güçlendirir. Birincisi, iadenin bağlandığı olayın ve bu olaydan sonra işleyecek sürenin açıkça yazılmasıdır. İkincisi, iş ilerledikçe veya avans mahsup edildikçe mektup tutarının kademeli olarak azaltılmasıdır. Üçüncüsü, iade süresinin aşılması hâlinde işleyen komisyon ve masrafların muhataba ait olacağının kararlaştırılmasıdır. Son hüküm, komisyon talebinde temerrüt ve zararın ispatını büyük ölçüde kolaylaştırır.
+
+Tarafların ve bankanın altyapısı elverişliyse mektubun elektronik ortamda düzenlenmesi de tercih edilmelidir. İade bildirimi sistem üzerinden yapıldığından aslın teslimine ilişkin gecikmeler ve kayıp riski ortadan kalkar.
+
+## 10. Sonuç
+
+Teminat mektubunda asıl borcun sona ermesi ile banka kaydının kapanması ayrı olaylardır ve aradaki sürenin maliyetini lehtar üstlenir. Süresiz mektup zamanla kendiliğinden hükümsüz kalmaz. Hükümsüzlük kaydı taşımayan vadeli mektup da aynı sonucu doğurur. Lehtarın elindeki araçlar sırasıyla belgeye dayalı ihtar, arabuluculuk ve iade ile hükümsüzlük tespiti davasıdır. Komisyon zararının geri alınabilmesi ise temerrüt tarihinin ve ödemelerin baştan itibaren belgelenmesine bağlıdır. Bu nedenle iade süreci işin kabulüyle birlikte başlatılmalı, mektup metni ve sözleşme hükümleri de başlangıçta bu ihtimale göre kurulmalıdır.
+
+## Kaynakça
+
+- 6098 sayılı Türk Borçlar Kanunu m.117, m.118, m.128, m.146; 4721 sayılı Türk Medeni Kanunu m.2.
+- 6102 sayılı Türk Ticaret Kanunu m.4, m.5, m.5/A; 7445 sayılı Kanun m.31.
+- 6100 sayılı Hukuk Muhakemeleri Kanunu m.389; 492 sayılı Harçlar Kanunu m.16, m.28, m.30, m.32.
+- 4735 sayılı Kamu İhale Sözleşmeleri Kanunu m.13, m.14; Kamu İhale Genel Tebliği, bölüm 18.4.
+- Muhasebat Genel Müdürlüğü Genel Tebliği (e-Teminat Mektubu İşlemleri), Resmî Gazete, 02.03.2024, sayı 32477.
+- Ticaret Bakanlığı Gümrükler Genel Müdürlüğü, "Teminat Mektupları-Zaman Aşımı" konulu 05.11.2021 tarihli yazı.
+- Yargıtay İçtihadı Birleştirme Kararı, 13.12.1967, E.1966/16, K.1967/7.
+- Yargıtay İçtihadı Birleştirme Kararı, 11.06.1969, E.1969/4, K.1969/6.
+- Yargıtay Hukuk Genel Kurulu, 26.01.1974, 1585/76.
+- Yargıtay 11. Hukuk Dairesi, 05.07.1996, E.1996/1255, K.1996/5043.
+- Yargıtay 11. Hukuk Dairesi, 24.01.2013, E.2012/798, K.2013/1542.
+- Yargıtay 19. Hukuk Dairesi, 21.02.2013, E.2012/15577, K.2013/3347.
+- Yargıtay 19. Hukuk Dairesi, 02.12.2015, E.2015/6405, K.2015/16041.
+- Yargıtay 15. Hukuk Dairesi, 29.09.2016, E.2016/3008, K.2016/4081.
+- Yargıtay 15. Hukuk Dairesi, 10.01.2019, E.2018/4591, K.2019/106.
+- Yargıtay 11. Hukuk Dairesi, 04.04.2019, E.2017/2572, K.2019/2649.
+- Yargıtay 6. Hukuk Dairesi, 01.07.2024, E.2022/5267, K.2024/2376.
+- Koç, Himmet, "Hukuki Açıdan Banka Teminat Mektupları", Ankara Üniversitesi Hukuk Fakültesi Dergisi, C.69, S.2, 2020, s.567-602.`,
+  },
+  {
     slug: "hgs-ihlalli-gecis-borclari-ve-icra-takipleri-6001-m30",
     date: "2026-11-22",
     category: "icra",
