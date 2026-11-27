@@ -3,6 +3,100 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "kamu-alacaklarinda-gecikme-zammi-ve-tecil-faizi-12028-sayili-karar",
+    date: "2026-11-27",
+    category: "icra",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+27 Kasım 2026 tarihli ve 33443 sayılı Resmî Gazete'de kamu alacaklarının tahsiline ilişkin iki düzenleme birlikte yayımlanmıştır. 26 Kasım 2026 tarihli ve 12028 sayılı Cumhurbaşkanı Kararı ile gecikme zammı oranı aylık %3,7'den %3,2'ye indirilmiştir. Hazine ve Maliye Bakanlığının Seri: C Sıra No: 10 Tahsilat Genel Tebliği ile de tecil faizi oranı yıllık %39'dan %29'a çekilmiştir.
+
+Basının bir bölümünde düzenleme, gecikme faizinin %39'dan %29'a düştüğü biçiminde aktarılmıştır. Bu ifade iki ayrı kurumu birbirine karıştırmaktadır. %39'dan %29'a inen oran, borcunu idarenin onayıyla taksitlendiren borçluya uygulanan tecil faizidir. Vadesinde ödenmeyen ve tecil edilmemiş borca işleyen gecikme zammı ise aylık %3,2'dir; bu oran basit hesapla yıllık %38,4'e karşılık gelmektedir.
+
+İki oran arasındaki fark, düzenlemenin uygulamadaki asıl sonucunu belirlemektedir. Bu yazıda sırasıyla hukuki dayanak, düzenlemenin içeriği, zaman bakımından uygulama, bağlı oranlar ve borçlu şirketler bakımından sonuçlar ele alınmaktadır.
+
+> Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz. Değerlendirme 27 Kasım 2026 itibarıyla yürürlükteki mevzuata ve aynı tarihli Resmî Gazete'de yayımlanan düzenlemelere dayanmaktadır. Somut bir borcun hesabında tahsil dairesinin düzenleyeceği ödeme tablosu esas alınmalıdır.
+
+## 2. Hukuki Dayanak
+
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, vadesinde ödenmeyen kamu alacağı bakımından iki ayrı mali sonuç öngörmektedir.
+
+- Gecikme zammı (m.51). Ödeme süresi içinde ödenmeyen kamu alacağına, vadenin bitiminden itibaren her ay için ayrı ayrı gecikme zammı uygulanır. Ay kesirlerine isabet eden kısım günlük hesaplanır. Oranı belirleme yetkisi Cumhurbaşkanına aittir.
+- Tecil faizi (m.48). Borcun vadesinde ödenmesi veya haczin uygulanması borçluyu çok zor duruma düşürecekse, alacak yazılı başvuru üzerine ve kural olarak teminat karşılığında, 36 ayı geçmemek üzere faiz alınarak tecil edilebilir. Tecil faizi oranını belirleme yetkisi Hazine ve Maliye Bakanlığındadır.
+
+İki kurumun işlevi farklıdır. Gecikme zammı ödememenin yaptırımıdır; tecil faizi ise idarenin tanıdığı ödeme süresinin bedelidir. Tecil şartlarına uyulmaması hâlinde tecil geçerliliğini yitirir ve alacak gecikme zammıyla birlikte takip edilir.
+
+## 3. Düzenlemenin İçeriği
+
+27 Kasım 2026'dan itibaren uygulanacak oranlar şöyledir.
+
+- Gecikme zammı. Aylık %3,7'den %3,2'ye indirilmiştir (6183 sayılı Kanun m.51; 12028 sayılı Karar).
+- Tecil faizi. Yıllık %39'dan %29'a indirilmiştir (6183 sayılı Kanun m.48; Seri: C Sıra No: 10 Tebliğ).
+
+Önceki oranlar 13 Kasım 2025'ten beri uygulanmaktaydı. O tarihte gecikme zammı 10556 sayılı Kararla %4,5'ten %3,7'ye, tecil faizi Seri: C Sıra No: 9 Tebliğle %48'den %39'a indirilmişti. Böylece yaklaşık bir yıl içinde gecikme zammında aylık 1,3 puan, tecil faizinde yıllık 19 puan indirim yapılmıştır.
+
+12028 sayılı Karar tek hükümden ibarettir ve ayrı bir yürürlük maddesi içermemektedir; yeni oran yayım tarihinden itibaren uygulanmaktadır. Tebliğ üç maddedir ve yayımı tarihinde yürürlüğe girmiştir.
+
+## 4. Zaman Bakımından Uygulama
+
+Tecil faizi bakımından Tebliğ üç durumu ayırmaktadır.
+
+- 27 Kasım 2026'dan itibaren yapılan başvurular. Tecil edilen alacağa yıllık %29 uygulanır.
+- Daha önce yapılmış, henüz sonuçlanmamış başvurular. Başvuru tarihinden 27 Kasım 2026'ya kadar, bu tarih hariç, geçen süreye o dönemde geçerli oran; sonrasına %29 uygulanır.
+- Devam eden teciller. Şartlarına uygun ödenen tecillerde, 27 Kasım 2026'dan sonra ödenecek taksitlere yeni oranın yansıtılması, Seri: A Sıra No: 1 Tahsilat Genel Tebliğinin tecile ilişkin bölümündeki esaslara göre yapılır. Ödenmiş taksitlerin faizi geriye dönük olarak yeniden hesaplanmaz.
+
+Gecikme zammı bakımından Karar bir geçiş hükmü içermemektedir. 2025 değişikliğinde izlenen yöntem, gecikme süresinin dönemlere ayrılmasıdır. Tam ay olarak hesaplanan bir dönemin içinde oran değişmişse o ayın tamamına önceki oran uygulanır. Günlük hesaplanan ay kesirlerinde ise değişiklik tarihinden önceki günlere önceki oran, sonraki günlere yeni oran uygulanır.
+
+Bu nedenle uzun süredir ödenmeyen bir borçta indirim, geçmişte işlemiş gecikme zammını değil, yalnızca bundan sonra işleyecek kısmı etkilemektedir.
+
+## 5. Bağlı Oranlar
+
+Gecikme zammı ve tecil faizi oranları, başka hükümlerdeki bazı faiz ve zamların da ölçüsüdür. Düzenlemelerin etkisi bu nedenle 6183 sayılı Kanunla sınırlı değildir.
+
+- Gecikme faizi (213 sayılı Vergi Usul Kanunu m.112). İkmalen, re'sen veya idarece yapılan tarhiyatlarda, verginin normal vadesinden tahakkuk tarihine kadar geçen süre için gecikme zammı oranında gecikme faizi hesaplanır. Bu oran aylık %3,2 olmuştur.
+- Pişmanlık zammı ve izah zammı (VUK m.371, m.370). Pişmanlıkla veya izaha davet üzerine beyan edilen vergiye, ödemenin geciktiği süre için gecikme zammı oranında zam uygulanır. Bu oran da aylık %3,2'dir.
+- Yapılandırma kanunlarındaki geç ödeme zammı. 7256, 7326 ve 7440 sayılı Kanunların da aralarında bulunduğu yapılandırma düzenlemeleri, süresinde ödenmeyen taksitler için 6183 sayılı Kanun m.51'deki orana atıf yapmaktadır.
+- İade faizi (VUK m.112/4). Fazla veya yersiz tahsil edilen ya da iadesi gereken vergilerde idarenin ödeyeceği faiz, tecil faizi oranında hesaplanır. Tecil faizindeki indirim, mükellefin idareden olan faiz alacağını da yıllık %29'a düşürmektedir.
+
+Son nokta çoğu zaman gözden kaçmaktadır. Tecil faizi indirimi borçlu mükellefin lehine, iade alacaklısı mükellefin ise aleyhine sonuç doğurmaktadır.
+
+## 6. Uygulamada Dikkat Edilecek Hususlar
+
+- Tecil ile gecikme arasındaki fark açılmıştır. Basit yıllık hesapla gecikme zammı %38,4, tecil faizi %29'dur. Aradaki fark önceki oranlarda 5,4 puan iken 9,4 puana çıkmıştır. Vadesi geçmiş borcunu ödeyemeyen bir işletme için tecil, borcu gecikme zammına bırakmaya kıyasla belirgin biçimde daha düşük maliyetlidir.
+- Rakamla. 1.000.000 TL'lik bir borçta bir aylık gecikme zammı 37.000 TL'den 32.000 TL'ye inmiştir. Aynı borç tecil edildiğinde bir yıllık faiz, anapara hiç azalmasa dahi 390.000 TL yerine 290.000 TL olur. Faiz her taksit için ödeme tarihine kadar geçen süre üzerinden hesaplandığından toplam yük bunun altında kalır.
+- Tecil bir hak değil, idarenin takdirine bağlı bir imkândır. 6183 sayılı Kanun m.48 çok zor durum koşulunu ve kural olarak teminatı arar. Teminat olarak en sık başvurulan araçlardan biri banka teminat mektubudur (m.10).
+- Kamu ihalelerine giren ve hakediş alan şirketler. 6183 sayılı Kanun m.22/A uyarınca belirli ödeme ve işlemlerde vadesi geçmiş borcun bulunmadığının belgelenmesi istenebilmektedir. Tecil edilmiş borç, tecil şartlarına uygun ödendiği sürece bu kapsamda vadesi geçmiş borç sayılmamaktadır. Tecilin ucuzlaması, yüklenici şirketler bakımından nakit yönetiminin ötesinde bir önem taşımaktadır.
+- Devam eden tecili bulunanlar. Kalan taksitlerin faizi yeni orana göre düzeltilecektir. Tahsil dairesinden güncel ödeme tablosunun alınması yerinde olur.
+
+## 7. İzlenmesi Gereken Hususlar
+
+- Sosyal Güvenlik Kurumu alacakları. 5510 sayılı Kanun m.88 uyarınca Kurum alacaklarının tahsilinde 6183 sayılı Kanunun 51. maddesi uygulanmaz; prim borçlarındaki gecikme cezası ve gecikme zammı m.89'daki özel hükme tabidir. Tecil ise 6183 sayılı Kanun m.48 çerçevesinde yürütüldüğünden, tecil faizindeki indirim Kurum alacaklarının tecilinde de sonuç doğurur. 2025 değişikliğinde uygulama bu yönde olmuştur.
+- Gelir İdaresi Başkanlığının uygulama açıklamaları. Devam eden tecillerde kalan taksitlerin yeniden hesaplanma biçimi uygulamada netleşecektir.
+- Oranların kalıcılığı. Her iki oran idari işlemle belirlenmektedir ve her zaman yeniden değiştirilebilir. Çok yıllı bir tecil planında oranın sabit kalacağı varsayılmamalıdır.
+
+## 8. Sonuç
+
+27 Kasım 2026 düzenlemeleri, kamu borcunun taşınma maliyetini iki ayrı kanaldan düşürmüştür. Gecikme zammındaki indirim sınırlı kalmış, tecil faizindeki indirim ise on puanı bulmuştur. Bu tercih, borcunu idareyle anlaşarak taksitlendiren borçlu ile borcunu ödemeyen borçlu arasındaki maliyet farkını genişletmektedir.
+
+Borçlu şirketler bakımından sonuç açıktır: vadesi geçmiş kamu borcunun tecil edilmesi, hem faiz yükü hem de vadesi geçmiş borç kaydının ortadan kalkması bakımından öncekine göre daha elverişli hâle gelmiştir. Buna karşılık indirim geriye yürümemektedir ve oranların ileride yeniden değiştirilmesi mümkündür.
+
+## Kaynakça
+
+- 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, m.10, m.22/A, m.48, m.51.
+- 213 sayılı Vergi Usul Kanunu, m.112, m.370, m.371.
+- 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, m.88, m.89.
+- 26 Kasım 2026 tarihli ve 12028 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 27 Kasım 2026, S. 33443.
+- Tahsilat Genel Tebliği (Seri: C Sıra No: 10), Resmî Gazete, 27 Kasım 2026, S. 33443.
+- 12 Kasım 2025 tarihli ve 10556 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 13 Kasım 2025, S. 33076.
+- Tahsilat Genel Tebliği (Seri: C Sıra No: 9), Resmî Gazete, 13 Kasım 2025, S. 33076.
+- Tahsilat Genel Tebliği (Seri: A Sıra No: 1), Resmî Gazete, 30 Haziran 2007, S. 26568.
+- Tahsilat Genel Tebliği (Seri: A Sıra No: 2), Resmî Gazete, 29 Haziran 2008, S. 26921.
+- PwC Türkiye, Vergi Bülteni 2025/33, 13 Kasım 2025.
+- EY Türkiye, Sosyal Güvenlik ve İş Mevzuatı Sirküleri No: 51, 17 Kasım 2025.
+- Diken, "Kamu borçlarında gecikme faizi düşürüldü", 27 Kasım 2026.`,
+  },
+  {
     slug: "banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari",
     date: "2026-11-26",
     category: "bankacilik",
