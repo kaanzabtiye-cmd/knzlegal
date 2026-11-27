@@ -73,7 +73,7 @@ Son nokta çoğu zaman gözden kaçmaktadır. Tecil faizi indirimi borçlu müke
 
 - Sosyal Güvenlik Kurumu alacakları. 5510 sayılı Kanun m.88 uyarınca Kurum alacaklarının tahsilinde 6183 sayılı Kanunun 51. maddesi uygulanmaz; prim borçlarındaki gecikme cezası ve gecikme zammı m.89'daki özel hükme tabidir. Tecil ise 6183 sayılı Kanun m.48 çerçevesinde yürütüldüğünden, tecil faizindeki indirim Kurum alacaklarının tecilinde de sonuç doğurur. 2025 değişikliğinde uygulama bu yönde olmuştur.
 - Gelir İdaresi Başkanlığının uygulama açıklamaları. Devam eden tecillerde kalan taksitlerin yeniden hesaplanma biçimi uygulamada netleşecektir.
-- Oranların kalıcılığı. Her iki oran idari işlemle belirlenmektedir ve her zaman yeniden değiştirilebilir. Çok yıllı bir tecil planında oranın sabit kalacağı varsayılmamalıdır.
+- Oranların kalıcılığı. Her iki oran idari işlemle belirlenmektedir ve her zaman yeniden değiştirilebilir. Seri: A Sıra No: 1 Tebliğdeki esaslara göre tecil faizi yükseltildiğinde, şartlarına uygun ödenen mevcut tecillerde önceki oran korunmakta, yeni oran yeni taleplere uygulanmaktadır. Gecikme zammı bakımından böyle bir koruma yoktur; ödenmeyen borca, işlediği dönemde geçerli olan oran uygulanır.
 
 ## 8. Sonuç
 
