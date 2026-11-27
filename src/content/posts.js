@@ -23,7 +23,7 @@ Basının bir bölümünde düzenleme, gecikme faizinin %39'dan %29'a düştüğ
 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, vadesinde ödenmeyen kamu alacağı bakımından iki ayrı mali sonuç öngörmektedir.
 
 - Gecikme zammı (m.51). Ödeme süresi içinde ödenmeyen kamu alacağına, vadenin bitiminden itibaren her ay için ayrı ayrı gecikme zammı uygulanır. Ay kesirlerine isabet eden kısım günlük hesaplanır. Oranı belirleme yetkisi Cumhurbaşkanına aittir.
-- Tecil faizi (m.48). Borcun vadesinde ödenmesi veya haczin uygulanması borçluyu çok zor duruma düşürecekse, alacak yazılı başvuru üzerine ve kural olarak teminat karşılığında, 36 ayı geçmemek üzere faiz alınarak tecil edilebilir. Tecil faizi oranını belirleme yetkisi Hazine ve Maliye Bakanlığındadır.
+- Tecil faizi (m.48). Borcun vadesinde ödenmesi veya haczin uygulanması borçluyu çok zor duruma düşürecekse, alacak yazılı başvuru üzerine ve kural olarak teminat karşılığında, 72 ayı geçmemek üzere faiz alınarak tecil edilebilir. Azami süre, 4 Haziran 2026'da yürürlüğe giren 7582 sayılı Kanunla 36 aydan 72 aya çıkarılmıştır. Tecil faizi oranını belirleme yetkisi Hazine ve Maliye Bakanlığındadır.
 
 İki kurumun işlevi farklıdır. Gecikme zammı ödememenin yaptırımıdır; tecil faizi ise idarenin tanıdığı ödeme süresinin bedelidir. Tecil şartlarına uyulmaması hâlinde tecil geçerliliğini yitirir ve alacak gecikme zammıyla birlikte takip edilir.
 
@@ -65,7 +65,7 @@ Son nokta çoğu zaman gözden kaçmaktadır. Tecil faizi indirimi borçlu müke
 
 - Tecil ile gecikme arasındaki fark açılmıştır. Basit yıllık hesapla gecikme zammı %38,4, tecil faizi %29'dur. Aradaki fark önceki oranlarda 5,4 puan iken 9,4 puana çıkmıştır. Vadesi geçmiş borcunu ödeyemeyen bir işletme için tecil, borcu gecikme zammına bırakmaya kıyasla belirgin biçimde daha düşük maliyetlidir.
 - Rakamla. 1.000.000 TL'lik bir borçta bir aylık gecikme zammı 37.000 TL'den 32.000 TL'ye inmiştir. Aynı borç tecil edildiğinde bir yıllık faiz, anapara hiç azalmasa dahi 390.000 TL yerine 290.000 TL olur. Faiz her taksit için ödeme tarihine kadar geçen süre üzerinden hesaplandığından toplam yük bunun altında kalır.
-- Tecil bir hak değil, idarenin takdirine bağlı bir imkândır. 6183 sayılı Kanun m.48 çok zor durum koşulunu ve kural olarak teminatı arar. Teminat olarak en sık başvurulan araçlardan biri banka teminat mektubudur (m.10).
+- Tecil bir hak değil, idarenin takdirine bağlı bir imkândır. 6183 sayılı Kanun m.48 çok zor durum koşulunu ve kural olarak teminatı arar. Tahsil dairesi bazında tecil edilen borç toplamı 10 milyon TL'yi aşmıyorsa teminat aranmaz; aşan kısmın yarısı kadar teminat gösterilir (7582 sayılı Kanun ve 11414 sayılı Karar). Teminat olarak en sık başvurulan araçlardan biri banka teminat mektubudur (m.10).
 - Kamu ihalelerine giren ve hakediş alan şirketler. 6183 sayılı Kanun m.22/A uyarınca belirli ödeme ve işlemlerde vadesi geçmiş borcun bulunmadığının belgelenmesi istenebilmektedir. Tecil edilmiş borç, tecil şartlarına uygun ödendiği sürece bu kapsamda vadesi geçmiş borç sayılmamaktadır. Tecilin ucuzlaması, yüklenici şirketler bakımından nakit yönetiminin ötesinde bir önem taşımaktadır.
 - Devam eden tecili bulunanlar. Kalan taksitlerin faizi yeni orana göre düzeltilecektir. Tahsil dairesinden güncel ödeme tablosunun alınması yerinde olur.
 
@@ -86,6 +86,8 @@ Borçlu şirketler bakımından sonuç açıktır: vadesi geçmiş kamu borcunun
 - 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, m.10, m.22/A, m.48, m.51.
 - 213 sayılı Vergi Usul Kanunu, m.112, m.370, m.371.
 - 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, m.88, m.89.
+- 7582 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun, Resmî Gazete, 4 Haziran 2026, S. 33270.
+- 12 Haziran 2026 tarihli ve 11414 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 13 Haziran 2026, S. 33279.
 - 26 Kasım 2026 tarihli ve 12028 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 27 Kasım 2026, S. 33443.
 - Tahsilat Genel Tebliği (Seri: C Sıra No: 10), Resmî Gazete, 27 Kasım 2026, S. 33443.
 - 12 Kasım 2025 tarihli ve 10556 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 13 Kasım 2025, S. 33076.
