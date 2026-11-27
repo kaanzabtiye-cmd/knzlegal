@@ -165,8 +165,8 @@ export function Constellation({ className, density = 70, color = "212,178,124" }
 
 /** Dönen enlem-boylam ızgarası ve şehir düğümleri: "nerede çalışıyoruz". */
 export function Globe({ cities, dir = "ltr" }) {
-  // Nokta konumları (yüzde): Ankara, Londra, Batı Afrika, Körfez, Doğu Afrika
-  const pos = [[58, 40], [34, 26], [40, 62], [70, 52], [62, 72]];
+  // Nokta konumları (yüzde): Ankara, Londra, Orta Doğu (Suriye ve Irak), Doğu Afrika
+  const pos = [[58, 40], [34, 26], [68, 50], [62, 72]];
   const reduce = useReducedMotion();
   return (
     <div className="globe">
