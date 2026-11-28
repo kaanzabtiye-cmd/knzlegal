@@ -120,7 +120,9 @@ Footer'da TBB Reklam Yasağı Yönetmeliği'ne uygun bilgilendirme metni ve çer
 KVKK aydınlatma metni `/tr/privacy` adresindedir (beş dilde; `/kvkk` buraya yönlenir). Metin her JSON dosyasında `privacy` altındadır:
 `body` satırları makale gövdesiyle aynı biçimi kullanır (`## ` ara başlık, `- ` madde), `updated` son güncelleme tarihidir. Türkçe metin esastır.
 Footer, çerez bildirimi ve iki form (iletişim, kariyer) bu sayfaya bağlanır. Sayfa menüde görünmez: `src/seo.js` içinde `LEGAL_ROUTES` listesindedir.
-Sitede analiz/reklam çerezi yoktur; Google Haritalar ve Google Fonts üçüncü taraf içerik olarak yüklenir. Analiz aracı eklenirse metnin çerez bölümü güncellenmelidir.
+Sitede analiz/reklam çerezi yoktur; Google Haritalar ve Google Fonts üçüncü taraf içerik olarak yüklenir.
+Ziyaret istatistiği Vercel Web Analytics ile tutulur (çerezsiz; `src/main.jsx` içindeki `SiteAnalytics`). Vercel panelinde projenin Analytics sekmesinden açılmış olması gerekir.
+Çerez kullanan bir analiz aracı eklenirse metnin çerez bölümü güncellenmeli ve açık rıza mekanizması kurulmalıdır.
 
 ## Ekip sayfası
 
