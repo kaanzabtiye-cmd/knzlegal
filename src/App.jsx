@@ -1,7 +1,7 @@
 import { Navigate, Route, Routes, useParams } from "react-router-dom";
 import { I18nProvider, LANGS, detectLang } from "./i18n.jsx";
 import Layout from "./components/Layout.jsx";
-import { About, Blog, Career, Contact, Home, NotFound, News, Post, Practice } from "./pages/index.jsx";
+import { About, Blog, Career, Contact, Home, NotFound, News, Post, Practice, Privacy } from "./pages/index.jsx";
 
 function ToAbout() {
   const { lang } = useParams();
@@ -44,6 +44,7 @@ export default function App() {
         <Route path="news" element={<News />} />
         <Route path="career" element={<Career />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="privacy" element={<Privacy />} />
         <Route path="*" element={<NotFound />} />
       </Route>
       <Route path="*" element={<Missing />} />

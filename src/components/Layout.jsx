@@ -94,6 +94,7 @@ function Footer() {
           <div className="footer-col">
             <h4>KNZ Legal</h4>
             {ROUTES.filter((r) => r !== "home" && r !== "practice").map((r) => <Link key={r} to={href(r)}>{t.nav[r]}</Link>)}
+            <Link to={href("privacy")}>{t.privacy.linkLabel}</Link>
           </div>
           <div className="footer-col">
             <h4>{t.contact.title}</h4>
@@ -113,7 +114,7 @@ function Footer() {
 }
 
 function CookieBar() {
-  const { t } = useI18n();
+  const { t, href } = useI18n();
   const [show, setShow] = useState(false);
   useEffect(() => { try { setShow(!localStorage.getItem("knz-cookie")); } catch (e) { setShow(true); } }, []);
   const choose = (v) => { try { localStorage.setItem("knz-cookie", v); } catch (e) {} setShow(false); };
@@ -121,7 +122,7 @@ function CookieBar() {
   return (
     <div className="cookie" role="dialog" aria-live="polite">
       <h4>{t.footer.cookieTitle}</h4>
-      <p>{t.footer.cookieText}</p>
+      <p>{t.footer.cookieText} <Link to={href("privacy")}>{t.privacy.linkLabel}</Link></p>
       <div className="cookie-actions">
         <button className="btn btn-ink btn-sm" type="button" onClick={() => choose("accept")}>{t.footer.accept}</button>
         <button className="btn btn-outline btn-sm" type="button" onClick={() => choose("decline")}>{t.footer.decline}</button>

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Navigate, useLocation, useParams } from "react-router-dom";
 import { Seo, useI18n } from "../i18n.jsx";
 import { posts, postsFor } from "../content/posts.js";
-import { Arrow, ContactSection, ComposedNotice, CopyButton, Photo, PostBody, PostCard, PracticeCard, SectionHead } from "../components/Shared.jsx";
+import { Arrow, ContactSection, ComposedNotice, CopyButton, Photo, PostBody, PostCard, PracticeCard, PrivacyNote, SectionHead } from "../components/Shared.jsx";
 import { OFFICE_EMAIL, PHONES, SOCIAL } from "../components/Layout.jsx";
 import { IMAGES } from "../content/images.js";
 import { Constellation, Counter, Drift, EASE, Globe, HorizontalRail, Item, Marquee, Parallax, PinnedShowcase, ReadingBar, Rise, ScrollHero, Stagger, WordFill, Words, motion, useDesktop } from "../components/Motion.jsx";
@@ -541,9 +541,32 @@ export function Career() {
               <div className="field"><label htmlFor="cEmail">{c.email}</label><input id="cEmail" type="email" autoComplete="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} /></div>
               <div className="field"><label htmlFor="cCv">{c.cv}</label><input id="cCv" type="file" accept=".pdf,.doc,.docx" /></div>
               <div className="form-actions"><button className="btn btn-gold" type="submit">{c.cta} <Arrow dir={dir} /></button></div>
+              <PrivacyNote />
               {result?.error && <div className="notice"><p>{result.error}</p></div>}
               {result?.text && <ComposedNotice text={result.text} subject={c.subtitle} success={c.success} />}
             </form>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
+
+/* ---------------- KVKK aydınlatma metni ---------------- */
+/** Metin her dil dosyasında "privacy" altındadır; Türkçe metin esastır, diğer dillerde bunu belirten not çıkar. */
+export function Privacy() {
+  const { t, fmtDate } = useI18n();
+  const p = t.privacy;
+  return (
+    <>
+      <Seo route="privacy" />
+      <PageHero eyebrow={t.brand.name} title={p.title} sub={p.heroSub} />
+      <section className="section">
+        <div className="wrap">
+          <div className="article-body legal-body">
+            {p.langNote && <div className="note">{p.langNote}</div>}
+            <PostBody body={p.body.join("\n")} />
+            <p className="source">{p.updatedLabel}: <time dateTime={p.updated}>{fmtDate(p.updated)}</time></p>
           </div>
         </div>
       </section>

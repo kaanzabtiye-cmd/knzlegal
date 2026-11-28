@@ -316,6 +316,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.knzlegal.com/tr/contact"/>
   </url>
   <url>
+    <loc>https://www.knzlegal.com/tr/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.knzlegal.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.knzlegal.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.knzlegal.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.knzlegal.com/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.knzlegal.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.knzlegal.com/tr/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.knzlegal.com/en/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.knzlegal.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.knzlegal.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.knzlegal.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.knzlegal.com/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.knzlegal.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.knzlegal.com/tr/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.knzlegal.com/fr/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.knzlegal.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.knzlegal.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.knzlegal.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.knzlegal.com/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.knzlegal.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.knzlegal.com/tr/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.knzlegal.com/ar/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.knzlegal.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.knzlegal.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.knzlegal.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.knzlegal.com/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.knzlegal.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.knzlegal.com/tr/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.knzlegal.com/ru/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.knzlegal.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.knzlegal.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.knzlegal.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.knzlegal.com/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.knzlegal.com/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.knzlegal.com/tr/privacy"/>
+  </url>
+  <url>
     <loc>https://www.knzlegal.com/tr/practice/sirketler-hukuku</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.knzlegal.com/tr/practice/sirketler-hukuku"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.knzlegal.com/en/practice/corporate-law"/>

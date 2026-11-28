@@ -117,7 +117,10 @@ Google IndexNow kullanmaz; Google için `sitemap.xml` ve Search Console yeterlid
 ## Hukuki not
 
 Footer'da TBB Reklam Yasağı Yönetmeliği'ne uygun bilgilendirme metni ve çerez tercihi (kabul/ret) bulunur.
-KVKK aydınlatma metni ve çerez politikası sayfalarını eklemek isterseniz `pages/index.jsx`'e iki statik sayfa eklemeniz yeterli.
+KVKK aydınlatma metni `/tr/privacy` adresindedir (beş dilde; `/kvkk` buraya yönlenir). Metin her JSON dosyasında `privacy` altındadır:
+`body` satırları makale gövdesiyle aynı biçimi kullanır (`## ` ara başlık, `- ` madde), `updated` son güncelleme tarihidir. Türkçe metin esastır.
+Footer, çerez bildirimi ve iki form (iletişim, kariyer) bu sayfaya bağlanır. Sayfa menüde görünmez: `src/seo.js` içinde `LEGAL_ROUTES` listesindedir.
+Sitede analiz/reklam çerezi yoktur; Google Haritalar ve Google Fonts üçüncü taraf içerik olarak yüklenir. Analiz aracı eklenirse metnin çerez bölümü güncellenmelidir.
 
 ## Ekip sayfası
 

@@ -114,6 +114,12 @@ export function ComposedNotice({ text, subject, success }) {
   );
 }
 
+/** Formların altındaki kısa bilgilendirme: KVKK aydınlatma metnine bağlantı (onay kutusu değil; aydınlatma rızadan ayrıdır). */
+export function PrivacyNote() {
+  const { t, href } = useI18n();
+  return <p className="form-privacy">{t.privacy.formNote} <Link to={href("privacy")}>{t.privacy.linkLabel}</Link></p>;
+}
+
 export function ContactSection({ presetSubject, compact = false }) {
   const { t } = useI18n();
   const [form, setForm] = useState({ name: "", email: "", msg: presetSubject ? presetSubject + ": " : "" });
@@ -136,6 +142,7 @@ export function ContactSection({ presetSubject, compact = false }) {
               <div className="field"><label htmlFor="mEmail">{t.contact.email}</label><input id="mEmail" name="email" type="email" autoComplete="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} /></div>
               <div className="field"><label htmlFor="mMsg">{t.contact.message}</label><textarea id="mMsg" name="message" value={form.msg} onChange={(e) => setForm({ ...form, msg: e.target.value })} /></div>
               <div className="form-actions"><button className="btn btn-gold" type="submit">{t.contact.send}</button></div>
+              <PrivacyNote />
               {result?.error && <div className="notice"><p>{result.error}</p></div>}
               {result?.text && <ComposedNotice text={result.text} subject="KNZ Legal" success={t.contact.success} />}
             </form>

@@ -1,6 +1,8 @@
 {
   "redirects": [
     { "source": "/kariyer", "destination": "/tr/career", "permanent": true },
+    { "source": "/kvkk", "destination": "/tr/privacy", "permanent": true },
+    { "source": "/:lang(tr|en|fr|ar|ru)/kvkk", "destination": "/:lang/privacy", "permanent": true },
     { "source": "/:lang(tr|en|fr|ar|ru)/people", "destination": "/:lang/about#kaan", "permanent": true },
     { "source": "/:lang(tr|en|fr|ar|ru)/people/:path*", "destination": "/:lang/about#kaan", "permanent": true }
   ]

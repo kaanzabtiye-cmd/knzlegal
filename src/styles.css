@@ -714,3 +714,10 @@ html[lang="ar"] .press-body .tag { letter-spacing: 0; }
 
 .edu-line { color: var(--ink-2); font-size: .95rem; line-height: 1.8; margin: 0; }
 .profile-main .lead { font-family: var(--font-head); font-size: 1.45rem; line-height: 1.45; font-weight: 500; border-inline-start: 3px solid var(--gold); padding-inline-start: 18px; margin-bottom: 26px; }
+
+/* KVKK: formların altındaki bilgilendirme satırı, çerez bildirimi bağlantısı ve aydınlatma metni sayfası */
+.form-privacy { font-size: .82rem; color: var(--muted); margin: 0; }
+.form-privacy a, .cookie p a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.form-privacy a:hover, .cookie p a:hover { color: var(--ink); }
+.legal-body { margin-inline: auto; }
+.legal-body h2:first-of-type { margin-top: 1.4em; }

@@ -5,7 +5,7 @@ import en from "./content/en.json";
 import fr from "./content/fr.json";
 import ar from "./content/ar.json";
 import ru from "./content/ru.json";
-import { DEFAULT_LANG, LANGS, ROUTES, SITE_URL, pageSeo, routePath } from "./seo.js";
+import { DEFAULT_LANG, LANGS, ROUTES, SITE_URL, isRoute, pageSeo, routePath } from "./seo.js";
 import { posts } from "./content/posts.js";
 
 export const CONTENT = { tr, en, fr, ar, ru };
@@ -42,7 +42,7 @@ export function I18nProvider({ children, lang: forced }) {
       const route = parts[1] || "home";
       let param = parts[2] || null;
       // Bilinmeyen adreslerde (404) dil bağlantıları o dilin ana sayfasına gider.
-      if (!LANGS.includes(parts[0] || lang) || !ROUTES.includes(route) || parts.length > 3) return routePath(to, "home");
+      if (!LANGS.includes(parts[0] || lang) || !isRoute(route) || parts.length > 3) return routePath(to, "home");
       if (route === "blog" && param && !posts.some((x) => x.slug === param)) return routePath(to, "home");
       if (!["practice", "blog"].includes(route) && param) return routePath(to, "home");
       if (route === "practice" && param) {

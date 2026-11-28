@@ -12,6 +12,9 @@ export const DEFAULT_LANG = "tr";
 
 // Dil bağımsız sayfa yolları: /tr/hakkimizda yerine tek biçim /tr/about kullanılır (sitemap ve hreflang sadeliği için).
 export const ROUTES = ["home", "about", "practice", "blog", "news", "career", "contact"];
+// Menüde yer almayan, yalnızca footer ve formlardan bağlanan sayfalar (KVKK aydınlatma metni).
+export const LEGAL_ROUTES = ["privacy"];
+export const isRoute = (r) => ROUTES.includes(r) || LEGAL_ROUTES.includes(r);
 export const routePath = (lang, route, param) =>
   `/${lang}` + (route === "home" ? "" : `/${route}`) + (param ? `/${param}` : "");
 
@@ -90,7 +93,7 @@ const faqPage = (pairs) => ({
  */
 export function pageSeo(content, lang, route = "home", param = null) {
   const t = content[lang];
-  if (!t || !ROUTES.includes(route)) return null;
+  if (!t || !isRoute(route)) return null;
   const home = clip(t.home.p);
   let title = null;
   let description = home;
@@ -154,6 +157,11 @@ export function pageSeo(content, lang, route = "home", param = null) {
     extra.push(breadcrumbs([homeCrumb, [title, paths[lang]]]));
     if (t.contact.faq?.length) extra.push(faqPage(t.contact.faq));
   }
+  else if (route === "privacy") {
+    if (param) return null;
+    title = t.privacy.title; description = t.privacy.heroSub; lastmod = t.privacy.updated;
+    extra.push(breadcrumbs([homeCrumb, [title, paths[lang]]]));
+  }
   else if (param) return null;
   else extra.push({ "@context": "https://schema.org", "@type": "WebSite", name: "KNZ Legal", url: SITE_URL + paths[lang], inLanguage: lang, publisher: { "@id": ORG_ID } });
 
@@ -185,7 +193,7 @@ export function allPages(content) {
   const sets = [];
   const add = (route, paramOf = () => null) =>
     sets.push(Object.fromEntries(LANGS.map((l) => [l, pageSeo(content, l, route, paramOf(l))])));
-  ROUTES.forEach((route) => add(route));
+  [...ROUTES, ...LEGAL_ROUTES].forEach((route) => add(route));
   content[DEFAULT_LANG].practice.items.forEach((_, i) => add("practice", (l) => content[l].practice.items[i].id));
   posts.forEach((p) => add("blog", () => p.slug));
   return sets;
