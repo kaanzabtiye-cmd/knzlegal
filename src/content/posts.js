@@ -3,6 +3,164 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "kamu-borclarinin-tecili-ve-taksitlendirilmesi-6183-m48",
+    date: "2026-11-28",
+    category: "icra",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Vadesi geçmiş bir vergi borcu, işletme için yalnızca faiz yükü anlamına gelmez. Borç ödenmedikçe gecikme zammı işler, haciz ve satış gündeme gelir, kamu ihalelerine katılım ve hakediş ödemeleri engellenebilir. 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun m.48'de düzenlenen tecil, bu sonuçları borç tamamen ödenmeden durdurabilen başlıca araçtır.
+
+Tecil kurumu 2026 yılında üç değişiklik geçirmiştir. 7582 sayılı Kanun azami tecil süresini 36 aydan 72 aya çıkarmış, 11414 sayılı Cumhurbaşkanı Kararı teminatsız tecil sınırını 10 milyon TL'ye yükseltmiş, Seri: C Sıra No: 10 Tahsilat Genel Tebliği ise tecil faizini yıllık %29'a indirmiştir. Bu yazıda tecil, başvurudan tecilin sona ermesine kadar güncel hâliyle ele alınmaktadır.
+
+> Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz. Değerlendirme 28 Kasım 2026 itibarıyla yürürlükteki mevzuata dayanmaktadır. Tutar, oran ve süreler idari kararlarla sık değiştiğinden, başvurudan önce güncel düzenlemeler ve tahsil dairesinin uygulaması teyit edilmelidir.
+
+## 2. Hukuki Çerçeve
+
+Tecil, vadesi gelmiş bir kamu borcunun ödeme zamanının idare tarafından ertelenmesi ve borcun taksitlere bağlanmasıdır. Dayanak düzenlemeler şunlardır.
+
+- 6183 sayılı Kanun m.48. Kanun kapsamındaki kamu alacakları bakımından genel tecil hükmüdür.
+- 6183 sayılı Kanun m.48/A. Yalnızca vergiye uyumlu mükellefler için öngörülen, koşulları ayrı olan özel tecil rejimidir.
+- Seri: A Sıra No: 1 Tahsilat Genel Tebliği. Tecilin uygulama esaslarını, faiz hesabını ve tecil şartlarına uyulmamasının sonuçlarını düzenler.
+- 2014/1 ve 2016/2 Seri No.lu Tahsilat İç Genelgeleri. Vergi dairelerinde çok zor durumun hangi ölçüyle tespit edileceğini ve hangi alacakların tecil edilmeyeceğini veya kısa süreyle tecil edileceğini belirler.
+
+Tecil, borçlu bakımından bir hak değildir. Tebliğ, tecilin talep üzerine yapıldığını ve idare bakımından zorunlu bir işlem olmadığını belirtmektedir. İdare, alacağın tecil nedeniyle tehlikeye girmemesini, teminat altına alınmasını ve borçlunun faaliyetinin sürmesini birlikte gözetir.
+
+## 3. Tecilin Koşulları
+
+m.48 uyarınca tecil için dört koşul aranır.
+
+- Çok zor durum. Borcun vadesinde ödenmesi, haczin uygulanması veya haczedilen malların paraya çevrilmesi borçluyu çok zor duruma düşürecek olmalıdır.
+- Yazılı talep. Başvuru borçlunun kendisi, kanuni temsilcisi veya bu konuda özel olarak yetkilendirdiği vekili tarafından yapılır.
+- Teminat. Kural olarak teminat gösterilir; teminatsız tecil sınırı 5. bölümde açıklanmıştır.
+- Faiz. Tecil edilen alacağa tecil faizi uygulanır.
+
+Bu koşulların yanında idare borçlunun geçmişine de bakar. Tebliğe göre borç ödememeyi alışkanlık hâline getiren veya gerçekçi olmayan bir ödeme planı öneren borçluların talepleri, çok zor durumda olsalar dahi kabul edilmez.
+
+Her alacak tecil edilmez. 2014/1 Seri No.lu İç Genelge; geçici vergi, özel tüketim vergisi, banka ve sigorta muameleleri vergisi, özel iletişim vergisi ile harç, fon ve pay niteliğindeki bazı alacakları vergi dairelerindeki genel tecil uygulamasının dışında tutmuştur. Katma değer vergisi başlangıçta bu listede yer almaktaydı; 2016/2 Seri No.lu İç Genelgeyle tecil kapsamına alınmış, ancak süresi başvuru tarihinden itibaren altı ayla sınırlanmıştır. 2026 yazında uygulanan Seri: B Sıra No: 20 Tebliğ bu sınırları kendi kapsamı bakımından esnetmiş, katma değer vergisi ile banka ve sigorta muameleleri vergisi borçlarına on iki taksit imkânı tanımıştır.
+
+## 4. Çok Zor Durumun Ölçülmesi ve Tecil Süresi
+
+Kanun çok zor durumu tanımlamamıştır. Vergi dairelerinde ölçü likidite oranıdır.
+
+- Bilanço esasına göre defter tutanlar. Dönen varlıklardan stoklar çıkarılır ve sonuç kısa vadeli yabancı kaynaklara bölünür.
+- İşletme hesabı esasına göre defter tutanlar. Kasa, banka ve kısa vadeli alacakların toplamı kısa vadeli borçlara bölünür.
+
+2014/1 Seri No.lu İç Genelgeye göre oran 1'in üzerindeyse borç tecil edilmez; oran düştükçe tanınabilecek azami süre uzar. Bu Genelgede süreler 18 ve 36 ay olarak belirlenmişti. Azami sürenin 72 aya çıkmasından sonra yayımlanan Seri: B Sıra No: 20 Tebliğ, kendi kapsamındaki başvurular için şu kademeleri öngörmüştür.
+
+- Likidite oranı 0,50 veya üzerinde ise 36 taksit.
+- Likidite oranı 0,30 ile 0,50 arasında ise 48 taksit.
+- Likidite oranı 0,30 veya altında ise 72 taksit.
+
+Söz konusu Tebliğ 31 Ağustos 2026'ya kadar yapılan başvuruları kapsamaktaydı. Bu tarihten sonraki genel başvurularda 72 ay yalnızca kanuni üst sınırdır; somut süre, tecile yetkili makamın borçlunun mali durumuna ilişkin değerlendirmesine göre belirlenir. Borçlunun dilekçesinde talep ettiği süreden daha uzun bir süre verilmez.
+
+## 5. Teminat
+
+Teminat, tecilin en çok yanlış bilinen koşuludur. Güncel kural şöyledir.
+
+- Teminatsız tecil sınırı. Borçlunun aynı tahsil dairesine olan ve tecil edilen borçlarının toplamı 10 milyon TL'yi aşmıyorsa teminat aranmaz. Kanundaki tutar 7582 sayılı Kanunla 50.000 TL'den 1 milyon TL'ye çıkarılmış, 11414 sayılı Karar bu tutarı on katına yükseltmiştir.
+- Teminat tutarı. Sınırın aşılması hâlinde, aşan kısmın yarısı kadar teminat gösterilir. 16 milyon TL'lik bir tecilde zorunlu teminat 3 milyon TL'dir.
+- Sınır tahsil dairesi bazında uygulanır. Birden fazla vergi dairesine borcu bulunan borçlu bakımından her daire ayrı değerlendirilir.
+
+Teminat olarak kabul edilen değerler m.10'da sayılmıştır. Para, bankalarca verilen süresiz teminat mektupları, Hazine tahvil ve bonoları ile idarece haczedilen menkul ve gayrimenkul mallar bunların başlıcalarıdır.
+
+Uygulamada iki nokta önem taşır. Birincisi, tecilden önce haciz uygulanmışsa haczedilen mal, değeri kadar teminat yerine geçer; borçlunun ayrıca teminat mektubu getirmesi gerekmeyebilir. İkincisi, teminat ve hacizler ödemeyle birlikte çözülür. Hacizli malların değeri borcu karşılıyorsa yapılan ödemeler oranında haciz kaldırılır ve buna isabet eden teminat iade edilir.
+
+Banka teminat mektubu verilmişse, tecil süresince komisyonun işlemeye devam edeceği ve borç azaldıkça mektubun kısmen veya tamamen iadesinin ayrıca talep edilmesi gerektiği gözden kaçırılmamalıdır.
+
+## 6. Tecil Faizi ve Hesabı
+
+Tecil faizi 27 Kasım 2026'dan itibaren yıllık %29'dur. Hesap basit faiz esasına göre ve her taksit için ayrı yapılır: taksit tutarı, yıllık oran ve başvuru tarihinden o taksitin ödeme tarihine kadar geçen gün sayısı çarpılır, sonuç 36.000'e bölünür. Faiz borcun tamamı üzerinden değil, her taksitin kendi tutarı üzerinden hesaplandığı için ilk taksitlerin faizi düşük, son taksitlerin faizi yüksektir.
+
+Örnek olarak 1.200.000 TL'lik bir borcun on iki eşit taksite bağlandığı, başvurunun vade tarihinde yapıldığı ve ayların otuz gün olduğu varsayılsın. Birinci taksitin faizi yaklaşık 2.417 TL, on ikinci taksitin faizi 29.000 TL, toplam tecil faizi 188.500 TL olur. Aynı borç tecil edilmeyip aynı tarihlerde ödenseydi, aylık %3,2 üzerinden işleyecek gecikme zammı 249.600 TL'yi bulurdu.
+
+Üç noktaya dikkat edilmelidir.
+
+- Başvuru tarihine kadar gecikme zammı işler. Tecil faizi başvuru tarihinden itibaren hesaplanır; vadeden başvuruya kadar geçen süre için gecikme zammı borca eklenir. Başvuruyu geciktirmek bu nedenle pahalıdır.
+- Erken ödeme mümkündür. Taksit vadesinden önce ödenirse faiz ödeme tarihine kadar hesaplanır.
+- Oran değişiklikleri. Oran düşürüldüğünde, şartlarına uygun ödenen tecillerin kalan taksitlerine yeni oran yansıtılır. Oran yükseltildiğinde ise bu tecillerde önceki oran korunur; yeni oran yeni taleplere uygulanır.
+
+## 7. Başvuru, Karar ve Ret Hâlinde Yollar
+
+Başvuru, borçlu olunan tahsil dairesine yazılı olarak yapılır. Vergi dairelerinde Tecil ve Taksitlendirme Talep Formu kullanılır; formun eksik doldurulması ve uyarıya rağmen tamamlanmaması ret sebebidir. Tecil yetkisi borç tutarına göre kademelendirilmiştir; yetki sınırını aşan talepler üst makama gönderilir.
+
+İdare talebi kabul edebilir, borçlunun önerdiğinden farklı bir plan bildirebilir veya talebi reddedebilir. Borçlu kendisine bildirilen şartları kabul etmezse tecil yapılmaz.
+
+Ret hâlinde iki imkân vardır.
+
+- Süreli ret. m.48 uyarınca talebi reddedilen borçlu, ret yazısında tanınan ve otuz günü geçemeyen süre içinde borcunu öderse, borç ödeme tarihine kadar faizle tecil edilmiş sayılır. Böylece bu süre için gecikme zammı yerine tecil faizi ödenir. İç Genelgeye göre vergi dairelerinde tanınan süre, makamına göre en fazla yedi veya on beş gündür.
+- Yargı yolu. Ret işlemi idari yargıda iptal davasına konu edilebilir. Vergi borçlarında görevli mahkeme vergi mahkemesidir ve dava açma süresi tebliğden itibaren otuz gündür (2577 sayılı Kanun m.7). İdarenin takdir yetkisi geniş olmakla birlikte, bu yetkinin gerekçeli ve eşitlik ilkesine uygun kullanılıp kullanılmadığı yargı denetimine tabidir. Dava açılması tahsil işlemlerini kendiliğinden durdurmaz; yürütmenin durdurulması ayrıca talep edilmelidir.
+
+## 8. Tecilin Sonuçları
+
+- Cebri takip durur. Tecil süresince borç için haciz ve satış işlemi yapılmaz; mevcut hacizler 5. bölümde açıklanan esaslara göre ödeme yapıldıkça kaldırılır.
+- Gecikme zammı işlemez. Tecil edilen borca tecil süresince yalnızca tecil faizi uygulanır.
+- Borç, vadesi geçmiş borç sayılmaz. m.22/A uyarınca kamu kurumlarından yapılacak bazı ödemelerde ve işlemlerde vadesi geçmiş borcun bulunmadığının belgelenmesi istenir. Tecil edilen borç, tecil şartlarına uygun ödendiği sürece bu kapsamda dikkate alınmaz. Bununla birlikte Tebliğ, tecil edilen borcun yüzde onu ödenmedikçe borcun bulunmadığına ilişkin yazının verilmeyeceğini öngörmektedir. Hakediş bekleyen bir yüklenicinin ödeme planını bu kurala göre kurması gerekir.
+- İhaleye katılım. Kamu İhale Genel Tebliği m.17.4.2 uyarınca vergi idaresince taksitlendirilmiş veya tecil edilmiş borçlar, vadesindeki ödemeler aksatılmadığı sürece kesinleşmiş vergi borcu sayılmaz. Tecil böylece 4734 sayılı Kanun m.10 uyarınca ihale dışı bırakılma riskini de ortadan kaldırır.
+
+## 9. Tecilin Bozulması
+
+Taksitlerin tecil şartlarına uygun ödenmemesi veya değerini yitiren teminatın tamamlanmaması hâlinde tecil geçerliliğini kaybeder ve borcun tamamı muaccel olur. Sonuçları ağırdır: ödenmeyen kısım için gecikme zammı uygulanır, cebri takip kaldığı yerden sürer ve borç yeniden vadesi geçmiş borç niteliği kazanır. Ödenmiş tecil faizi, gecikme zammı uygulanan alacaklarda gecikme zammından mahsup edilir.
+
+İki tolerans mekanizması vardır.
+
+- Tecilin geçerli sayılması. Genel rejimde borçlu, bozulan tecilin geçerli sayılmasını talep edebilir. Talep kabul edilirse faiz ilk başvuru tarihine göre hesaplanır ve yeni bir ödeme planı verilebilir; toplam süre ilk başvurudan itibaren tanınabilecek azami süreyi aşamaz.
+- İki taksit kuralı. Seri: B Sıra No: 20 Tebliğ kapsamındaki tecillerde, bir takvim yılında en fazla iki taksitin süresinde ödenmemesi, aksayan taksit izleyen taksitin süresi içinde faiziyle ödenmek şartıyla ihlal sayılmaz.
+
+Hangi rejimin uygulandığı ödeme planından anlaşılır. Bir taksitin aksaması hâlinde beklenmeden tahsil dairesine başvurulması, tecilin geçerli sayılması imkânının kaybedilmemesi bakımından önemlidir.
+
+## 10. Vergiye Uyumlu Mükellefler: m.48/A
+
+m.48/A, vergi yükümlülüklerini düzenli yerine getirmiş ancak yakın dönemde ödeme güçlüğüne düşmüş mükellefler için ayrı bir rejim öngörür. Başlıca özellikleri şunlardır.
+
+- Kapsam. Vergi dairelerince takip edilen ve vadesi bir yılı geçmemiş vergi, resim, harç ve cezalar ile bunlara bağlı gecikme faizi ve gecikme zammı.
+- Kişi koşulları. En az üç yıldır gelir veya kurumlar vergisi mükellefi olmak ve son üç yılın beyannamelerini süresinde vermiş olmak. Madde, geçmiş tarhiyat ve mahkûmiyetlere ilişkin ek koşullar da arar. Kefiller, ortaklar ve kanuni temsilciler sorumlu oldukları tutarlar için bu maddeden yararlanamaz.
+- Çok zor durum. Nakit oranının 0,1 veya altında, likidite oranının 0,7 veya altında ve kaldıraç oranının 0,7 veya üzerinde olması birlikte aranır.
+- Süre ve faiz. Çok zor durum derecesi yükseldikçe azami süre 60 aya kadar uzar ve tecil faizi genel oranın belirli bir yüzdesine iner.
+- Gecikme zammı yerine Yİ-ÜFE. Başvuru tarihine kadar işlemiş gecikme zammı yerine Yİ-ÜFE aylık değişim oranlarına göre hesaplanan tutar alınır.
+- Teminat. Kanuna göre 500.000 TL'ye kadar teminat aranmaz; aşan kısmın yüzde yirmi beşi kadar teminat gösterilir.
+- İhlal. Tecil şartlarına uyulmaması nedeniyle bozulan tecil, talep hâlinde en fazla iki defa geçerli sayılabilir.
+
+Genel rejimdeki teminatsız tecil sınırının 10 milyon TL'ye, azami sürenin 72 aya çıkmasıyla m.48/A'nın teminat ve süre bakımından sağladığı üstünlük büyük ölçüde azalmıştır. Maddenin bugünkü asıl faydası indirimli faiz ile Yİ-ÜFE uygulamasıdır.
+
+## 11. Sosyal Güvenlik Kurumu Alacakları
+
+5510 sayılı Kanun m.88 uyarınca prim borçlarının tecili de 6183 sayılı Kanun m.48'e göre yapılır; yetkili makam Kurumdur. Kurum, 2026/15 sayılı Genelgeyle azami süreyi 72 aya çıkarmış ve teminatsız tecil sınırını 10 milyon TL olarak uygulamaya başlamıştır. Genelgeye göre likidite oranı 0,51 ile 1,00 arasında olan borçlulara 36 aya, 0,50 ve altında olanlara 72 aya kadar tecil yapılabilmektedir. Vergi borcundan farklı olarak, prim borcunun başvuruya kadar geçen dönemine 5510 sayılı Kanun m.89'daki gecikme cezası ve gecikme zammı uygulanır.
+
+## 12. Başvurudan Önce Kontrol Listesi
+
+- Borcun dökümü. Tahsil dairesinden borç türünü, vadeyi ve işlemiş gecikme zammını gösteren güncel döküm alınmalıdır.
+- Likidite oranı. Son bilanço üzerinden oran hesaplanmalı, talep edilecek süre buna göre belirlenmelidir.
+- Teminat ihtiyacı. Daire bazında tecil edilecek tutar 10 milyon TL'yi aşıyorsa teminatın türü ve maliyeti önceden planlanmalıdır.
+- Nakit akışı. İlk taksitler ve yüzde on eşiği, beklenen hakediş ve tahsilat tarihleriyle birlikte değerlendirilmelidir.
+- Gerçekçi plan. Ödenemeyecek bir plan tecilin bozulmasına ve borcun yeniden gecikme zammına tabi olmasına yol açar.
+- Güncel uygulama. Tecil edilebilecek alacak türleri ve tanınan süreler, başvuru tarihindeki tebliğ ve iç genelgelere göre teyit edilmelidir.
+
+## 13. Sonuç
+
+Tecil, 2026 değişiklikleriyle önceki yıllara göre belirgin biçimde daha erişilebilir hâle gelmiştir. Süre iki katına çıkmış, teminat çoğu işletme bakımından fiilen kalkmış, tecil faizi ile gecikme zammı arasındaki fark açılmıştır. Buna karşılık kurumun niteliği değişmemiştir. Tecil hâlâ idarenin takdirine bağlıdır, çok zor durumun mali verilerle ortaya konulmasını gerektirir ve aksayan taksitler sağlanan avantajları geri alabilir.
+
+Bu nedenle tecil başvurusu bir dilekçe işi olarak değil; borcun dökümü, likidite hesabı, nakit akışı ve varsa ihale ve hakediş takvimiyle birlikte kurulan bir ödeme planı olarak ele alınmalıdır.
+
+## Kaynakça
+
+- 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, m.10, m.22/A, m.48, m.48/A, m.51.
+- 7582 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun, Resmî Gazete, 4 Haziran 2026, S. 33270.
+- 12 Haziran 2026 tarihli ve 11414 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 13 Haziran 2026, S. 33279.
+- Tahsilat Genel Tebliği (Seri: A Sıra No: 1), Resmî Gazete, 30 Haziran 2007, S. 26568.
+- Tahsilat Genel Tebliği (Seri: A Sıra No: 10), Resmî Gazete, 23 Mart 2018, S. 30369.
+- Tahsilat Genel Tebliği (Seri: B Sıra No: 20), Resmî Gazete, 16 Haziran 2026, S. 33282.
+- Tahsilat Genel Tebliği (Seri: C Sıra No: 10), Resmî Gazete, 27 Kasım 2026, S. 33443.
+- 26 Kasım 2026 tarihli ve 12028 sayılı Cumhurbaşkanı Kararı, Resmî Gazete, 27 Kasım 2026, S. 33443.
+- Gelir İdaresi Başkanlığı, 2014/1 Seri No.lu Tahsilat İç Genelgesi, 10 Mart 2014.
+- Gelir İdaresi Başkanlığı, 2016/2 Seri No.lu Tahsilat İç Genelgesi, 20 Haziran 2016.
+- Gelir İdaresi Başkanlığı, 6183 Sayılı Kanunun 48 inci Maddesi Kapsamında Tecil ve Taksitlendirme Rehberi.
+- 4734 sayılı Kamu İhale Kanunu, m.10; Kamu İhale Genel Tebliği, m.17.4.
+- 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, m.88, m.89; Sosyal Güvenlik Kurumu, 2026/15 sayılı Genelge, 19 Haziran 2026.
+- 2577 sayılı İdari Yargılama Usulü Kanunu, m.7, m.27.`,
+  },
+  {
     slug: "kamu-alacaklarinda-gecikme-zammi-ve-tecil-faizi-12028-sayili-karar",
     date: "2026-11-27",
     category: "icra",
