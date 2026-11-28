@@ -31,8 +31,8 @@ export function Home() {
       <Words text={t.home.h2} delay={.35} />
       <motion.p className="hero-sub" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .9, delay: 1 }}>{t.home.heroSub}</motion.p>
       <motion.div className="hero-actions" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .9, delay: 1.15 }}>
-        <Link className="btn btn-gold" to={href("practice")}>{t.home.cta}</Link>
-        <Link className="btn btn-ghost" to={href("contact")}>{t.nav.contact} <Arrow dir={dir} /></Link>
+        <Link className="btn btn-gold" to={href("contact")}>{t.home.cta}</Link>
+        <Link className="btn btn-ghost" to={href("practice")}>{t.nav.practice} <Arrow dir={dir} /></Link>
       </motion.div>
     </>
   );

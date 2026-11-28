@@ -14,6 +14,8 @@ export function Words({ text, as: Tag = "h1", className, delay = 0, stagger = 0.
       {words.map((w, i) => (
         <span className="word" key={i} aria-hidden="true">
           <motion.span style={{ display: "inline-block" }} variants={{ hidden: { y: "110%", opacity: 0 }, show: { y: 0, opacity: 1, transition: { duration: .9, ease: EASE } } }}>{w}</motion.span>
+          {/* Kelimeler arası gerçek boşluk: satır sonunda kaldığı için görünmez, ama metni okuyan botlar başlığı bitişik görmez. */}
+          {i < words.length - 1 ? " " : null}
         </span>
       ))}
     </MTag>
