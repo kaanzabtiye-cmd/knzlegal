@@ -1,7 +1,266 @@
 // Blog yazıları. Gövde metinleri Türkçe (mevcut sitedeki gibi); başlık ve özetler
 // her dilin JSON dosyasındaki blog.posts[slug] altında çevrilir.
-// Gövde biçimi: satır başı "## " = ara başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
+// Gövde biçimi: satır başı "## " = ara başlık, "### " = alt başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
+  {
+    slug: "kambiyo-senetlerine-ozgu-haciz-yolunda-odeme-emrine-itiraz-ve-sikayet",
+    date: "2026-11-30",
+    category: "icra",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Kambiyo senetlerine özgü haciz yolu, 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 167 ilâ 170/b maddelerinde düzenlenmiştir. Alacağı çek, poliçe veya bonoya dayanan alacaklı, alacak rehinle temin edilmiş olsa bile bu yola başvurabilir (m.167). Kanun koyucu, kambiyo senedinin tedavül kabiliyetini ve senede duyulan güveni korumak amacıyla bu takip yolunda borçlunun savunma imkânlarını süre, merci ve ispat bakımından daraltmıştır.
+
+Uygulamada hak kayıpları çoğu kez genel haciz yolundaki kuralların bu takipte de geçerli sanılmasından doğar. Yedi günü bulunduğunu ve icra dairesine yapacağı itirazın takibi durduracağını düşünen borçlu, durumu fark ettiğinde beş günlük süre dolmuş ve takip kesinleşmiştir. Bu yazıda, ödeme emrinin tebliğinden sonra başvurulabilecek itiraz ve şikâyet yolları, bunların ispatı, tazminat riskleri ve sürenin kaçırılması hâlinde geriye kalan imkânlar ele alınmaktadır.
+
+> Bu yazı genel bilgilendirme amacıyla hazırlanmıştır ve hukuki danışmanlık niteliği taşımaz. Süreler kısa ve hak düşürücü olduğundan, ödeme emri tebliğ alındığında somut dosyanın gecikmeksizin bir avukatla değerlendirilmesi gerekir. Metin, 30 Kasım 2026 tarihinde yürürlükte olan mevzuata göre yazılmıştır.
+
+## 2. Takip Yolunun Ayırt Edici Özellikleri
+
+Alacaklı, takip talebine senedin aslını ve borçlu sayısı kadar onaylı örneğini ekler (m.167). İcra müdürü senedin kambiyo senedi olduğunu ve vadesinin geldiğini görürse, senet örneğiyle birlikte borçluya ödeme emri gönderir (m.168). Genel haciz yolundan farklar şunlardır.
+
+- Ödeme süresi. Genel haciz yolunda 7 gün, kambiyo takibinde 10 gündür.
+- İtiraz süresi. Genel haciz yolunda 7 gün, kambiyo takibinde 5 gündür.
+- İtirazın yapılacağı yer. Genel haciz yolunda icra dairesi, kambiyo takibinde icra mahkemesidir.
+- İtirazın şekli. Genel haciz yolunda dilekçeyle veya sözlü olarak, kambiyo takibinde yalnızca dilekçeyle yapılır.
+- İtirazın takibe etkisi. Genel haciz yolunda takip kendiliğinden durur. Kambiyo takibinde satış dışındaki işlemler durmaz; durdurma mahkeme kararına bağlıdır.
+
+Genel haciz yoluna ilişkin 61. maddenin ikinci ilâ beşinci fıkraları ile 62 ilâ 72. maddeler, bu faslın hükümlerine aykırı olmadıkça kambiyo takibinde de uygulanır (m.170/b). Gecikmiş itiraz, itiraz sebepleriyle bağlılık, menfi tespit ve istirdat davaları bu atıf sayesinde kambiyo takibinde de gündeme gelir.
+
+## 3. Ödeme Emri ve Süreler
+
+Ödeme emri, borçlunun elindeki bütün imkânları ve bunların sürelerini tek belgede gösterir. İİK m.168 uyarınca ödeme emrinde şu ihtarlar yer alır:
+
+- Borcun ve takip giderlerinin on gün içinde icra dairesinin banka hesabına ödenmesi (bent 2).
+- Senet kambiyo senedi niteliğini taşımıyorsa beş gün içinde icra mahkemesine şikâyet edilmesi (bent 3).
+- Senetteki imza borçluya ait değilse, bunun beş gün içinde ve açıkça icra mahkemesine dilekçeyle bildirilmesi; aksi hâlde imzanın bu takip yolunda borçludan sadır sayılacağı (bent 4).
+- Borçlu olunmadığı, borcun ödendiği veya ertelendiği, alacağın zamanaşımına uğradığı yahut icra dairesinin yetkisiz olduğu iddialarının, sebepleriyle birlikte beş gün içinde icra mahkemesine dilekçeyle bildirilmesi (bent 5).
+- İtiraz edilmez ve borç ödenmezse on gün içinde, itiraz reddedilirse üç gün içinde mal beyanında bulunulması; aksi hâlde hapisle tazyik (bent 6).
+
+Beş günlük süre, imzaya itiraz, borca itiraz, yetki itirazı ve kambiyo hukukuna ilişkin şikâyet bakımından ortaktır. Bu başvuruların tamamı aynı dilekçede ileri sürülebilir.
+
+### 3.1. Sürenin hesabı
+
+Gün olarak belirlenen sürelerde tebliğ günü hesaba katılmaz; son gün resmî tatile rastlarsa süre tatili izleyen ilk iş gününde sona erer (İİK m.19). Örnek olarak ödeme emri 1 Aralık 2026 Salı günü tebliğ edilmişse, beş günlük süre 2 Aralık'ta işlemeye başlar. Beşinci gün 6 Aralık Pazar gününe rastladığından süre 7 Aralık 2026 Pazartesi günü mesai bitiminde dolar. Aynı tebligatta on günlük ödeme süresi 11 Aralık 2026 Cuma günü sona erer.
+
+### 3.2. Elektronik tebligat
+
+Elektronik tebligat adresine gönderilen ödeme emri, adrese ulaştığı tarihi izleyen beşinci günün sonunda tebliğ edilmiş sayılır (7201 sayılı Tebligat Kanunu m.7/a, dördüncü fıkra). İtiraz süresi tebligatın açıldığı gün değil, bu kanuni tarihten sonra işlemeye başlar. Örneğin 27 Kasım 2026 Cuma günü elektronik adrese ulaşan ödeme emri 2 Aralık 2026 Çarşamba günü sonunda tebliğ edilmiş sayılır ve itiraz süresi 7 Aralık 2026 Pazartesi günü dolar. Anayasa Mahkemesi, hükümdeki "tarihi izleyen beşinci günün sonunda" ibaresine yönelik iptal talebini 17.06.2025 tarihli ve E.2025/137, K.2025/129 sayılı kararıyla reddetmiştir.
+
+Tebligatın okunmamış olması sürenin işlemesine engel değildir. Elektronik tebligat adresi bulunan şirketlerde kutunun düzenli izlenmemesi, sürenin fark edilmeden geçmesine yol açabilmektedir.
+
+### 3.3. Usulsüz tebligat
+
+Tebliğ usulüne aykırı yapılmış olsa bile muhatap tebliğe muttali olmuşsa tebligat geçerli sayılır ve muhatabın beyan ettiği tarih tebliğ tarihi kabul edilir (Tebligat Kanunu m.32). Ödeme emrinin usulsüz tebliğ edildiğini öğrenen borçlu, bu hususu icra mahkemesine şikâyet yoluyla bildirerek tebliğ tarihinin düzeltilmesini ister (İİK m.16). Şikâyet süresi öğrenme tarihinden itibaren yedi gündür; ancak itirazların da öğrenme tarihinden itibaren beş gün içinde ve aynı dilekçeyle sunulması, sürenin tartışma konusu olmasını önler.
+
+## 4. İtirazın Mercii, Şekli ve Takibe Etkisi
+
+### 4.1. Merci ve şekil
+
+İtiraz, takibin yürütüldüğü icra dairesinin bağlı olduğu icra mahkemesine dilekçeyle yapılır (m.168, bent 4 ve 5; m.169; m.170). Genel haciz yolundan farklı olarak icra dairesine yapılan beyan veya sözlü itiraz bu takipte sonuç doğurmaz; öğretide de sözlü itirazın geçersiz olduğu ve takibin kesinleşmesine engel olmadığı belirtilmektedir (Helvacı, 2013).
+
+Dilekçenin içeriği bakımından üç noktaya dikkat edilmelidir:
+
+- Borca itiraz sebepleriyle birlikte bildirilir (m.168, bent 5). Borçlu sonraki aşamada itiraz sebeplerini değiştiremez ve genişletemez; bunun tek istisnası senet metninden anlaşılan hususlardır (m.63, m.170/b atfıyla).
+- Borcun yalnızca bir kısmına itiraz eden borçlu, itiraz ettiği kısmı ve miktarı açıkça göstermek zorundadır; aksi hâlde itiraz edilmemiş sayılır (m.62, dördüncü fıkra).
+- İmzanın borçluya ait olmadığı ayrıca ve açıkça ileri sürülmelidir. Yalnızca "borcum yoktur" denilmesi imza itirazı sayılmaz ve imza bu takip bakımından kabul edilmiş olur (m.168, bent 4).
+
+### 4.2. Takibe etkisi
+
+Borca itiraz da imzaya itiraz da satıştan başka icra takip işlemlerini durdurmaz (m.169; m.170). İtiraz süresinde yapılmış olsa bile, ödeme süresi dolduktan sonra alacaklı haciz isteyebilir; borçlunun banka hesaplarına, araçlarına ve taşınmazlarına haciz konulabilir.
+
+Takibin durması iki ihtimalde mümkündür. Birincisi, icra mahkemesinin itiraz hakkındaki kararına kadar takibi geçici olarak durdurmasıdır:
+
+- Borca itirazda mahkeme, dilekçeye eklenen belgelerden borcun ödendiği veya ertelendiği, senet metninden zamanaşımının gerçekleştiği, borçlunun borçlu olmadığı yahut icra dairesinin yetkisiz olduğu kanaatine varırsa geçici durdurma kararı verebilir (m.169/a).
+- İmzaya itirazda mahkeme, dilekçe ve eklerinden itirazı ciddi görürse, alacaklıya tebligat yapılmasını beklemeden evrak üzerinden geçici durdurma kararı verebilir (m.170).
+
+İkincisi, itirazın kabulüdür; itirazın kabulü kararıyla takip durur ve alacaklının genel mahkemede dava açma hakkı saklı kalır (m.169/a; m.170).
+
+Geçici durdurma kararı dilekçeye eklenen belgeler üzerinden verildiğinden, ödeme belgesi, ibraname, protokol veya imza örnekleri gibi delillerin dilekçeyle birlikte sunulması ve geçici durdurma talebinin açıkça yazılması gerekir. Belge eklenmeden verilen dilekçe süreyi korur, ancak haczin devamına engel olmaz.
+
+## 5. Borca İtiraz
+
+### 5.1. Sebepler ve ispat
+
+Borca itiraz, borçlunun borçlu olmadığı, borcun ödendiği (itfa), alacaklının süre verdiği (imhal) veya alacağın zamanaşımına uğradığı iddialarını kapsar (m.168, bent 5). İcra mahkemesi tarafları en geç otuz gün içinde duruşmaya çağırır ve itirazı, borcun bulunmadığının yahut itfa veya imhal edildiğinin resmî veya imzası ikrar edilmiş bir belgeyle ispatlanması hâlinde kabul eder (m.169/a).
+
+İcra mahkemesi sınırlı yetkili bir mercidir; bu aşamada tanık dinlenmez, ticari defter ve hesap incelemesine dayalı geniş bir yargılama yapılmaz. Uygulamada kabul gören belgeler arasında alacaklı imzalı ibraname ve makbuzlar, banka dekontları (senede açıkça bağlanabildiği ölçüde), taraflar arasındaki protokoller ve mahkeme veya icra dairesi önündeki ikrarlar yer alır. Belgeye dayanmayan savunmaların yeri icra mahkemesi değil, genel mahkemede açılacak menfi tespit davasıdır.
+
+Borçlunun sunduğu belgedeki imzayı alacaklı inkâr ederse, mahkeme imza incelemesi yapar (m.68/a usulü). İmzanın alacaklıya ait olduğu anlaşılırsa itiraz kabul edilir ve alacaklı, belgenin ilişkin olduğu değerin yüzde onu oranında para cezasına mahkûm edilir (m.169/a).
+
+### 5.2. Zamanaşımı
+
+Bonoda düzenleyene karşı ileri sürülecek talepler vadeden itibaren üç yılda zamanaşımına uğrar (6102 sayılı Türk Ticaret Kanunu, TTK, m.749; m.778 atfıyla). Çekte hamilin başvuru hakkı, ibraz süresinin bitiminden itibaren üç yıl geçmekle zamanaşımına uğrar (TTK m.814); altı aylık eski süre 2012 yılında 6273 sayılı Kanun'la üç yıla çıkarılmıştır.
+
+Takipten önce gerçekleşen zamanaşımı beş günlük süre içinde borca itiraz olarak ileri sürülmelidir. Senetteki tarihe göre zamanaşımı itirazı yerinde görünüyorsa, alacaklı zamanaşımının kesildiğini veya durduğunu resmî veya imzası ikrar edilmiş bir belgeyle ispat edemediği takdirde itiraz kabul edilir (m.169/a). Takibin kesinleşmesinden sonra gerçekleşen zamanaşımı ise süreye bağlı olmaksızın icra mahkemesinde ileri sürülebilir (m.71, ikinci fıkra; m.33/a atfıyla).
+
+### 5.3. Teminat senedi iddiası
+
+Uygulamada sık karşılaşılan bir savunma, senedin bir sözleşmenin teminatı olarak verildiği ve teminat altına alınan riskin gerçekleşmediğidir. Yargıtay Hukuk Genel Kurulu'na göre teminat iddiası senet metninden anlaşılmıyorsa temel ilişkiye dayanan kişisel bir def'idir ve borca itiraz olarak ileri sürülür; senedin hangi ilişkinin teminatı olduğu, senedin üzerindeki veya arkasındaki yazılarla yahut ayrı bir yazılı belgeyle ispatlanmalıdır (HGK, 10.05.2023, E.2022/12-707, K.2023/423; HGK, 28.03.2018, E.2017/12-1140, K.2018/563). Ayrı bir belgeye dayanılıyorsa, belgenin takip konusu senede vade, düzenleme tarihi ve tutar belirtilerek açıkça atıf yapması aranır (HGK, 22.06.2021, E.2017/12-357, K.2021/824). Buna karşılık senet üzerindeki teminat kaydı ödeme vaadini koşula bağlıyorsa senet kambiyo senedi niteliğini yitirir ve takibin m.170/a uyarınca iptali gündeme gelir (bkz. 7).
+
+Bu içtihat öğretide eleştirilmiştir. Teminat amacıyla düzenlenen kambiyo senetleri ile diğer hukuki sebeplerle düzenlenenler arasında ayrım yapılmasının yasal dayanağının bulunmadığı ileri sürülmektedir (Aydın, 2024); konunun soyutluk ilkesi bakımından değerlendirmesi için Karıksız (2022) çalışmasına bakılabilir. Mevcut içtihat karşısında, teminat senedi düzenlenirken senedin hangi sözleşmenin teminatı olduğunun senet üzerine yazılması veya senedi tutar, vade ve düzenleme tarihiyle tanımlayan imzalı bir protokol yapılması gerekir.
+
+### 5.4. Kişisel def'ilerin sınırı
+
+Senet ciro yoluyla el değiştirmişse, borçlunun lehtarla arasındaki ilişkiden doğan def'ileri yeni hamile karşı ileri sürmesi kural olarak mümkün değildir; bunun istisnası, hamilin senedi iktisap ederken bile bile borçlunun zararına hareket etmiş olmasıdır (TTK m.687). Bu nedenle malın teslim edilmediği veya hizmetin ayıplı olduğu yönündeki savunmalar, senedi devralan üçüncü kişiye karşı çoğu kez sonuç vermez.
+
+## 6. İmzaya İtiraz
+
+İmzaya itiraz, borçlunun senetteki imzanın kendisine ait olmadığını ileri sürmesidir. Beş gün içinde ve açıkça yapılmayan imza itirazı sonradan icra mahkemesinde ileri sürülemez; senetteki imza bu takip yolunda borçludan sadır sayılır (m.168, bent 4).
+
+### 6.1. İnceleme ve ispat yükü
+
+İcra mahkemesi imza incelemesini 68/a maddesinin dördüncü fıkrasındaki usule göre yapar (m.170). Bu usulde karşılaştırmaya esas belgeler toplanır, gerektiğinde borçluya yazı ve imza yazdırılır ve bilirkişi incelemesine başvurulur.
+
+İspat yükü alacaklıdadır. Hukuk Genel Kurulu, takibe girişen ve imzanın borçluya ait olduğunu ileri süren tarafın alacaklı olduğunu, bu iddiayı ispat külfetinin de alacaklıya düştüğünü kabul etmektedir (HGK, 26.04.2006, E.2006/12-259, K.2006/231; aynı yönde HGK, 11.03.2015, E.2013/12-1677, K.2015/1012). Bunun pratik sonucu, imzanın kime ait olduğu konusunda kesin kanaat bildirmeyen bir bilirkişi raporunun alacaklı aleyhine sonuç doğurmasıdır.
+
+Senette birden fazla imza bulunuyorsa, imzalardan birinin sahte olması diğer imza sahiplerinin sorumluluğunu ortadan kaldırmaz (imzaların bağımsızlığı ilkesi, TTK m.677; Helvacı, 2013).
+
+### 6.2. Sonuçlar
+
+Mahkeme imzanın borçluya ait olmadığına kanaat getirirse itirazı kabul eder ve takip durur. Senedi takibe koymada kötü niyeti veya ağır kusuru bulunan alacaklı, takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve alacağın yüzde onu oranında para cezasına mahkûm edilir (m.170).
+
+Mahkeme imzanın borçluya ait olduğuna karar verirse itiraz reddedilir. Takip geçici olarak durdurulmuşsa borçlu, alacağın yüzde yirmisinden aşağı olmamak üzere inkâr tazminatına ve yüzde onu oranında para cezasına mahkûm edilir (m.170). Borçlunun menfi tespit veya istirdat davası açması hâlinde bu tazminat ve para cezasının tahsili dava sonuna kadar ertelenir; davayı kazanan taraf bakımından önceki tazminat ve para cezası kalkar.
+
+İmza itirazı ile menfi tespit davasının birlikte yürütülmesi mümkündür, ancak iki yolda da kaybedilmesi iki ayrı tazminat sonucunu doğurabilir. Anayasa Mahkemesi, imzaya itirazı reddedilen ve ayrıca açtığı menfi tespit davasını da kaybeden borçlunun hem m.170 hem m.72 uyarınca tazminata mahkûm edilmesini mülkiyet hakkı yönünden incelemiş ve başvuruyu oyçokluğuyla kabul edilemez bulmuştur (Bekir Çığlı başvurusu, B. No: 2019/25805, 03.04.2024). Takibin geçici olarak durdurulduğu bir dosyada haksız imza inkârının maliyeti, tazminat ve para cezası birlikte alacağın en az yüzde otuzudur.
+
+## 7. Kambiyo Hukuku Bakımından Şikâyet
+
+Borca ve imzaya itirazdan ayrı olarak borçlu, takip dayanağı senedin kambiyo senedi niteliğini taşımadığını veya alacaklının kambiyo hukuku uyarınca takip hakkının bulunmadığını beş gün içinde icra mahkemesine şikâyet yoluyla bildirebilir (m.168, bent 3; m.170/a). Şikâyette incelenen, alacaklının bu takip yolunu kullanıp kullanamayacağıdır; borcun esası bu aşamada ele alınmaz.
+
+Şikâyete konu olabilecek başlıca hâller şunlardır:
+
+- Senedin zorunlu unsurları eksiktir. Bonoda "bono" veya "emre yazılı senet" ibaresi, kayıtsız ve şartsız belirli bir bedeli ödeme vaadi, lehtarın adı, düzenleme tarihi ve düzenleyenin imzası bulunmalıdır (TTK m.776 ve 777); çekin unsurları TTK m.780 ve 781'de düzenlenmiştir. Düzenleme tarihi bulunmayan veya ödeme vaadi şarta bağlanmış bir senet kambiyo senedi sayılmaz.
+- Çek süresinde ibraz edilmemiştir. Çekten doğan başvuru hakkı, çekin süresinde ibraz edilmiş ve ödenmediğinin usulünce belirlenmiş olmasına bağlıdır (TTK m.796 ve 808).
+- Takibi yapan kişi yetkili hamil değildir. Ciro zinciri kopuksa veya takibi yapan kişi senet üzerinde hak sahibi görünmüyorsa, alacaklının takip hakkı bulunmaz.
+
+İcra mahkemesi, süresinde yapılmış bir şikâyet veya itiraz dolayısıyla önüne gelen işlerde, senedin kambiyo senedi niteliği taşımadığını veya alacaklının takip hakkının bulunmadığını kendiliğinden dikkate alarak takibi iptal edebilir (m.170/a, ikinci fıkra). Bu yetkinin iki sınırı vardır: başvurunun süresinde yapılmış olması gerekir ve borçlu imza inkârını geri almış yahut borcu kısmen veya tamamen kabul etmişse hüküm uygulanmaz.
+
+Takibin bu nedenle iptali alacağı sona erdirmez. Alacaklı genel haciz yoluyla takip yapabilir veya dava açabilir; ancak kambiyo takibinin sağladığı hız ve ispat üstünlüğünü kaybeder.
+
+## 8. Yetki İtirazı
+
+İcra dairesinin yetkisi bakımından Hukuk Muhakemeleri Kanunu'nun (HMK) yetkiye ilişkin hükümleri kıyasen uygulanır; ayrıca takibe esas sözleşmenin yapıldığı yer icra dairesi de yetkilidir (İİK m.50). Kambiyo takibinde bu, kural olarak borçlunun yerleşim yeri (HMK m.6), birden fazla borçlu varsa bunlardan birinin yerleşim yeri (HMK m.7) ve senette gösterilen ödeme yeri (HMK m.10) icra dairelerinin yetkili olması anlamına gelir.
+
+Yetki itirazı da beş gün içinde, esasa ilişkin itirazlarla birlikte icra mahkemesine yapılır (m.168, bent 5; m.50). Dilekçede yetkili icra dairesinin gösterilmesi gerekir. İcra mahkemesi önce yetki sorununu inceler ve taraflar duruşmaya gelmese bile gereken kararı verir (m.50; m.169/a).
+
+Yetki itirazının kabulü borcu ortadan kaldırmaz; takip yetkili icra dairesinde sürdürülür. Bu nedenle esasa ilişkin itiraz ve şikâyetlerin de aynı dilekçede ileri sürülmesi gerekir.
+
+## 9. Tazminat ve Para Cezası
+
+Kambiyo takibinde itiraz, her iki taraf için de mali risk taşır. Kanun'un öngördüğü yaptırımlar aşağıda özetlenmiştir.
+
+- Borca itirazın esasa ilişkin nedenlerle kabulü. Kötü niyeti veya ağır kusuru bulunan alacaklı, alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkûm edilir (m.169/a).
+- Borca itirazın reddi. Takip geçici olarak durdurulmuşsa borçlu, alacaklının talebi üzerine alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkûm edilir (m.169/a).
+- İmzaya itirazın kabulü. Senedi takibe koymada kötü niyeti veya ağır kusuru bulunan alacaklı, alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve yüzde onu oranında para cezasına mahkûm edilir (m.170).
+- İmzaya itirazın reddi. Takip geçici olarak durdurulmuşsa borçlu, alacağın yüzde yirmisinden aşağı olmamak üzere inkâr tazminatına ve yüzde onu oranında para cezasına mahkûm edilir (m.170).
+- Borçlunun sunduğu belgedeki imzanın alacaklı tarafından haksız inkârı. İmzanın alacaklıya ait olduğu anlaşılırsa alacaklı, belge değerinin yüzde onu oranında para cezasına mahkûm edilir (m.169/a).
+- Menfi tespit davasının borçlu lehine sonuçlanması. Takibin haksız ve kötü niyetli olduğu anlaşılırsa alacaklı, alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkûm edilir (m.72).
+- Menfi tespit davasının alacaklı lehine sonuçlanması. İhtiyati tedbir nedeniyle alacağını geç alan alacaklı lehine, alacağın yüzde yirmisinden aşağı olmamak üzere tazminata hükmedilir (m.72).
+
+İtirazı reddedilen borçlu aleyhine tazminata hükmedilmesi, Kanun'un metnine göre takibin geçici olarak durdurulmuş olmasına bağlıdır. Geçici durdurma borçluyu haciz baskısından korur, ancak itirazın reddi hâlinde tazminat sorumluluğunu da doğurur. Alacaklı aleyhine tazminat için ise itirazın kabul edilmesi yeterli değildir; alacaklının kötü niyetli veya ağır kusurlu olduğunun da ortaya konulması gerekir.
+
+Tarafların genel mahkemede dava açması hâlinde (borçlu bakımından menfi tespit veya istirdat, alacaklı bakımından alacak davası) icra mahkemesinin hükmettiği tazminatın tahsili dava sonuna kadar ertelenir ve davayı kazanan taraf bakımından önceki tazminat kalkar (m.169/a; m.170).
+
+## 10. Sürenin Kaçırılması Hâlinde Kalan Yollar
+
+Beş günlük süre geçtiğinde takip kesinleşir ve icra mahkemesindeki itiraz yolu kapanır. Borçlunun bu aşamadan sonra başvurabileceği yollar aşağıdadır.
+
+### 10.1. Gecikmiş itiraz
+
+Kusuru olmaksızın bir engel nedeniyle süresinde itiraz edemeyen borçlu, engelin kalktığı günden itibaren üç gün içinde ve en geç paraya çevirme işlemi bitinceye kadar itiraz edebilir. Başvuruda mazeret ve delilleri ile itiraz sebepleri birlikte bildirilir (m.65; m.170/b atfıyla). Tebligatın geç fark edilmesi veya iş yoğunluğu kusursuz engel sayılmaz.
+
+### 10.2. Usulsüz tebligat şikâyeti
+
+Ödeme emri usulüne aykırı tebliğ edilmişse, tebliğ tarihinin düzeltilmesi istenerek itiraz süresi yeniden kazanılabilir (bkz. 3.3).
+
+### 10.3. Menfi tespit davası
+
+Borçlu, takip sırasında genel mahkemede borçlu olmadığının tespitini isteyebilir (m.72). Takipten sonra açılan menfi tespit davasında takip ihtiyati tedbirle durdurulamaz; borçlu ancak gecikmeden doğan zararları karşılamak ve alacağın yüzde on beşinden aşağı olmamak üzere teminat göstererek, icra veznesine giren paranın alacaklıya ödenmemesini isteyebilir. Menfi tespit davası genel hükümlere göre görülür ve icra mahkemesindeki dar inceleme sınırı burada geçerli değildir; bununla birlikte senede karşı ileri sürülen iddiaların kural olarak yazılı delille ispatı gerekir (HMK m.201). Ticari dava niteliğindeki menfi tespit ve istirdat davalarında dava açılmadan önce arabulucuya başvurulması dava şartıdır (TTK m.5/A; 7445 sayılı Kanun'la değişik).
+
+### 10.4. İstirdat davası
+
+Borçlu olmadığı parayı cebri icra tehdidi altında ödemek zorunda kalan kişi, ödeme tarihinden itibaren bir yıl içinde paranın geri verilmesini dava edebilir (m.72). Dava, takibi yapan icra dairesinin bulunduğu yer veya davalının yerleşim yeri mahkemesinde açılır.
+
+### 10.5. Kesinleşmeden sonra itfa, imhal ve zamanaşımı
+
+Takip kesinleştikten sonra borcun ödendiğini veya alacaklının süre verdiğini noterden onaylı veya imzası ikrar edilmiş bir belgeyle ispat eden borçlu, takibin iptalini veya ertelenmesini her zaman icra mahkemesinden isteyebilir; kesinleşmeden sonraki zamanaşımı iddiası da süreye bağlı değildir (m.71).
+
+## 11. Kanun Yolu
+
+İcra mahkemesinin itiraz hakkındaki kararına karşı, kanuni parasal sınırın üzerindeki işlerde, tebliğden itibaren iki hafta içinde istinaf yoluna başvurulabilir (m.363). İtirazın reddi kararına karşı istinafa başvurulması hiçbir icra işlemini durdurmaz; borçlunun takibi durdurabilmesi için m.33'ün üçüncü fıkrası uyarınca teminat göstermesi gerekir (m.169/a).
+
+## 12. Ödeme Emri Tebliğ Edildiğinde Kontrol Listesi
+
+- Tebliğ tarihini ve tebliğ şeklini belirleyin; elektronik tebligatta adrese ulaşma tarihine beş gün ekleyin.
+- Beş günlük sürenin son gününü takvime işleyin ve dilekçeyi son güne bırakmayın.
+- Senedin örneğini inceleyin: zorunlu unsurlar tam mı, vade gelmiş mi, zamanaşımı dolmuş mu, çek süresinde ibraz edilmiş mi?
+- İmzanın size veya şirket yetkilisine ait olup olmadığını ve imza tarihindeki temsil yetkisini kontrol edin.
+- Ödeme, ibra, erteleme veya teminat ilişkisini gösteren yazılı belgeleri toplayın.
+- Takibin açıldığı icra dairesinin yetkili olup olmadığını değerlendirin.
+- İtiraz ve şikâyetlerin tamamını tek dilekçede, sebepleri ve belgeleriyle birlikte icra mahkemesine sunun; geçici durdurma talebini ayrıca belirtin.
+- Mal beyanı yükümlülüğünü gözden kaçırmayın: itiraz edilmemiş ve borç ödenmemişse süre on gün, itirazın reddi hâlinde üç gündür.
+- İtirazın belgeyle ispatı mümkün değilse menfi tespit davası ve teminat imkânını değerlendirin.
+
+## 13. Sıkça Sorulan Sorular
+
+### Kambiyo senedine dayalı ödeme emrine kaç gün içinde itiraz edilir?
+
+Ödeme emrinin tebliğinden itibaren beş gün içinde. Süre tebliğ gününü izleyen günden başlar; son gün resmî tatile rastlarsa izleyen ilk iş gününde dolar. Elektronik tebligatta tebliğ, adrese ulaşma tarihini izleyen beşinci günün sonunda yapılmış sayılır.
+
+### İtiraz nereye yapılır?
+
+Takibin yürütüldüğü icra dairesinin bağlı olduğu icra mahkemesine, dilekçeyle. İcra dairesine yapılan itiraz bu takip yolunda sonuç doğurmaz.
+
+### İtiraz edilince haciz durur mu?
+
+Kendiliğinden durmaz. İtiraz yalnızca satışı engeller; haciz ve diğer işlemler devam eder. Takibin durması için icra mahkemesinin geçici durdurma kararı vermesi veya itirazı kabul etmesi gerekir.
+
+### Senetteki imza bana ait değilse ne yapmalıyım?
+
+Beş gün içinde icra mahkemesine verilecek dilekçede imzanın size ait olmadığını açıkça belirtmeniz gerekir. İmzanın size ait olduğunu ispat yükü alacaklıdadır; ancak imza size ait çıkarsa ve takip geçici olarak durdurulmuşsa, alacağın en az yüzde yirmisi oranında tazminat ve yüzde onu oranında para cezası söz konusu olur.
+
+### Senedi teminat olarak vermiştim; bunu ileri sürebilir miyim?
+
+Sürebilirsiniz, ancak icra mahkemesinde bu iddia yalnızca senet üzerindeki kayıtla veya senede açıkça atıf yapan yazılı bir belgeyle ispat edilebilir. Böyle bir belge yoksa iddianın yeri menfi tespit davasıdır.
+
+### Beş günlük süreyi kaçırdım; yapabileceğim bir şey var mı?
+
+Kusursuz bir engel varsa gecikmiş itiraz, tebligat usulsüzse şikâyet yolu açıktır. Bunların dışında menfi tespit davası açılabilir; borç ödenmişse ödeme tarihinden itibaren bir yıl içinde istirdat davası açılabilir.
+
+## 14. Sonuç
+
+Kambiyo senetlerine özgü haciz yolunda borçlunun savunma imkânları genel haciz yoluna göre dardır. İtiraz süresi beş gündür, itiraz icra mahkemesine dilekçeyle yapılır, ispat kural olarak belgeye dayanır ve itiraz satış dışındaki işlemleri durdurmaz.
+
+Borçlunun, ödeme emrini tebliğ aldığı günden itibaren hangi yola başvuracağını belirlemesi ve dilekçesini belgeleriyle birlikte sunması gerekir. Alacaklının takipten önce senedi zorunlu unsurlar, ciro zinciri, ibraz ve zamanaşımı yönünden denetlemesi ise takibin iptali ve tazminat riskini azaltır.
+
+## Kaynakça
+
+### Mevzuat
+
+- 2004 sayılı İcra ve İflas Kanunu, Resmî Gazete, 19 Haziran 1932, S. 2128 (m.16, 19, 33, 33/a, 50, 61 ilâ 72, 167 ilâ 170/b, 363).
+- 6102 sayılı Türk Ticaret Kanunu, Resmî Gazete, 14 Şubat 2011, S. 27846 (m.5/A, 677, 687, 749, 776 ilâ 781, 796, 808, 814).
+- 6100 sayılı Hukuk Muhakemeleri Kanunu, Resmî Gazete, 4 Şubat 2011, S. 27836 (m.6, 7, 10, 201).
+- 7201 sayılı Tebligat Kanunu, Resmî Gazete, 19 Şubat 1959, S. 10139 (m.7/a, 32).
+- 7445 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun, Resmî Gazete, 5 Nisan 2023, S. 32154.
+
+### Yargı kararları
+
+- Anayasa Mahkemesi, E.2025/137, K.2025/129, 17.06.2025 (Tebligat Kanunu m.7/a, dördüncü fıkra).
+- Anayasa Mahkemesi, Bekir Çığlı başvurusu, B. No: 2019/25805, 03.04.2024, Resmî Gazete, 7 Haziran 2024, S. 32569.
+- Yargıtay Hukuk Genel Kurulu, 10.05.2023, E.2022/12-707, K.2023/423.
+- Yargıtay Hukuk Genel Kurulu, 22.06.2021, E.2017/12-357, K.2021/824.
+- Yargıtay Hukuk Genel Kurulu, 28.03.2018, E.2017/12-1140, K.2018/563.
+- Yargıtay Hukuk Genel Kurulu, 11.03.2015, E.2013/12-1677, K.2015/1012.
+- Yargıtay Hukuk Genel Kurulu, 26.04.2006, E.2006/12-259, K.2006/231.
+
+### Literatür
+
+- Aydın, Alihan: "Kambiyo Senetleri Teminat Amacıyla Düzenlenemez mi? Yargıtay'ın (Özellikle 12. Hukuk Dairesi'nin) İçtihadının Eleştirisi", TBB Dergisi, S. 173, 2024, s. 261-299.
+- Helvacı, Mehmet: "Kambiyo Senetlerine Özgü Takip Yolları", İstanbul Üniversitesi Hukuk Fakültesi Mecmuası, C. LXXI, S. 2, 2013, s. 165-192.
+- Karıksız, Muhammet Can: "Teminat Amacıyla Düzenlenen Kambiyo Senetleri ve Soyutluk İlkesi", Erzincan Binali Yıldırım Üniversitesi Hukuk Fakültesi Dergisi, C. 26, S. 2, 2022, s. 675-722.`,
+  },
   {
     slug: "kamu-borclarinin-tecili-ve-taksitlendirilmesi-6183-m48",
     date: "2026-11-28",

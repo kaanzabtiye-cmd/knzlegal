@@ -79,6 +79,7 @@ export function PostBody({ body }) {
     const line = raw.replace(/\r$/, "");
     if (!line.trim()) { ul = null; return; }
     if (line.startsWith("## ")) { ul = null; blocks.push(<h2 key={i}>{line.slice(3)}</h2>); }
+    else if (line.startsWith("### ")) { ul = null; blocks.push(<h3 key={i}>{line.slice(4)}</h3>); }
     else if (line.startsWith("- ")) {
       if (!ul) { ul = []; blocks.push(<ul key={i}>{ul}</ul>); }
       ul.push(<li key={i}>{line.slice(2)}</li>);

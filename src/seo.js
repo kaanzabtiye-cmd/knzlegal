@@ -87,6 +87,21 @@ const faqPage = (pairs) => ({
   mainEntity: pairs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
 });
 
+// Yazı gövdesindeki "### Soru?" alt başlıkları ve hemen altındaki paragraflar ([soru, cevap] çiftleri).
+const postFaq = (body) => {
+  const pairs = [];
+  let q = null;
+  let a = [];
+  const flush = () => { if (q && a.length) pairs.push([q, a.join(" ")]); q = null; a = []; };
+  for (const raw of String(body).split("\n")) {
+    const line = raw.trim();
+    if (line.startsWith("#")) { flush(); if (line.startsWith("### ") && line.endsWith("?")) q = line.slice(4); }
+    else if (q && line) a.push(line.replace(/^[-> ]+/, ""));
+  }
+  flush();
+  return pairs;
+};
+
 /**
  * Bir sayfanın başlık, açıklama, canonical ve hreflang verisi.
  * content: { tr, en, fr, ar, ru } JSON içerikleri. Sayfa yoksa null döner.
@@ -148,6 +163,8 @@ export function pageSeo(content, lang, route = "home", param = null) {
       wordCount: String(post.body).split(/\s+/).filter(Boolean).length,
       isPartOf: { "@type": "Blog", name: t.blog.title, url: SITE_URL + routePath(lang, "blog") },
     });
+    const faq = postFaq(post.body);
+    if (faq.length >= 2) extra.push(faqPage(faq));
     extra.push(breadcrumbs([homeCrumb, [t.blog.title, routePath(lang, "blog")], [meta.title, paths[lang]]]));
   }
   else if (route === "news") { title = t.news.title; description = t.news.sub; extra.push(breadcrumbs([homeCrumb, [title, paths[lang]]])); }
