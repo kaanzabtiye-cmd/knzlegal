@@ -3,6 +3,194 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "### " = alt başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi",
+    date: "2026-12-04",
+    category: "bankacilik",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Bir kredi sözleşmesine kefil sıfatıyla atılan imza, kanunun aradığı şekil ve rıza koşulları yerine gelmemişse kefili borç altına sokmaz. 6098 sayılı Türk Borçlar Kanunu (TBK) kefaleti 581 ilâ 603. maddelerinde düzenlemiş ve 818 sayılı Kanun dönemine kıyasla kefili koruyan sıkı geçerlilik şartları getirmiştir. Bu şartların başında kefilin belirli unsurları kendi el yazısıyla yazması (m.583) ve evli kefil bakımından eşin yazılı rızası (m.584) gelir.
+
+Uyuşmazlıkların büyük bölümü, kredi borcunun muaccel hâle gelmesinden sonra kefile karşı başlatılan icra takibinde ortaya çıkar. Banka bakımından eksik alınmış bir kefalet, teminatın kâğıt üzerinde kalması demektir. Kefil bakımından ise aynı eksiklik, takibe karşı ileri sürülebilecek en güçlü savunmadır.
+
+Bu yazı, sözleşmenin imzalandığı anda ve takip aşamasında denetlenmesi gereken noktaları sırasıyla ele almaktadır. 1 Temmuz 2012 tarihinden önce kurulan kefaletlerin geçerliliği, kuruldukları tarihte yürürlükte olan 818 sayılı Borçlar Kanunu'na göre değerlendirilir; aşağıdaki açıklamalar bu tarihten sonra verilen kefaletlere ilişkindir.
+
+> Bu yazı genel bilgilendirme amacıyla hazırlanmıştır ve hukuki danışmanlık niteliği taşımaz. Kefaletin geçerliliği sözleşmenin tarihine, metnine ve tarafların sonraki işlemlerine göre değiştiğinden, her uyuşmazlık kendi belgeleri üzerinden değerlendirilmelidir. Metin, 4 Aralık 2026 tarihinde yürürlükte olan mevzuata göre yazılmıştır. Anılan kararların bir bölümüne, kararlardan yapılan yayımlanmış alıntılar üzerinden ulaşılmıştır.
+
+## 2. Şekil Şartı: Yazılı Şekil ve Kefilin El Yazısı (TBK m.583)
+
+Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kanun bununla yetinmemiş, üç unsurun bizzat kefilin el yazısıyla yazılmasını aramıştır:
+
+- Kefilin sorumlu olacağı azami miktar.
+- Kefalet tarihi.
+- Müteselsil kefalet söz konusuysa, bu sıfatla veya aynı anlama gelen bir ifadeyle yükümlülük altına girildiği.
+
+Matbu metne basılmış ya da banka personelince doldurulmuş bir "müteselsil kefil" kaydı bu koşulu karşılamaz. Yargıtay 12. Hukuk Dairesi, azami miktar ile kefalet tarihinin kefilin el yazısıyla yazılmadığı bir kefaleti m.583 uyarınca geçersiz saymıştır (16.03.2023, E.2023/740, K.2023/1758).
+
+Aynı ilke yakın tarihte kanun yararına bozma yoluyla yinelenmiştir. Yargıtay 3. Hukuk Dairesi, kira sözleşmesine ilişkin bir kefalette azami miktar ile tarihin kefilin el yazısıyla yazılmamış olmasını geçersizlik sebebi saymıştır (30.09.2025, E.2025/3440, K.2025/4430; RG 30.12.2025, S. 33123). Kapatılan 19. Hukuk Dairesinin bazı kararlarında sözleşmenin başında yazılı limitin yeterli görüldüğü, miktarın sonradan eklendiğini ileri süren tarafın bunu ispatla yükümlü tutulduğu da görülmektedir (09.10.2017, E.2016/10999, K.2017/6682). Güncel uygulama ise el yazısı koşulunu sıkı biçimde aramaktadır.
+
+Kredi uygulaması bakımından üç nokta ayrıca önem taşır:
+
+- Yetki ve vaat. Kendi adına kefil olma konusunda özel yetki verilmesi ve kefil olma vaadi de aynı şekil koşullarına bağlıdır (m.583/2).
+- Limit artışı. Kefilin sorumluluğunu artıran sonraki değişiklikler, kefalet için öngörülen şekle uyulmadıkça hüküm doğurmaz (m.583/3). Genel kredi sözleşmesinin limiti yükseltilirken kefilden yeni el yazılı beyan alınmamışsa kefil ilk limitle sorumlu kalır.
+- Elektronik imza. 5070 sayılı Elektronik İmza Kanunu m.5/2 uyarınca, banka teminat mektupları ile Türkiye'de yerleşik sigorta şirketlerince düzenlenen kefalet senetleri dışındaki teminat sözleşmeleri güvenli elektronik imzayla kurulamaz. Gerçek kişinin bankaya verdiği kefalet bu nedenle ıslak imza ve el yazısı gerektirir.
+
+## 3. Eşin Rızası (TBK m.584)
+
+Evli bir kişi, mahkemece verilmiş bir ayrılık kararı bulunmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak eşinin yazılı rızasıyla kefil olabilir. Rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır (m.584/1). Hükmün amacı, aile malvarlığını tek eşin iradesiyle üstlenilen kefalet riskine karşı korumaktır.
+
+### 3.1. Rızanın zamanı
+
+Sonradan verilen onay, rıza alınmadan kurulmuş kefaleti kendiliğinden geçerli hâle getirmez. Eksikliği fark eden alacaklı bakımından güvenli yol, rızayı aldıktan sonra kefaleti şekle uygun biçimde yeniden kurmaktır.
+
+### 3.2. Şekil ve kapsam
+
+Rıza yazılı olmalıdır; kanun eş bakımından el yazısı ya da belirli bir içerik aramamıştır. Öğretide, rızanın belirli bir kefalete ilişkin olması gerektiği, genel ve götürü biçimde verilemeyeceği kabul edilmektedir (Özen, s. 438-443).
+
+### 3.3. Sonraki değişiklikler
+
+Kefilin sorumlu olacağı miktarı artırmayan, adi kefaleti müteselsil kefalete dönüştürmeyen ve kefil yararına olan güvenceleri önemli ölçüde azaltmayan değişiklikler için yeniden rıza gerekmez (m.584/2). Bu sonuçlardan birini doğuran değişiklikte, özellikle limit artışında, rıza yeniden alınmalıdır. Yargıtay 19. Hukuk Dairesi, birden fazla sözleşmenin bulunduğu bir uyuşmazlıkta eş rızasının son sözleşme bakımından ayrıca araştırılması gerektiğine hükmetmiştir (11.12.2019, E.2018/375, K.2019/5520).
+
+### 3.4. İcra kefaleti
+
+İcra dairesinde verilen kefalet de aynı kurallara tabidir. Yargıtay 12. Hukuk Dairesi, azami miktar, tarih, el yazısı ve eş rızası bulunmayan icra kefaletini geçersiz saymıştır (15.06.2017, E.2017/4099, K.2017/9461).
+
+### 3.5. Anayasaya uygunluk
+
+Anayasa Mahkemesi, m.584 ile m.603'te yer alan "ve eşin rızasına" ibaresinin iptali istemini reddetmiştir (26.12.2013, E.2013/57, K.2013/162; RG 12.12.2014, S. 29203).
+
+## 4. Eşin Rızasının Aranmadığı Hâller (TBK m.584/3)
+
+Ticari kredilerin büyük bölümünde eş rızası aranmaz; ancak bu sonuç kefilin sıfatına ve kefaletin konusuna bağlıdır. Maddenin ilk hâli ticari hayatı yavaşlattığı gerekçesiyle eleştirilmiş, 28.03.2013 tarihli ve 6455 sayılı Kanun'un 77. maddesiyle (RG 11.04.2013) eklenen üçüncü fıkra aşağıdaki istisnaları getirmiştir.
+
+- Ticaret siciline kayıtlı ticari işletmenin sahibi. Kefalet işletmeyle ilgili olmalıdır.
+- Ticaret şirketinin ortağı veya yöneticisi. Kefalet şirketle ilgili olmalıdır.
+- Esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkâr. Kefalet mesleki faaliyetle ilgili olmalıdır.
+- 5570 sayılı Kanun kapsamındaki faiz destekli krediler. Kredinin bu Kanun kapsamında kullandırılması gerekir.
+- Tarım kredi, tarım satış, esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılan krediler. Kredinin kooperatif ortağına kullandırılması gerekir.
+
+Uygulamada üç nokta belirleyicidir:
+
+- Sıfat kefalet tarihinde aranır. Kefilin sözleşme tarihinde borçlu şirketin ortağı olması yeterlidir. Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi, sonradan ortaklıktan ayrıldığını savunan kefil bakımından eş rızası aranmayacağını ve kefaletin geçerli olduğunu kabul etmiştir (11.03.2026, E.2023/188, K.2026/532).
+- Kefalet, kefilin kendi işletmesi veya şirketiyle ilgili olmalıdır. Yargıtay 11. Hukuk Dairesi, kefilin kendi şirketinin borcu için kefalet vermediği bir olayda istisnanın uygulanamayacağına ve eş rızası bulunmadığından kefaletin geçersiz olduğuna karar vermiştir (26.10.2022, E.2021/3353, K.2022/7428). Şirket kredisine kefil olan aile bireyi ya da üçüncü kişi bakımından da genel kural geçerlidir.
+- İstisna yalnızca eş rızasını kaldırır. m.583'teki el yazısı ve azami miktar koşulları şirket ortağı ve yöneticisi bakımından da aynen aranır.
+
+İstisna, yürürlüğe girmesinden önce kurulan kefaletleri kendiliğinden geçerli kılmaz; geçerlilik, kefaletin kurulduğu tarihteki hukuka göre belirlenir.
+
+## 5. Başka Ad Altında Verilen Kişisel Güvenceler ve Aval (TBK m.603)
+
+Belgenin başlığını değiştirmek kefalet hükümlerinden kaçınmayı sağlamaz. m.603 uyarınca kefaletin şekline, kefil olma ehliyetine ve eşin rızasına ilişkin hükümler, gerçek kişilerce kişisel güvence verilmesine ilişkin olarak başka ad altında yapılan diğer sözleşmelere de uygulanır.
+
+### 5.1. Garanti ve borca katılma
+
+Bir gerçek kişinin "garantör", "müşterek borçlu" veya benzeri bir sıfatla imzaladığı taahhüt, teminat amacı taşıdığı ölçüde aynı geçerlilik denetimine tabidir. Yargıtay 3. Hukuk Dairesi, asıl borçlunun babası tarafından imzalanan sözleşmeyi borca katılma olarak nitelendirmiş ve m.603 gereğince kefalet şekline uyulmadığından geçersiz saymıştır (01.07.2025, E.2024/2835, K.2025/3756). Nitelendirmede belgenin başlığı değil, taahhüdün asıl borca bağlı olup olmadığı esas alınır. Hukuk Genel Kurulu, 818 sayılı Kanun dönemine ilişkin bir uyuşmazlıkta bu ölçütle kefalet saydığı taahhüdü, sorumluluk miktarı gösterilmediği için geçersiz bulmuştur (23.05.2019, E.2017/1731, K.2019/608). m.603 yalnızca gerçek kişileri kapsar; tüzel kişilerin verdiği garantiler bu denetimin dışındadır.
+
+### 5.2. Aval
+
+Kambiyo senedi üzerindeki aval bakımından sonuç farklıdır. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu, m.584'teki eş rızası koşulunun m.603 yoluyla avalde uygulanmayacağına oy çokluğuyla karar vermiştir (20.04.2018, E.2017/4, K.2018/5; RG 16.10.2018, S. 30567). Krediyle birlikte alınan bonoya aval veren kişi, eş rızasının bulunmadığını ileri sürerek sorumluluktan kurtulamaz. Karar öğretide eleştirilmiş olmakla birlikte bağlayıcıdır.
+
+Bu ayrım, bankaların kefaletin yanında avalli bono almasının hukuki sebebini de açıklar. Tüketici işlemlerinde ise 6502 sayılı Kanun'un senet ve şahsi teminatlara ilişkin özel hükümleri (m.4/5 ve m.4/6) ayrıca gözetilmelidir.
+
+## 6. Kefilin Sorumluluğunun Sınırı ve Süresi
+
+Geçerli bir kefalette dahi kefilin sorumluluğu miktar ve süre bakımından sınırlıdır; banka talebinin bu sınırlar içinde kalıp kalmadığı ayrıca denetlenmelidir.
+
+### 6.1. Azami miktar
+
+Kefil her durumda kefalet sözleşmesinde belirtilen azami miktara kadar sorumludur (m.589/1). Aksi kararlaştırılmamışsa bu sınırın içinde asıl borç ile borçlunun kusur veya temerrüdünün yasal sonuçları, kefile zamanında bildirilmiş olmak kaydıyla takip ve dava masrafları, işlemiş bir yıllık ve işlemekte olan yılın akdi faizleri yer alır (m.589/2). Asıl borcun hükümsüzlüğünden doğan zarardan veya ceza koşulundan kefili sorumlu tutan anlaşmalar kesin olarak hükümsüzdür (m.589/4).
+
+### 6.2. Müteselsil kefalet
+
+Müteselsil kefilde alacaklı, borçluyu takip etmeden ve taşınmaz rehnini paraya çevirmeden kefile başvurabilir. Bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması ya da açıkça ödeme güçsüzlüğü içinde olması gerekir (m.586/1). Alacak teslime bağlı taşınır rehni veya alacak rehniyle güvenceye alınmışsa kural olarak önce rehne başvurulur (m.586/2).
+
+### 6.3. On yıllık süre
+
+Gerçek kişinin verdiği her türlü kefalet, sözleşmenin kurulmasından itibaren on yılın geçmesiyle kendiliğinden ortadan kalkar (m.598/3). Süre, en erken kefaletin sona ermesinden bir yıl önce yapılacak ve kefalet şekline uygun yazılı bir açıklamayla, azami on yıllık yeni bir dönem için uzatılabilir (m.598/5). Uzun vadeli ve yenilenen kredi ilişkilerinde bu sürenin takibi banka bakımından ayrı bir yükümlülüktür.
+
+### 6.4. Tüketici kredileri
+
+6502 sayılı Kanun m.4/6 uyarınca tüketicinin edimlerine karşılık alınan şahsi teminatlar, hangi ad altında olursa olsun adi kefalet sayılır. Sözleşmede "müteselsil kefil" yazması bu sonucu değiştirmez; banka kural olarak önce asıl borçluya başvurmak zorundadır (TBK m.585).
+
+### 6.5. Fer'îlik
+
+Asıl borç herhangi bir sebeple sona erdiğinde kefil de borcundan kurtulur (m.598/1).
+
+## 7. Geçersizliğin İleri Sürülmesi
+
+Şekil ve rıza koşulları geçerlilik şartıdır; eksiklik hâlinde kefalet baştan itibaren hüküm doğurmaz. Eksikliğin mahkemece kendiliğinden gözetilip gözetilmeyeceği konusunda Yargıtay 11. Hukuk Dairesinin kararları aynı yönde değildir. Daire, 26.10.2022 tarihli kararında eş rızasının bulunmadığı savunmasını itiraz niteliğinde görmüş ve ilk kez temyizde ileri sürülmesine rağmen dikkate almıştır (E.2021/3353, K.2022/7428, oy çokluğuyla). 15.02.2024 tarihli kararında ise davalıların ileri sürmediği eş rızası eksikliğinin kendiliğinden gözetilemeyeceği sonucuna varmıştır (E.2022/7015, K.2024/1137).
+
+Bu görüş ayrılığı ve icra hukukundaki süreler karşısında, kefilin savunmayı ilk aşamada ve açıkça ileri sürmesi gerekir.
+
+- İlamsız takipte itiraz. Banka çoğunlukla genel haciz yoluyla takip başlatır. Kefil, ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesine itiraz etmelidir (İİK m.62). İtiraz takibi durdurur.
+- İtirazın iptali veya kaldırılması. Banka bir yıl içinde itirazın iptali davası açabilir (İİK m.67) ya da koşulları varsa icra mahkemesinden itirazın kaldırılmasını isteyebilir (İİK m.68, 68/b). Kefaletin geçerliliği bu yargılamada incelenir.
+- Menfi tespit ve istirdat. İtiraz süresi kaçırılmışsa kefil borçlu olmadığının tespitini dava yoluyla isteyebilir; ödeme yapılmışsa bir yıl içinde istirdat davası açılabilir (İİK m.72).
+- Kambiyo takibi. Takip avalli bir bonoya dayanıyorsa kefalete özgü eş rızası savunması dinlenmez. Bu takipte itiraz ve şikâyet süreleri de farklıdır.
+
+### 7.1. Dürüstlük kuralı sınırı
+
+Geçersizlik savunması her durumda korunmaz. Yargıtay 11. Hukuk Dairesi, genel kredi sözleşmesinden yaklaşık üç yıl sonra eşlerinin sözleşmeye muvafakat ettiğini yazılı olarak beyan eden kefillerin, başlangıçtaki rıza eksikliğine dayanmasını hakkın kötüye kullanılması saymıştır (13.05.2024, E.2022/7587, K.2024/3858). Hukuk Genel Kurulu da, borçlu şirketin ortağı ve yöneticisi olan ve "müteselsil kefil" ibaresini kendi el yazısıyla yazan kefilin diğer unsurlardaki el yazısı eksikliğine dayanmasını dürüstlük kuralına aykırı bulan direnme kararını oy çokluğuyla yerinde görmüştür (27.09.2022, E.2020/(19)11-356, K.2022/1160).
+
+Bu kararlar, sonradan verilen onayın kefaleti kendiliğinden geçerli kılmayacağı kuralını kaldırmamakta; kefilin borçlu şirketteki konumunun ve sonraki beyanlarının savunmayı etkisiz bırakabileceğini göstermektedir.
+
+## 8. Uygulama İçin Kontrol Listesi
+
+### 8.1. Alacaklı bakımından (sözleşme kurulurken)
+
+- Azami miktar, kefalet tarihi ve müteselsil kefil ibaresinin kefilin kendi el yazısıyla yazıldığının imza anında teyidi.
+- Kefilin medeni hâlinin güncel nüfus kaydıyla belirlenmesi; evliyse eşin yazılı rızasının kefaletten önce veya aynı anda alınması.
+- m.584/3 istisnasına dayanılıyorsa, kefalet tarihindeki ortaklık veya yöneticilik sıfatını gösteren sicil kaydının dosyada bulundurulması.
+- Her limit artışında yeni el yazılı beyan ve gerekiyorsa yeni eş rızası.
+- On yıllık sürenin takibi; uzatma beyanının son yıl içinde ve kefalet şekline uygun alınması.
+- Belgenin adı garanti veya borca katılma olsa da gerçek kişi bakımından aynı koşulların aranması.
+
+### 8.2. Kefil bakımından (talep veya takip geldiğinde)
+
+- Sözleşme aslının veya onaylı örneğinin incelenmesi; miktar, tarih ve müteselsil kefil ibaresindeki yazının kime ait olduğunun belirlenmesi.
+- Kefalet tarihindeki medeni hâl ile eş rızasının tarihinin karşılaştırılması.
+- Kefalet tarihinde borçlu şirkette ortaklık veya yöneticilik sıfatının bulunup bulunmadığının tespiti.
+- Talep edilen tutarın azami miktarı aşıp aşmadığının, faiz ve masraf kalemlerinin m.589 sınırları içinde kalıp kalmadığının denetimi.
+- Kefaletin kurulmasından itibaren on yılın dolup dolmadığının hesaplanması.
+- Ödeme emri tebliğ edilmişse yedi günlük itiraz süresinin kaçırılmaması.
+- Sonradan imzalanmış muvafakat, teyit veya borç ikrarı niteliğindeki belgelerin gözden geçirilmesi.
+
+## Kaynakça
+
+### Mevzuat
+
+- 6098 sayılı Türk Borçlar Kanunu, Resmî Gazete, 4 Şubat 2011, S. 27836 (m.581 ilâ 603).
+- 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun, Resmî Gazete, 4 Şubat 2011, S. 27836 (m.1).
+- 6455 sayılı Gümrük Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun, Resmî Gazete, 11 Nisan 2013 (m.77).
+- 6502 sayılı Tüketicinin Korunması Hakkında Kanun, Resmî Gazete, 28 Kasım 2013, S. 28835 (m.4).
+- 5070 sayılı Elektronik İmza Kanunu, Resmî Gazete, 23 Ocak 2004, S. 25355 (m.5).
+- 2004 sayılı İcra ve İflas Kanunu, Resmî Gazete, 19 Haziran 1932, S. 2128 (m.62, 67, 68, 68/b, 72).
+- 4721 sayılı Türk Medeni Kanunu (m.2).
+
+### Yargı kararları
+
+- Anayasa Mahkemesi, 26.12.2013, E.2013/57, K.2013/162, Resmî Gazete, 12 Aralık 2014, S. 29203.
+- Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu, 20.04.2018, E.2017/4, K.2018/5, Resmî Gazete, 16 Ekim 2018, S. 30567.
+- Yargıtay Hukuk Genel Kurulu, 27.09.2022, E.2020/(19)11-356, K.2022/1160.
+- Yargıtay Hukuk Genel Kurulu, 23.05.2019, E.2017/1731, K.2019/608.
+- Yargıtay 3. Hukuk Dairesi, 30.09.2025, E.2025/3440, K.2025/4430, Resmî Gazete, 30 Aralık 2025, S. 33123.
+- Yargıtay 3. Hukuk Dairesi, 01.07.2025, E.2024/2835, K.2025/3756.
+- Yargıtay 11. Hukuk Dairesi, 13.05.2024, E.2022/7587, K.2024/3858.
+- Yargıtay 11. Hukuk Dairesi, 15.02.2024, E.2022/7015, K.2024/1137.
+- Yargıtay 11. Hukuk Dairesi, 26.10.2022, E.2021/3353, K.2022/7428.
+- Yargıtay 12. Hukuk Dairesi, 16.03.2023, E.2023/740, K.2023/1758.
+- Yargıtay 12. Hukuk Dairesi, 15.06.2017, E.2017/4099, K.2017/9461.
+- Yargıtay 19. Hukuk Dairesi, 09.10.2017, E.2016/10999, K.2017/6682.
+- Yargıtay 19. Hukuk Dairesi, 11.12.2019, E.2018/375, K.2019/5520.
+- Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi, 11.03.2026, E.2023/188, K.2026/532.
+
+### Literatür
+
+- Helvacı, Mehmet / Aksu Özkan, Raziye: "Yargıtay İçtihadı Birleştirme Genel Kurul Kararı Işığında Avalde Eşin Rızasının Gerekliliğinin Değerlendirilmesi", Marmara Üniversitesi Hukuk Fakültesi Hukuk Araştırmaları Dergisi, C. 25, S. 2.
+- Özen, Burak: "Tüketici Kredilerinde Kefaletin Geçerlilik Koşulları", On İki Levha Yayıncılık, 2021, s. 438-443.
+- Üçer, Mehmet / Ayli, Ali: "Avalde Eşin Rızası Sorunu ve Rızanın Aranmayacağına İlişkin İçtihadı Birleştirme Kararının Eleştirisi", Dicle Üniversitesi Hukuk Fakültesi Dergisi, 2019.
+- Yalçınduran, Türker: "Kefalet Sözleşmesinde Eşin Rızasına ve Bu Rızanın Türk Borçlar Kanunu'nun 603. Maddesi Gereğince Gerçek Kişilerin Taraf Olduğu Kişisel Güvence Verilmesine İlişkin Diğer Sözleşmelerde de Bulunmasına Dair Türk Borçlar Kanunu'nda Yapılan Düzenlemenin Değerlendirilmesi", İstanbul Üniversitesi Hukuk Fakültesi Mecmuası, C. LXXIV, S. 1, 2016.`,
+  },
+  {
     slug: "kambiyo-senetlerine-ozgu-haciz-yolunda-odeme-emrine-itiraz-ve-sikayet",
     date: "2026-11-30",
     category: "icra",
