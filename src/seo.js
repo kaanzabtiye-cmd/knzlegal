@@ -1,7 +1,7 @@
 // Sayfa bazlı SEO verisinin tek kaynağı. React'e ve tarayıcıya bağımlı değildir:
 // hem tarayıcıdaki <Seo> bileşeni (src/i18n.jsx) hem de build betikleri
 // (scripts/sitemap.mjs, scripts/head.mjs) aynı fonksiyonları kullanır.
-import { posts } from "./content/posts.js";
+import { posts, stripLinks } from "./content/posts.js";
 import { IMAGES } from "./content/images.js";
 import { ADDRESS, OFFICE_EMAIL, PHONES, SOCIAL } from "./content/office.js";
 
@@ -160,10 +160,10 @@ export function pageSeo(content, lang, route = "home", param = null) {
       author: byKaan ? personJsonLd(t, lang) : { "@type": "Person", name: post.author },
       publisher: { "@id": ORG_ID },
       articleSection: post.category,
-      wordCount: String(post.body).split(/\s+/).filter(Boolean).length,
+      wordCount: stripLinks(post.body).split(/\s+/).filter(Boolean).length,
       isPartOf: { "@type": "Blog", name: t.blog.title, url: SITE_URL + routePath(lang, "blog") },
     });
-    const faq = postFaq(post.body);
+    const faq = postFaq(stripLinks(post.body));
     if (faq.length >= 2) extra.push(faqPage(faq));
     extra.push(breadcrumbs([homeCrumb, [t.blog.title, routePath(lang, "blog")], [meta.title, paths[lang]]]));
   }

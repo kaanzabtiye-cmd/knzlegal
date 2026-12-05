@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useLocation, useParams } from "react-router-dom";
 import { Seo, useI18n } from "../i18n.jsx";
-import { posts, postsFor } from "../content/posts.js";
+import { posts, postsFor, relatedFor } from "../content/posts.js";
 import { Arrow, ContactSection, ComposedNotice, CopyButton, Photo, PostBody, PostCard, PracticeCard, PrivacyNote, SectionHead } from "../components/Shared.jsx";
 import { OFFICE_EMAIL, PHONES, SOCIAL } from "../components/Layout.jsx";
 import { IMAGES } from "../content/images.js";
@@ -397,7 +397,7 @@ export function Post() {
   const meta = t.blog.posts[slug];
   const url = typeof window !== "undefined" ? window.location.href : "";
   const langNote = t.blog.langNotes?.[post.lang];
-  const more = postsFor(lang).filter((p) => p.slug !== slug).slice(0, 3);
+  const more = relatedFor(post, lang);
   return (
     <>
       <Seo route="blog" param={slug} />
@@ -430,7 +430,7 @@ export function Post() {
           </aside>
         </div>
         <div className="wrap article-foot">
-          <SectionHead eyebrow={t.home.insightsEyebrow} title={t.home.latest} action={<Link className="textlink" to={href("blog")}>{t.home.allPosts} <Arrow dir={dir} /></Link>} />
+          <SectionHead eyebrow={t.home.insightsEyebrow} title={t.blog.related || t.home.latest} action={<Link className="textlink" to={href("blog")}>{t.home.allPosts} <Arrow dir={dir} /></Link>} />
           <div className="bgrid">{more.map((p, i) => <PostCard key={p.slug} post={p} index={i} />)}</div>
         </div>
       </article>

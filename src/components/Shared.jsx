@@ -4,6 +4,7 @@ import { useI18n } from "../i18n.jsx";
 import { OFFICE_EMAIL, PHONES, copyText } from "./Layout.jsx";
 import { FALLBACKS, IMAGES } from "../content/images.js";
 import { Tilt } from "./Motion.jsx";
+import { LINK_RE, posts } from "../content/posts.js";
 
 /** Fotoğraf; dosya yoksa degrade arka plan kalır. */
 export function Photo({ src, index = 0, alt = "", className = "", children, eager = false }) {
@@ -71,8 +72,29 @@ export function PostCard({ post, index = 0, featured = false }) {
   );
 }
 
-/** Gövde metni: "## " başlık, "- " madde, "> " alıntı, diğer satırlar paragraf. */
+/** Gövde metni: "## " başlık, "- " madde, "> " alıntı, diğer satırlar paragraf.
+ *  Satır içi bağlantı: [metin](blog:slug) site içi yazıya, [metin](https://...) dış kaynağa gider. */
 export function PostBody({ body }) {
+  const { href } = useI18n();
+  const inline = (text, key) => {
+    const out = [];
+    let last = 0, n = 0;
+    for (const m of text.matchAll(LINK_RE)) {
+      if (m.index > last) out.push(text.slice(last, m.index));
+      const [, label, target] = m;
+      if (target.startsWith("blog:")) {
+        const slug = target.slice(5);
+        out.push(posts.some((p) => p.slug === slug)
+          ? <Link key={`${key}-${n++}`} to={href("blog", slug)}>{label}</Link>
+          : label);
+      } else {
+        out.push(<a key={`${key}-${n++}`} href={target} target="_blank" rel="noopener noreferrer">{label}</a>);
+      }
+      last = m.index + m[0].length;
+    }
+    if (last < text.length) out.push(text.slice(last));
+    return out;
+  };
   const blocks = [];
   let ul = null;
   body.split("\n").forEach((raw, i) => {
@@ -82,10 +104,10 @@ export function PostBody({ body }) {
     else if (line.startsWith("### ")) { ul = null; blocks.push(<h3 key={i}>{line.slice(4)}</h3>); }
     else if (line.startsWith("- ")) {
       if (!ul) { ul = []; blocks.push(<ul key={i}>{ul}</ul>); }
-      ul.push(<li key={i}>{line.slice(2)}</li>);
+      ul.push(<li key={i}>{inline(line.slice(2), i)}</li>);
     }
-    else if (line.startsWith("> ")) { ul = null; blocks.push(<blockquote key={i}>{line.slice(2)}</blockquote>); }
-    else { ul = null; blocks.push(<p key={i}>{line}</p>); }
+    else if (line.startsWith("> ")) { ul = null; blocks.push(<blockquote key={i}>{inline(line.slice(2), i)}</blockquote>); }
+    else { ul = null; blocks.push(<p key={i}>{inline(line, i)}</p>); }
   });
   return <>{blocks}</>;
 }

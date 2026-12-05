@@ -383,6 +383,8 @@ html[lang="ar"] .photo .tag { letter-spacing: 0; }
 .article-body h3 { font-size: clamp(1.15rem, 1.6vw, 1.35rem); margin: 1.7em 0 .5em; }
 .article-body blockquote { margin: 1.6em 0; padding: 20px 26px; border-inline-start: 3px solid var(--gold); background: var(--bg-2); font-family: var(--font-head); font-size: 1.3rem; font-style: italic; }
 .article-body ul { padding-inline-start: 22px; }
+.article-body p a, .article-body li a, .article-body blockquote a { color: var(--gold-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .2s ease; }
+.article-body p a:hover, .article-body li a:hover, .article-body blockquote a:hover { color: var(--ink); }
 .article-body .source { font-size: .86rem; color: var(--muted); }
 .note { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; font-size: .88rem; color: var(--muted); margin-bottom: 28px; }
 .article-side { position: sticky; top: calc(var(--header-h) + 24px); display: flex; flex-direction: column; gap: 18px; }

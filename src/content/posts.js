@@ -7,12 +7,13 @@ export const posts = [
     date: "2026-12-05",
     category: "bankacilik",
     lang: "tr",
+    related: ["banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari", "golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi", "kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
 İlk talepte ödeme kayıtlı bir banka teminat mektubunda muhatabın bankaya gönderdiği tek bir yazı, lehtarın gayrinakdî kredisini birkaç gün içinde nakdî borca çevirebilir. Banka ödemeyi yapar, tutarı lehtarın hesabına borç kaydeder ve asıl sözleşmedeki uyuşmazlık bu andan sonra lehtarın parasını geri almaya çalıştığı bir davaya dönüşür. Tazmin talebini haksız bulan lehtarın ödemeden önce başvurabileceği tek yargısal araç ihtiyati tedbirdir.
 
-Mahkemeler bu tedbire mesafeli yaklaşır, çünkü mektubun ticari değeri muhatabın parayı tartışmaya girmeden alabilmesine dayanır. Bu çalışmada tedbirin hangi koşullarda verildiği, talebin hangi belgelerle desteklenmesi gerektiği, usul süreleri, tedbirin haksız çıkması hâlinde doğan sorumluluk ile kamu ihaleleri, konkordato ve tahkim bakımından geçerli özel kurallar incelenmektedir. Mektubun iadesi ve hükümsüzlüğünün tespiti bu sitede ayrı bir yazıda ele alınmıştır.
+Mahkemeler bu tedbire mesafeli yaklaşır, çünkü mektubun ticari değeri muhatabın parayı tartışmaya girmeden alabilmesine dayanır. Bu çalışmada tedbirin hangi koşullarda verildiği, talebin hangi belgelerle desteklenmesi gerektiği, usul süreleri, tedbirin haksız çıkması hâlinde doğan sorumluluk ile kamu ihaleleri, konkordato ve tahkim bakımından geçerli özel kurallar incelenmektedir. [Mektubun iadesi ve hükümsüzlüğünün tespiti](blog:banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari) bu sitede ayrı bir yazıda ele alınmıştır.
 
 > Bu yazı genel bilgilendirme amacıyla hazırlanmıştır ve hukuki danışmanlık niteliği taşımaz. Değerlendirme 5 Aralık 2026 itibarıyla yürürlükteki mevzuata ve erişilebilen yargı kararlarına dayanmaktadır. Anılan kararların bir bölümüne yayımlanmış özetleri ve öğretideki aktarımlar üzerinden ulaşılmıştır; bu kararlar metinde aktarıldıkları kaynakla birlikte gösterilmiştir. Tedbir talebinin sonucu mektubun metnine ve eldeki belgelere göre değişir.
 
@@ -222,6 +223,7 @@ Teminat mektubunun paraya çevrilmesine karşı ihtiyati tedbir, bağımsızlık
     date: "2026-12-04",
     category: "bankacilik",
     lang: "tr",
+    related: ["kambiyo-senetlerine-ozgu-haciz-yolunda-odeme-emrine-itiraz-ve-sikayet", "banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari", "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
@@ -340,7 +342,7 @@ Bu görüş ayrılığı ve icra hukukundaki süreler karşısında, kefilin sav
 - İlamsız takipte itiraz. Banka çoğunlukla genel haciz yoluyla takip başlatır. Kefil, ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesine itiraz etmelidir (İİK m.62). İtiraz takibi durdurur.
 - İtirazın iptali veya kaldırılması. Banka bir yıl içinde itirazın iptali davası açabilir (İİK m.67) ya da koşulları varsa icra mahkemesinden itirazın kaldırılmasını isteyebilir (İİK m.68, 68/b). Kefaletin geçerliliği bu yargılamada incelenir.
 - Menfi tespit ve istirdat. İtiraz süresi kaçırılmışsa kefil borçlu olmadığının tespitini dava yoluyla isteyebilir; ödeme yapılmışsa bir yıl içinde istirdat davası açılabilir (İİK m.72).
-- Kambiyo takibi. Takip avalli bir bonoya dayanıyorsa kefalete özgü eş rızası savunması dinlenmez. Bu takipte itiraz ve şikâyet süreleri de farklıdır.
+- Kambiyo takibi. Takip avalli bir bonoya dayanıyorsa kefalete özgü eş rızası savunması dinlenmez. Bu takipte [itiraz ve şikâyet süreleri](blog:kambiyo-senetlerine-ozgu-haciz-yolunda-odeme-emrine-itiraz-ve-sikayet) de farklıdır.
 
 ### 7.1. Dürüstlük kuralı sınırı
 
@@ -410,6 +412,7 @@ Bu kararlar, sonradan verilen onayın kefaleti kendiliğinden geçerli kılmayac
     date: "2026-11-30",
     category: "icra",
     lang: "tr",
+    related: ["kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi", "hgs-ihlalli-gecis-borclari-ve-icra-takipleri-6001-m30"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
@@ -923,12 +926,13 @@ Borçlu şirketler bakımından sonuç açıktır: vadesi geçmiş kamu borcunun
     date: "2026-11-26",
     category: "bankacilik",
     lang: "tr",
+    related: ["teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir", "golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi", "kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
 Banka teminat mektubu, güvence altına aldığı sözleşme ifa edildiğinde kendiliğinden ortadan kalkmaz. Mektup muhatabın elinde kaldığı sürece banka riski kayıtlarında tutar, lehtarın gayrinakdî kredi limiti dolu görünür ve devre komisyonu işlemeye devam eder. Uygulamada sık rastlanan tablo şudur: iş teslim edilmiş, kabul yapılmış, kesin hesap kapanmıştır, fakat mektup aylarca, kimi zaman yıllarca iade edilmez.
 
-Bu çalışmada mektubun hangi hâllerde hükümsüz kaldığı, muhatabın iade yükümlülüğünün ne zaman doğduğu ve iadeden kaçınılması hâlinde lehtarın başvurabileceği yollar incelenmektedir. Mektubun haksız yere paraya çevrilmesi ve buna karşı ihtiyati tedbir ayrı bir inceleme konusudur. Burada yalnızca iade davasıyla bağlantılı olduğu ölçüde değinilmiştir.
+Bu çalışmada mektubun hangi hâllerde hükümsüz kaldığı, muhatabın iade yükümlülüğünün ne zaman doğduğu ve iadeden kaçınılması hâlinde lehtarın başvurabileceği yollar incelenmektedir. Mektubun haksız yere [paraya çevrilmesi ve buna karşı ihtiyati tedbir](blog:teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir) ayrı bir yazıda incelenmiştir. Burada yalnızca iade davasıyla bağlantılı olduğu ölçüde değinilmiştir.
 
 > Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz. Değerlendirme 26 Kasım 2026 itibarıyla yürürlükteki mevzuata ve erişilebilen yargı kararlarına dayanmaktadır. Anılan kararların bir bölümüne yayımlanmış özetleri üzerinden ulaşılmıştır.
 
@@ -1254,10 +1258,11 @@ Hukuki açıdan asıl dikkat gerektiren hususlar, erişimin kendisinden çok eri
     date: "2026-11-18",
     category: "bankacilik",
     lang: "tr",
+    related: ["adil-katilim-bankasinin-tmsfye-devri-5411-m71", "golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
-İstanbul Cumhuriyet Başsavcılığı'nın 17 Kasım 2026 tarihli açıklamasına göre, sermaye piyasalarına ilişkin fon soruşturması kapsamında dört şirkete Tasarruf Mevduatı Sigorta Fonu (TMSF) kayyım olarak atanmıştır. Bu şirketlerden biri, "İyi Finans" markasıyla faaliyet gösteren Adil Tasarruf Finansman A.Ş.'dir. Aynı gruptaki Adil Katılım Bankası hakkında ayrıca Bankacılık Kanunu m.71 uyarınca Fona devir kararı alınmış; tasarruf finansman şirketi bakımından ise kamuya açıklanmış bir Bankacılık Düzenleme ve Denetleme Kurulu (Kurul) kararı bulunmamaktadır.
+İstanbul Cumhuriyet Başsavcılığı'nın 17 Kasım 2026 tarihli açıklamasına göre, sermaye piyasalarına ilişkin fon soruşturması kapsamında dört şirkete Tasarruf Mevduatı Sigorta Fonu (TMSF) kayyım olarak atanmıştır. Bu şirketlerden biri, "İyi Finans" markasıyla faaliyet gösteren Adil Tasarruf Finansman A.Ş.'dir. Aynı gruptaki Adil Katılım Bankası hakkında ayrıca Bankacılık Kanunu m.71 uyarınca [Fona devir kararı](blog:adil-katilim-bankasinin-tmsfye-devri-5411-m71) alınmış; tasarruf finansman şirketi bakımından ise kamuya açıklanmış bir Bankacılık Düzenleme ve Denetleme Kurulu (Kurul) kararı bulunmamaktadır.
 
 Bu yazı, kayyım atanan bir tasarruf finansman şirketinde müşterinin hukuki durumunu incelemektedir. Yazının temel savı şudur: kayyım atanması şirketi kimin yönettiğini değiştirir, müşteriyle yapılmış sözleşmeleri değiştirmez. Müşterinin birikimi mevduat değildir ve sigorta kapsamında bulunmaz; koruması 6361 sayılı Kanun'un tasarruf fon havuzuna ilişkin ayrılık kuralına dayanır. Müşterinin önündeki seçenekler ve bunların maliyeti, sözleşmenin hangi aşamada olduğuna göre değişir.
 
@@ -1506,6 +1511,7 @@ Karar'ın hukuki bakımdan ayırt edici yönü, 6458 sayılı Kanun m.31/1-(j) a
     date: "2026-11-18",
     category: "bankacilik",
     lang: "tr",
+    related: ["banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari", "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir", "adil-katilim-bankasinin-tmsfye-devri-5411-m71"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
@@ -1558,7 +1564,7 @@ Teminat mektubu, bankanın lehtarın edimini muhataba karşı garanti ettiği ba
 - Mektubun geçerliliği. Faaliyet izninin kaldırılması, daha önce düzenlenmiş mektupları kendiliğinden hükümsüz kılmaz. Garanti borcu, tasfiye hâlindeki tüzel kişinin borcu olarak devam eder. Ancak banka yeni mektup düzenleyemez; süre uzatımı ve tutar artırımı gibi yeni taahhüt doğuran işlemleri de yapamaz.
 - Muhatap. Riskin gerçekleşmesi hâlinde muhatap mektubun tazminini isteyebilir. Ne var ki talep artık faaliyetteki bir bankanın ilk talepte yapacağı ödemeye değil, tasfiye veya iflas içinde ileri sürülecek bir alacağa dönüşmüştür; mektubun teminat işlevi fiilen zayıflamıştır. Muhatabın izleyeceği yol, asıl sözleşmedeki teminat hükmüne dayanarak lehtardan başka bir bankanın mektubunu veya eşdeğer bir teminatı istemektir. Kamu ihale sözleşmelerinde bu talep, teminat olarak kabul edilecek değerlerin mevzuatta sınırlı biçimde sayılmış olmasının doğal sonucudur (4734 sayılı Kanun m.34).
 - Lehtar. Asıl sözleşme çoğu durumda teminatın sözleşme süresince geçerli ve yeterli tutulmasını öngörür. Bu hâlde bankanın durumu lehtarın kusuruna dayanmasa da yenileme yükü lehtarın üzerindedir; süresinde yenilenmeyen teminat, sözleşmedeki hükme göre temerrüt veya fesih sebebi oluşturabilir. Lehtar yeni mektup için başka bir bankada limit ve karşı teminat bulmak zorundadır. Limitleri dolu olan yükleniciler bakımından asıl maliyet budur.
-- Eski mektubun iadesi ve karşı teminatlar. Lehtar yeni teminatı verdiğinde eski mektubun muhataptan geri alınarak bankaya iadesini sağlamalıdır. Risk, mektubun iadesi veya muhatabın yazılı ibrasıyla sona erer; komisyon yükümlülüğü ve lehtarın bankaya verdiği karşı teminatlar (nakit blokaj, rehin, ipotek, kefalet) o tarihe kadar devam eder. İade üzerine karşı teminatların çözülmesi, tasfiyeyi yürüten organdan yazılı olarak talep edilmelidir.
+- Eski mektubun iadesi ve karşı teminatlar. Lehtar yeni teminatı verdiğinde eski mektubun muhataptan geri alınarak [bankaya iadesini](blog:banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari) sağlamalıdır. Risk, mektubun iadesi veya muhatabın yazılı ibrasıyla sona erer; komisyon yükümlülüğü ve lehtarın bankaya verdiği karşı teminatlar (nakit blokaj, rehin, ipotek, kefalet) o tarihe kadar devam eder. İade üzerine karşı teminatların çözülmesi, tasfiyeyi yürüten organdan yazılı olarak talep edilmelidir.
 - Rücu. Mektup bedelinin ödenmesi hâlinde lehtara rücu edilir. Lehtarın genel kredi sözleşmesinden doğan bu borcu, bankanın faaliyet izninin kaldırılmış olmasından etkilenmez.
 - Kontrgaranti. Mektup başka bir bankanın kontrgarantisine dayanılarak düzenlenmişse veya banka başka bir bankanın mektubu için kontrgaranti vermişse zincirdeki her ilişki ayrı değerlendirilir. İkinci durumda mektubu düzenleyen banka, kontrgarantinin değer yitirmesi nedeniyle lehtardan ek teminat isteyebilir.
 
@@ -1605,6 +1611,7 @@ Bankanın karşı tarafları bakımından sonuç ilişkinin türüne göre deği
     date: "2026-11-18",
     category: "bankacilik",
     lang: "tr",
+    related: ["kayyim-atanan-tasarruf-finansman-sirketinde-musterinin-durumu", "golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
@@ -1634,7 +1641,7 @@ Birincisi, karar bankanın mali durumuna ilişkin tespitlere dayanmaktadır. (c)
 
 Üçüncüsü, (e) bendine dayanılmamıştır. Savcılık açıklamasında banka kaynaklarının grup şirketlerine kredi olarak kullandırıldığı iddiası yer almaktadır. Buna karşın Kurul, hâkim ortak veya yöneticilerin kaynak kullanımına ilişkin bendi kararına esas almamıştır. Bunun pratik önemi m.108'de görülür: anılan hüküm, kaynakların iadesine ve zararın tazminine ilişkin özel usulü (e) bendi uyarınca işlem yapılan bankalar için öngörmektedir. Kararın bu bende dayanmaması, ilgililerin sorumluluğunun doğmadığı anlamına gelmez. Yönetici ve denetçilerin şahsi sorumluluğuna ilişkin m.110 ile genel hükümler saklıdır; Kurulun ileride ek bir tespitte bulunması da mümkündür. Ancak bugünkü karar bir kaynak istismarı tespitine değil, mali durum tespitine dayanmaktadır.
 
-Kararın iki örnekle karşılaştırılması açıklayıcıdır. Kurul, 4 Kasım 2026 tarihli ve 11593 sayılı kararıyla Golden Global Yatırım Bankası A.Ş.'nin faaliyet iznini yalnızca (c) bendine dayanarak kaldırmıştır. Asya Katılım Bankası A.Ş. ise 29 Mayıs 2015 tarihli ve 6318 sayılı kararla (b) bendi uyarınca Fona devredilmiştir. Adil Katılım Bankası kararı, maddenin üç bendine birlikte dayanması ve faaliyet izninin kaldırılması yerine devir yolunu seçmesi bakımından ilkinden; tehlike bendine değil mali tespit bentlerine dayanması bakımından ikincisinden ayrılmaktadır.
+Kararın iki örnekle karşılaştırılması açıklayıcıdır. Kurul, 4 Kasım 2026 tarihli ve 11593 sayılı kararıyla Golden Global Yatırım Bankası A.Ş.'nin [faaliyet iznini](blog:golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi) yalnızca (c) bendine dayanarak kaldırmıştır. Asya Katılım Bankası A.Ş. ise 29 Mayıs 2015 tarihli ve 6318 sayılı kararla (b) bendi uyarınca Fona devredilmiştir. Adil Katılım Bankası kararı, maddenin üç bendine birlikte dayanması ve faaliyet izninin kaldırılması yerine devir yolunu seçmesi bakımından ilkinden; tehlike bendine değil mali tespit bentlerine dayanması bakımından ikincisinden ayrılmaktadır.
 
 ## 3. Devrin Kapsamı
 
@@ -1725,6 +1732,7 @@ Aynı gün duyurulan kayyım kararı ile Fona devir kararı farklı amaçlara hi
     date: "2026-11-12",
     category: "sermaye-piyasasi",
     lang: "tr",
+    related: ["fon-krizi-ve-7596-sayili-kanun"],
     author: "Kaan Zabtiyeoğulları",
     body: `## 1. Giriş
 
@@ -1961,6 +1969,7 @@ Düzenlemenin kredi sözleşmeleri bakımından hatırlattığı temel husus, ta
     date: "2026-11-11",
     category: "yatirim",
     lang: "tr",
+    related: ["dunya-varlik-yonetim-temerrudu-tahvil-sahibi-kiminle-konusacak"],
     author: "Kaan Zabtiyeoğulları",
     body: `Eylül 2026'da yedi portföy yönetim şirketinin 131 fonu SPK kararlarıyla tasfiyeye alındı; 455.758 yatırımcı bu süreçten etkilendi. 27 Ekim 2026 tarihli Resmî Gazete'de yayımlanan 7596 sayılı Kanun bu fonlar için özel bir tasfiye rejimi getirdi ve 17 Eylül 2026'dan itibaren geçerli sayıldı. İletişim Başkanlığı'nın 3 Kasım 2026 tarihli, Fon Koordinasyon Kurulu'nun dokuzuncu toplantısına ilişkin açıklamasına göre 30 Ekim 2026 itibarıyla 100 fonda 247.839 yatırımcıya toplam 97,3 milyar TL ödeme yapıldı; bunun 29,3 milyar TL'si Atlas, Pusula ve Tera fonlarının olağanüstü tasfiyesinde, 68 milyar TL'si A1 Capital, Bulls, Pardus ve Hedef fonlarının olağan tasfiyesinde ödendi.
 
@@ -2460,3 +2469,20 @@ Bu nedenle gelecekteki reform tartışmaları — özellikle UNCITRAL Working Gr
    hideIn içindeki site dillerinde yazı listelenmez, doğrudan bağlantısı çalışmaya devam eder.
    versions: { dil: slug } aynı konunun o dilde yazılmış sürümünü gösterir; arama motorlarına hreflang ile bildirilir (src/seo.js). */
 export const postsFor = (lang) => posts.filter((p) => !(p.hideIn || []).includes(lang));
+
+/** Gövdedeki [metin](blog:slug) ve [metin](https://...) bağlantılarını düz metne indirir (SEO sayımı, SSS şeması). */
+export const LINK_RE = /\[([^\]]+)\]\((blog:[a-z0-9-]+|https?:\/\/[^)\s]+)\)/g;
+export const stripLinks = (s) => String(s).replace(LINK_RE, "$1");
+
+/** İlgili yazılar: önce elle seçilenler (related), sonra aynı kategori ve aynı dil, en yeniden eskiye. */
+export const relatedFor = (post, lang, n = 3) => {
+  const versions = Object.values(post.versions || {});
+  const pool = postsFor(lang).filter((p) => p.slug !== post.slug && !versions.includes(p.slug));
+  const picked = (post.related || []).map((slug) => pool.find((p) => p.slug === slug)).filter(Boolean);
+  const rest = pool
+    .filter((p) => !picked.includes(p))
+    .map((p, i) => ({ p, i, score: (p.category === post.category ? 2 : 0) + (p.lang === post.lang ? 1 : 0) }))
+    .sort((a, b) => b.score - a.score || (a.p.date === b.p.date ? a.i - b.i : a.p.date < b.p.date ? 1 : -1))
+    .map((x) => x.p);
+  return [...picked, ...rest].slice(0, n);
+};
