@@ -3,6 +3,221 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "### " = alt başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir",
+    date: "2026-12-05",
+    category: "bankacilik",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+İlk talepte ödeme kayıtlı bir banka teminat mektubunda muhatabın bankaya gönderdiği tek bir yazı, lehtarın gayrinakdî kredisini birkaç gün içinde nakdî borca çevirebilir. Banka ödemeyi yapar, tutarı lehtarın hesabına borç kaydeder ve asıl sözleşmedeki uyuşmazlık bu andan sonra lehtarın parasını geri almaya çalıştığı bir davaya dönüşür. Tazmin talebini haksız bulan lehtarın ödemeden önce başvurabileceği tek yargısal araç ihtiyati tedbirdir.
+
+Mahkemeler bu tedbire mesafeli yaklaşır, çünkü mektubun ticari değeri muhatabın parayı tartışmaya girmeden alabilmesine dayanır. Bu çalışmada tedbirin hangi koşullarda verildiği, talebin hangi belgelerle desteklenmesi gerektiği, usul süreleri, tedbirin haksız çıkması hâlinde doğan sorumluluk ile kamu ihaleleri, konkordato ve tahkim bakımından geçerli özel kurallar incelenmektedir. Mektubun iadesi ve hükümsüzlüğünün tespiti bu sitede ayrı bir yazıda ele alınmıştır.
+
+> Bu yazı genel bilgilendirme amacıyla hazırlanmıştır ve hukuki danışmanlık niteliği taşımaz. Değerlendirme 5 Aralık 2026 itibarıyla yürürlükteki mevzuata ve erişilebilen yargı kararlarına dayanmaktadır. Anılan kararların bir bölümüne yayımlanmış özetleri ve öğretideki aktarımlar üzerinden ulaşılmıştır; bu kararlar metinde aktarıldıkları kaynakla birlikte gösterilmiştir. Tedbir talebinin sonucu mektubun metnine ve eldeki belgelere göre değişir.
+
+## 2. Bağımsızlık İlkesi ve Tedbirin İstisna Niteliği
+
+Bu yazıda lehtar, bankanın müşterisi ve asıl sözleşmenin borçlusu; muhatap ise asıl sözleşmenin alacaklısı ve mektubun hitap ettiği kişi anlamında kullanılmıştır. Yargıtay, 13.12.1967 tarihli ve E.1966/16, K.1967/7 sayılı İçtihadı Birleştirme Kararı ile 11.06.1969 tarihli ve E.1969/4, K.1969/6 sayılı İçtihadı Birleştirme Kararında teminat mektubunu garanti sözleşmesi olarak nitelendirmiştir. Bugünkü kanuni dayanak 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 128. maddesidir. Bankanın borcu asıl sözleşmeden bağımsızdır ve banka, lehtar ile muhatap arasındaki ilişkiden doğan savunmaları muhataba karşı ileri süremez.
+
+Bağımsızlığın pratik sonucu, ödemenin önce yapılması ve haklılık tartışmasının sonraya bırakılmasıdır. Ayıplı ifa, gecikmenin kimden kaynaklandığı veya feshin haklı olup olmadığı gibi asıl sözleşmeye ilişkin olağan uyuşmazlıklar ödemeyi durdurmaz. Bu, muhatabın parayı kesin olarak kazandığı anlamına gelmez. Yargıtay Hukuk Genel Kurulu, 22.03.2022 tarihli ve E.2019/(19)11-201, K.2022/354 sayılı kararında garanti sözleşmesinin soyut borç ikrarı niteliğinde olmadığını ve garanti kapsamındaki riskin gerçekleştiğini ispat yükünün muhatapta bulunduğunu belirtmiştir. Sistem, ödemeyi öne alır ve ispat tartışmasını tazminden sonraki davaya bırakır.
+
+Tedbir bu düzenin istisnasıdır ve dayanağı 4721 sayılı Türk Medeni Kanunu'nun (TMK) 2. maddesinin ikinci fıkrasıdır: bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz. Reisoğlu'nun aktardığı 07.11.1983 tarihli ve E.1983/4883, K.1983/4828 sayılı kararında Yargıtay 11. Hukuk Dairesi, ödeme talebinin hakkın kötüye kullanılması niteliği taşıdığı hâllerde tedbire başvurulmasını bağımsızlık ilkesine aykırı görmemiştir (Reisoğlu, 2003, s.57; Göksu Safi Işık, 2020'den naklen). Dairenin 13.07.2006 tarihli ve E.2006/5589, K.2006/8345 sayılı kararı ile 25.10.2010 tarihli ve E.2009/3511, K.2010/10747 sayılı kararı ise, kötüye kullanmanın lehtar tarafından kesin, başka bir deyişle likit delillerle ispat edilmesi gerektiği yönünde gösterilmektedir (Göksu Safi Işık, 2020).
+
+Öğretide tedbirin iki biçimde kurulabileceği kabul edilmektedir: muhatabın tazmin talebinde bulunmasını yasaklayan tedbir ve bankanın ödeme yapmasını yasaklayan tedbir (Tunç Yücel, 2013). Lehtarın banka ile muhatap arasındaki garanti ilişkisinin tarafı olmadığı gerekçesiyle bankaya yönelik tedbir isteyemeyeceği yönünde bir görüş de savunulmuştur. Uygulama lehtarın talepte bulunabileceği yönündedir (Göksu Safi Işık, 2020).
+
+## 3. Tedbirin Şartları
+
+### 3.1. Tedbir sebebi
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 389. maddesine göre ihtiyati tedbir, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından veya gecikme sebebiyle ciddi bir zararın doğacağından endişe edilmesi hâlinde verilir. Mektubun paraya çevrilecek olması tek başına bu koşulu karşılamaz, çünkü ödenen tutarın sonradan dava yoluyla geri istenmesi mümkündür.
+
+Talep eden taraf zararı somutlaştırmalıdır. İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin 06.08.2021 tarihli ve E.2021/1126, K.2021/952 sayılı kararına konu olayda ilk derece mahkemesi, muhatabın kamu kurumu olması nedeniyle paraya çevirmenin telafisi güç bir zarar doğurmayacağı sonucuna varmış ve daha önce verilmiş tedbiri kaldırmıştır. Daire bu kararı yerinde bulmuştur. Buna karşılık muhatabın yurt dışında yerleşik olması, mali durumunun ödenen tutarın geri alınmasını şüpheli kılması veya tazminin lehtarın kredi limitlerini ve devam eden işlerini doğrudan etkilemesi, belgelendirildiği ölçüde tedbir sebebi olarak ileri sürülebilir.
+
+### 3.2. İspat ölçüsü
+
+HMK m.390/3 uyarınca tedbir isteyen taraf, davanın esası yönünden haklılığını yaklaşık olarak ispat etmek zorundadır. Teminat mektuplarında yargı kararları bu genel ölçünün üzerinde bir eşik arar. Talebin kabulü için asıl sözleşmede lehtarın haklı görünmesi yeterli değildir. Muhatabın tazmin talebinin açıkça kötüye kullanma oluşturduğu, ayrıca bir inceleme gerektirmeyen belgelerle gösterilmelidir.
+
+Bunun uygulamadaki karşılığı şudur: iddianın doğruluğu bilirkişi incelemesine, tanık dinlenmesine veya sözleşmenin yorumuna bağlıysa tedbir talebi büyük olasılıkla reddedilir. İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi'nin 09.07.2020 tarihli ve E.2020/1324, K.2020/1522 sayılı kararının karşı oyunda ölçüt, mektubun geçerli hiçbir sebep yokken paraya çevrilmek istenmesi olarak ifade edilmiştir.
+
+### 3.3. Yeterli görülebilecek ve görülmeyecek olgular
+
+Belgeyle ortaya konulabildiği için tedbire elverişli sayılabilecek durumlar şunlardır:
+
+- Taraflar arasında düzenlenmiş ibraname, kesin hesap mutabakatı veya fesih protokolünde muhatabın alacağının kalmadığının saptanmış olması. Yargıtay 19. Hukuk Dairesi, 21.02.2013 tarihli ve E.2012/15577, K.2013/3347 sayılı kararında, fesih protokolünde alacak kalmadığı saptandığı hâlde mektupları elinde tutan muhatabın tutumunu haksız bulmuştur.
+- Avans teminat mektubunda avansın hakedişlerden tamamen mahsup edildiğinin onaylı hakedişlerle gösterilmesi. Yargıtay 15. Hukuk Dairesi, 21.06.2012 tarihli ve E.2011/2901, K.2012/4661 sayılı kararında avans teminat mektubunun paraya çevrilebilmesi için avans nedeniyle borç bulunduğunun kanıtlanması gerektiğini belirtmiştir.
+- Tazmin talebinin, mektubun güvence altına aldığı işten başka bir ilişkiye dayanması. Bu durum mektup metni ile muhatabın tazmin yazısının karşılaştırılmasıyla ortaya konulabilir.
+- Kabul tutanakları, garanti süresinin dolduğunu gösteren belgeler veya riskin gerçekleşmediğini saptayan kesinleşmiş mahkeme ya da hakem kararı.
+
+Ayıp iddiası, gecikmede kusurun kime ait olduğu, feshin haklılığı ve cezai şart veya zarar hesabı gibi konular ise yargılamayı gerektirir. Bu nitelikteki uyuşmazlıklarda tedbir beklenmemeli, hazırlık tazminden sonra açılacak davaya göre yapılmalıdır.
+
+## 4. Talebin Yöneltilmesi ve Bankanın Konumu
+
+Tedbir talebinde karşı taraf muhataptır. Banka çoğu durumda yargılamanın tarafı değildir. Tedbir bankayı, kararın kendisine tebliğ edilmesiyle bağlar. Uygulamada talep iki yönlü kurulur: muhatabın tazmin talebinde bulunmasının ve bankanın ödeme yapmasının önlenmesi birlikte istenir.
+
+Lehtarın bankaya gönderdiği ihtar veya ödeme yapılmaması yönündeki talimat bankayı bağlamaz. Banka muhataba karşı kendi borcunu üstlenmiştir ve mahkeme kararı olmadan ödemeden kaçınması kendi sorumluluğunu doğurur. Yargıtay 11. Hukuk Dairesi'nin 17.10.2014 tarihli ve E.2013/11660, K.2014/15876 sayılı kararı, talebin haksızlığını bilen bankanın ödeme yapmaması gerektiği yönünde gösterilmektedir (Göksu Safi Işık, 2020). Bu ihtimal istisnaidir ve lehtarın buna güvenerek tedbir yolunu ihmal etmesi doğru olmaz.
+
+Tedbir kararı tebliğ edildikten sonra ödeme yapan bankanın lehtara rücu edemeyeceği öğretide kabul edilmektedir (Çetin ve Dinç, 2013). Karara aykırı davranan kişi ayrıca HMK m.398 uyarınca, ihlalin öğrenilmesinden itibaren altı ay içinde yapılacak şikâyet üzerine altı aya kadar disiplin hapsi yaptırımıyla karşılaşır. Banka ise tedbirin uygulanması nedeniyle menfaati açıkça ihlal edilen üçüncü kişi sıfatıyla, kararı öğrenmesinden itibaren bir hafta içinde tedbirin şartlarına ve teminata itiraz edebilir (HMK m.394/3).
+
+Tedbirin hukuki dayanağı konusunda bir ayrıma dikkat edilmelidir. Yargıtay 19. Hukuk Dairesi, 02.07.2020 tarihli ve E.2018/2472, K.2020/1304 sayılı kararında, muhatabın mektuba dayanarak lehtar aleyhine icra takibi yapmasının usulen mümkün olmadığını, muhatabın bankaya başvurması gerektiğini belirtmiştir. Bu nedenle mektubun paraya çevrilmesinin önlenmesi, 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 72. maddesindeki takibin durdurulması tedbiri değildir. Talep HMK m.389 ve devamına dayandırılmalıdır.
+
+## 5. Usul
+
+### 5.1. Görevli ve yetkili mahkeme, zamanlama
+
+Tedbir, dava açılmadan önce esas hakkında görevli ve yetkili mahkemeden, dava açıldıktan sonra yalnızca asıl davanın görüldüğü mahkemeden istenir (HMK m.390/1). Uyuşmazlık her iki tarafın ticari işletmesiyle ilgiliyse görevli mahkeme asliye ticaret mahkemesidir (6102 sayılı Türk Ticaret Kanunu m.4 ve m.5).
+
+Zamanlama sonucu belirler. Tedbir kararı bankaya ulaşmadan ödeme yapılmışsa talep konusuz kalır. Hâkim, talep edenin haklarının derhâl korunmasında zorunluluk bulunan hâllerde karşı tarafı dinlemeden karar verebilir (HMK m.390/2). Muhatabın tazmin yoluna gideceğini gösteren bir ihtar, fesih bildirimi veya yazışma alındığında dilekçenin ve belgelerin aynı gün sunulabilecek durumda olması gerekir.
+
+### 5.2. Teminat
+
+Tedbir isteyen, haksız çıkması hâlinde karşı tarafın ve üçüncü kişilerin uğrayacağı zararlara karşılık teminat göstermek zorundadır. Talep resmî belgeye veya başkaca kesin bir delile dayanıyorsa mahkeme, gerekçesini belirterek teminat alınmamasına karar verebilir (HMK m.392/1). Tedbir muhatabın nakde erişimini geciktirdiğinden, mektup bedeliyle orantılı bir teminat istenmesi olağandır. Teminatın nakit veya banka teminat mektubu olarak hazır tutulması kararın uygulanmasını hızlandırır.
+
+### 5.3. Uygulama ve dava açma süreleri
+
+İki süre hak kaybına yol açar. Tedbir kararının uygulanması, verildiği tarihten itibaren bir hafta içinde talep edilmelidir. Aksi hâlde karar kendiliğinden kalkar (HMK m.393/1). Tedbir dava açılmadan önce alınmışsa, uygulanmasının talep edildiği tarihten itibaren iki hafta içinde esas hakkındaki dava açılmalı ve dava açıldığını gösteren belge dosyaya sunulmalıdır (HMK m.397/1).
+
+Esas hakkındaki dava çoğu durumda mektup bedeli kadar borçlu olunmadığının tespiti veya mektubun iadesi ve hükümsüzlüğünün tespiti davasıdır. Ticari davalarda arabulucuya başvuru dava şartı olduğunda iki haftalık süre, arabuluculuk bürosuna başvurulan tarihten son tutanağın düzenlendiği tarihe kadar işlemez (6325 sayılı Kanun m.18/A, on altıncı fıkra). Başvurunun bu süre içinde yapılması ve tutanaktan sonra kalan sürenin izlenmesi gerekir.
+
+### 5.4. İtiraz ve kanun yolu
+
+Karşı taraf dinlenmeden verilen tedbir kararına, uygulama sırasında hazır bulunan taraf uygulamadan, hazır bulunmayan taraf tutanağın tebliğinden itibaren bir hafta içinde itiraz edebilir. Esas hakkında dava açılmışsa itirazı bu davaya bakan mahkeme inceler (HMK m.394/2). Tedbir talebinin reddine ve itiraz üzerine verilen karara karşı istinaf yolu açıktır. Bölge adliye mahkemesinin kararı kesindir (HMK m.391/3, m.394/5, m.362/1-f).
+
+Muhatap, mahkemece kabul edilecek bir teminat göstererek tedbirin değiştirilmesini veya kaldırılmasını isteyebilir (HMK m.395). Durum ve koşulların değiştiği sabit olursa tedbir, talep üzerine teminat aranmaksızın değiştirilir veya kaldırılır (HMK m.396).
+
+### 5.5. Mektubun vadesi
+
+Vadeli mektuplarda tedbir ile vade arasındaki ilişki öğretide tedbirin türüne göre ele alınmaktadır. Reisoğlu'na göre muhatabın tazmin talebinde bulunması tedbirle engellenmiş ve vade bu sırada dolmuşsa, vadenin tedbirin sürdüğü süre kadar uzamış sayılması gerekir. Tedbir yalnızca bankanın ödeme yapmasını yasaklıyorsa muhatabın vade içinde bankaya yazılı tazmin talebinde bulunması beklenir. Bu durumda banka tedbir nedeniyle ödeme yapmasa da sorumluluğu, vade geçtikten sonra esas hakkındaki dava sonuçlanıncaya kadar sürer. Muhatap vade içinde talepte bulunmamışsa bankanın sorumluluğu vadeyle sona erer (Doğan, 2015; Göksu Safi Işık, 2020'den naklen).
+
+Bu ayrımın iki pratik sonucu vardır. Muhatap, ödeme yasağı niteliğindeki tedbire rağmen tazmin talebini vade içinde bankaya ulaştırmalıdır. Lehtar bakımından ise vadenin dolması tedbirle korunan durumu kendiliğinden kesinleştirmez; bankanın riski ve komisyon yükü yargılama boyunca sürebilir. Tedbir isteyen lehtarın bu maliyeti karar aşamasında hesaba katması gerekir.
+
+## 6. Haksız Tedbirden Doğan Sorumluluk
+
+Lehine tedbir kararı verilen taraf, talepte bulunduğu anda haksız olduğu anlaşılırsa yahut tedbir kendiliğinden kalkar ya da itiraz üzerine kaldırılırsa, tedbir nedeniyle uğranılan zararı tazmin etmekle yükümlüdür. Bu sorumluluk kusura bağlı değildir. Dava, esas hakkındaki davanın karara bağlandığı mahkemede açılır ve hükmün kesinleşmesinden veya tedbirin kalkmasından itibaren bir yıl içinde zamanaşımına uğrar (HMK m.399). Hükmün kesinleşmesinden veya tedbirin kalkmasından itibaren bir ay içinde tazminat davası açılmazsa teminat iade edilir (HMK m.392/2).
+
+Yargıtay 19. Hukuk Dairesi'nin yukarıda anılan 02.07.2020 tarihli kararı riskin boyutunu gösterir. Lehtar, 500.000 TL tutarındaki mektubun 199.438,64 TL'lik kısmının paraya çevrilmesine karşı menfi tespit davası açmış ve tedbir almıştır. Bölge adliye mahkemesi, bu tutarın 117.087,57 TL'lik bölümü bakımından lehtarın borçlu olduğunu saptamış ve lehtar aleyhine İİK m.72/4 uyarınca tazminata hükmetmiştir. Yargıtay ise ortada durdurulan bir icra takibi bulunmadığından bu hükmün uygulanamayacağı sonucuna varmıştır.
+
+Karardan iki sonuç çıkar. İİK m.72/4'teki asgari yüzde yirmilik tazminat bu tedbirde kendiliğinden gündeme gelmez. Buna karşılık muhatap, parayı geç almaktan doğan zararını HMK m.399 çerçevesinde ispat ederek isteyebilir. Tedbir talebinin, belgeyle desteklenebilen tutarla sınırlı tutulması bu riski azaltır.
+
+## 7. Kamu İhalelerinde Durum
+
+4734 sayılı Kamu İhale Kanunu'nun 34. maddesinin son fıkrası uyarınca idarece alınan teminatlar her ne suretle olursa olsun haczedilemez ve üzerine ihtiyati tedbir konulamaz. Kamu İhale Kurumu'nun belirlediği standart geçici ve kesin teminat mektubu metinleri de bu kaydı taşır. Benzer bir kural 2886 sayılı Devlet İhale Kanunu'nun 26. maddesinde yer alır.
+
+Hükmün yüklenicinin kendi tedbir talebini de kapsayıp kapsamadığı Anayasa Mahkemesi önüne gelmiştir. Sözleşmesi idarece feshedilen bir yüklenicinin teminatın gelir kaydedilmesinin önlenmesi için tedbir istediği davada Ankara 11. Asliye Hukuk Mahkemesi kuralın iptali için başvurmuştur. Anayasa Mahkemesi, 19.06.2008 tarihli ve E.2005/138, K.2008/124 sayılı kararıyla başvuruyu oybirliğiyle reddetmiştir. Gerekçeye göre kural, taahhüdün yerine getirilmesinde sorun çıkması hâlinde teminatın gelir kaydedilebilmesini güvence altına almayı amaçlar ve kişilerin yargı yoluna başvurmasına engel oluşturmaz.
+
+Öğretide de idarelere hitaben verilen mektuplar bakımından tedbir kararı verilemeyeceği ileri sürülmektedir (Reisoğlu, 2003, s.318; Göksu Safi Işık, 2020'den naklen). Sonuç olarak kamu ihale mevzuatına tabi işlerde yüklenici bakımından tedbir yolu fiilen kapalıdır. Yukarıda anılan İzmir Bölge Adliye Mahkemesi kararında da kamu idaresine verilmiş mektup üzerindeki tedbir kaldırılmıştır. Yüklenicinin korunması, feshin ve gelir kaydının haksızlığına dayanan alacak ve tazminat davasına kalır. İhalelere katılmaktan yasaklama kararına karşı başvuru yolu ayrıdır ve idari yargının görev alanındadır.
+
+## 8. Konkordato Sürecinde Durum
+
+Konkordato talep eden borçlunun lehtarı olduğu mektupların mühlet içinde paraya çevrilmesinin önlenip önlenemeyeceği tartışmalıdır. İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi, 09.07.2020 tarihli kararında oy çokluğuyla, İİK m.287 kapsamındaki tedbirlerin muhafaza tedbiri olduğunu, banka ile muhatap arasındaki garanti ilişkisine bu yolla müdahale edilemeyeceğini ve mektubun paraya çevrilmesi hâlinde borç tutarının değişmeyip yalnızca alacaklının değişeceğini belirtmiştir. Kararda, tazmin koşullarına ilişkin uyuşmazlığın ayrı bir davanın konusu olduğu ve o davada HMK m.389 uyarınca tedbir istenebileceği de ifade edilmiştir.
+
+Mahkeme kararları arasında bu konuda birlik bulunmamaktadır. Öğretide savunulan görüşe göre borçlunun konkordato sürecine girmiş olması tek başına tedbir sebebi değildir. Tedbir ancak mektubun dayandığı hukuki ilişkiden doğan haklı bir sebebin varlığı hâlinde ve genel hükümler çerçevesinde verilebilir (Aslan, 2025). Konkordato sürecindeki lehtar bakımından da belirleyici olan, üçüncü bölümde açıklanan kötüye kullanma ölçütüdür.
+
+## 9. Tahkim Şartı ve Yabancı Unsur
+
+Asıl sözleşmede tahkim şartı bulunması mahkemeden tedbir istenmesine engel değildir. 4686 sayılı Milletlerarası Tahkim Kanunu'nun 6. maddesi uyarınca taraflardan birinin tahkim yargılamasından önce veya yargılama sırasında mahkemeden tedbir istemesi tahkim anlaşmasına aykırılık oluşturmaz. Aynı madde hakem kurulunun üçüncü kişileri bağlayan tedbir kararı veremeyeceğini öngörür. Mektubu düzenleyen banka tahkim anlaşmasının tarafı olmadığından, bankayı bağlayacak ödeme yasağı için mahkemeye başvurmak gerekir.
+
+Yargıtay 6. Hukuk Dairesi, 12.10.2022 tarihli ve E.2022/3529, K.2022/4699 sayılı kararında bu alandaki bir görüş ayrılığını gidermiştir. Avans teminat mektuplarının paraya çevrilmesinin önlenmesine ilişkin tedbire yapılan itirazı kimin inceleyeceği konusunda İstanbul Bölge Adliye Mahkemesi'nin iki dairesi farklı sonuçlara varmıştı. Daire, yabancı tahkim yargılaması başlamış olsa bile Türk mahkemesinin verdiği tedbire yapılan itirazın Türk mahkemesince inceleneceğine karar vermiştir.
+
+Yurt dışındaki muhatap lehine yabancı bir bankanın mektup verdiği ve Türk bankasının kontrgaranti düzenlediği yapılarda Türk mahkemesinin tedbiri yalnızca Türk bankasının kontrgaranti kapsamındaki ödemesini etkiler. Yabancı bankanın kendi ülkesinde muhataba yapacağı ödeme bu karardan etkilenmez. Bu yapı, uygulanacak hukuk ve yabancı ülkedeki usul imkânlarıyla birlikte ayrıca değerlendirilmelidir.
+
+## 10. Tedbir Alınamadığında
+
+Tedbir talebinin reddi veya kararın bankaya zamanında ulaşmaması uyuşmazlığı sona erdirmez. Mektup paraya çevrildikten sonra lehtar, ödenen tutarın iadesini muhataba karşı açacağı davayla ister. Bu davada riskin gerçekleştiğini ve tazmin edilen tutar kadar alacağının bulunduğunu ispat yükü, Hukuk Genel Kurulu'nun 2022 tarihli kararında belirtildiği üzere muhataptadır.
+
+Tedbir aşamasında sunulan belgeler bu davanın da temelini oluşturur. Tazmin tarihinden itibaren işleyecek faiz ile bankaya ödenen masraf ve komisyonlar ayrıca talep edilmelidir. Konusu para alacağı olan ticari davalarda dava açılmadan önce arabulucuya başvurulması zorunludur (6102 sayılı Kanun m.5/A).
+
+## 11. Sözleşme ve Mektup Metninde Alınabilecek Önlemler
+
+Tedbirin dar bir istisna olması, korumanın asıl olarak sözleşme ve mektup metninde kurulmasını gerektirir. Bu amaçla dört araçtan yararlanılabilir.
+
+- Tazmin talebinin belgeye bağlanması. Mektup, muhatabın tazmin talebine ihlalin ne olduğunu açıklayan yazılı bir beyan veya belirli bir belge eklemesi koşuluyla düzenlenebilir. Milletlerarası Ticaret Odası'nın URDG 758 kurallarına tabi garantilerde, aksi kararlaştırılmadıkça muhatabın talebine lehtarın hangi yükümlülüğünü ihlal ettiğini belirten bir beyan eklemesi aranır (m.15).
+- Kademeli azaltma. İş ilerledikçe veya avans mahsup edildikçe mektup tutarının azaltılması, haksız bir tazminin doğuracağı zararı sınırlar.
+- Vade ve hükümsüzlük kaydı. TBK m.128/2'ye uygun biçimde, vade sonuna kadar yazılı tazmin talebi ulaşmazsa mektubun hükümsüz kalacağının yazılması riskin süresini belirli kılar.
+- Asıl sözleşmede tazmin koşullarının yazılması. Muhatabın hangi hâllerde ve hangi bildirim süresinden sonra mektuba başvurabileceğinin sözleşmede belirlenmesi, kötüye kullanmanın belgeyle gösterilmesini kolaylaştırır.
+
+## 12. Tazmin Tehdidi Karşısında Kontrol Listesi
+
+- Mektup metni okunmalı; ilk talepte ödeme kaydı, vade, hükümsüzlük kaydı ve tazmin talebine eklenecek belge koşulu saptanmalıdır.
+- Mektubun kamu ihale mevzuatı kapsamında verilip verilmediği belirlenmelidir. Kapsamdaysa tedbir yerine dava hazırlığına geçilmelidir.
+- Riskin gerçekleşmediğini inceleme gerektirmeden gösteren belgeler toplanmalıdır: ibraname, kesin hesap, kabul tutanakları, onaylı hakedişler, mutabakat yazışmaları.
+- Elde yalnızca yargılamayı gerektiren iddialar varsa tedbirin reddedilme olasılığı ve haksız tedbir sorumluluğu birlikte tartılmalıdır.
+- Zarar somutlaştırılmalıdır: muhatabın yerleşim yeri ve mali durumu, tazminin kredi limitlerine ve devam eden işlere etkisi.
+- Teminat, nakit veya mektup olarak önceden hazırlanmalıdır.
+- Karar alındığında bir hafta içinde uygulanması istenmeli ve kararın bankanın ilgili şubesine ve genel müdürlüğüne aynı gün ulaşması sağlanmalıdır.
+- İki haftalık dava açma süresi ile arabuluculuk başvurusu takvime bağlanmalıdır.
+- Vadeli mektupta tedbirin türüne göre vadenin durumu ve yargılama süresince işleyecek komisyon hesaba katılmalıdır.
+
+## 13. Sıkça Sorulan Sorular
+
+### Teminat mektubunun paraya çevrilmesi mahkeme kararıyla durdurulabilir mi?
+
+Durdurulabilir, ancak bu istisnai bir yoldur. Mahkemeler, muhatabın talebinin açıkça hakkın kötüye kullanılması olduğunun inceleme gerektirmeyen belgelerle gösterilmesini arar. Asıl sözleşmeye ilişkin olağan bir uyuşmazlık tedbir için yeterli görülmez.
+
+### Bankaya ihtarname göndermek ödemeyi durdurur mu?
+
+Durdurmaz. Banka muhataba karşı bağımsız bir borç üstlenmiştir ve lehtarın talimatıyla ödemeden kaçınamaz. Ödemeyi durduran, bankaya tebliğ edilmiş mahkeme kararıdır.
+
+### Tedbir için teminat yatırmak gerekir mi?
+
+Kural olarak gerekir. Mahkeme, talep resmî belgeye veya kesin bir delile dayanıyorsa gerekçesini belirterek teminat almayabilir. Uygulamada mektup bedeliyle orantılı bir teminat istenmesi beklenmelidir.
+
+### Tedbir kararı alındıktan sonra ne yapılmalıdır?
+
+Kararın uygulanması bir hafta içinde istenmeli, karar bankaya tebliğ ettirilmeli ve tedbir dava açılmadan alınmışsa iki hafta içinde esas hakkındaki dava açılmalıdır. Arabuluculuk dava şartı olan uyuşmazlıklarda bu süre arabuluculuk süreci boyunca işlemez.
+
+### Kamu ihalesinde verilen kesin teminat mektubu için tedbir alınabilir mi?
+
+4734 sayılı Kanun'un 34. maddesi idarece alınan teminatlar üzerine ihtiyati tedbir konulmasını yasaklar ve Anayasa Mahkemesi bu kuralı Anayasa'ya aykırı bulmamıştır. Yüklenicinin başvurabileceği yol, gelir kaydının haksızlığına dayanan davadır.
+
+### Mektup paraya çevrildiyse para geri alınabilir mi?
+
+Alınabilir. Lehtar, muhataba karşı açacağı davada ödenen tutarın iadesini ister. Bu davada riskin gerçekleştiğini ispat yükü muhataptadır.
+
+## 14. Sonuç
+
+Teminat mektubunun paraya çevrilmesine karşı ihtiyati tedbir, bağımsızlık ilkesinin dar bir istisnasıdır. Yargı kararları tedbiri, tazmin talebinin açıkça kötüye kullanma oluşturduğunun belgeyle gösterilebildiği durumlarla sınırlar. Yargılamayı gerektiren uyuşmazlıklarda ödeme yapılır ve tartışma sonraki davaya kalır. Kamu ihale mevzuatına tabi mektuplarda tedbir yolu kanunla kapatılmıştır. Tedbir alınabilen durumlarda da bir haftalık uygulama ve iki haftalık dava açma süreleri, teminat yükü ve haksız çıkma hâlindeki tazminat sorumluluğu birlikte yönetilmelidir. Lehtarın konumunu belirleyen, tazmin tehdidi ortaya çıktığında elinde bulunan belgeler ile mektup ve sözleşme metnine başlangıçta konulan kayıtlardır.
+
+## Kaynakça
+
+### Mevzuat
+
+- 6100 sayılı Hukuk Muhakemeleri Kanunu m.362, m.389 ilâ m.399; 7251 sayılı Kanun m.42 ve m.43.
+- 6098 sayılı Türk Borçlar Kanunu m.128; 4721 sayılı Türk Medeni Kanunu m.2.
+- 6102 sayılı Türk Ticaret Kanunu m.4, m.5, m.5/A; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu m.18/A.
+- 2004 sayılı İcra ve İflas Kanunu m.72, m.287.
+- 4734 sayılı Kamu İhale Kanunu m.34; 2886 sayılı Devlet İhale Kanunu m.26.
+- 4686 sayılı Milletlerarası Tahkim Kanunu m.6.
+- Milletlerarası Ticaret Odası, Talep Garantilerine İlişkin Yeknesak Kurallar (URDG 758), m.15.
+
+### Yargı kararları
+
+- Yargıtay İçtihadı Birleştirme Kararı, 13.12.1967, E.1966/16, K.1967/7.
+- Yargıtay İçtihadı Birleştirme Kararı, 11.06.1969, E.1969/4, K.1969/6.
+- Anayasa Mahkemesi, 19.06.2008, E.2005/138, K.2008/124, Resmî Gazete, 06.11.2008, sayı 27046.
+- Yargıtay Hukuk Genel Kurulu, 22.03.2022, E.2019/(19)11-201, K.2022/354.
+- Yargıtay 11. Hukuk Dairesi, 07.11.1983, E.1983/4883, K.1983/4828.
+- Yargıtay 11. Hukuk Dairesi, 13.07.2006, E.2006/5589, K.2006/8345.
+- Yargıtay 11. Hukuk Dairesi, 25.10.2010, E.2009/3511, K.2010/10747.
+- Yargıtay 15. Hukuk Dairesi, 21.06.2012, E.2011/2901, K.2012/4661.
+- Yargıtay 19. Hukuk Dairesi, 21.02.2013, E.2012/15577, K.2013/3347.
+- Yargıtay 11. Hukuk Dairesi, 17.10.2014, E.2013/11660, K.2014/15876.
+- Yargıtay 19. Hukuk Dairesi, 02.07.2020, E.2018/2472, K.2020/1304.
+- Yargıtay 6. Hukuk Dairesi, 12.10.2022, E.2022/3529, K.2022/4699.
+- İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi, 09.07.2020, E.2020/1324, K.2020/1522.
+- İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi, 06.08.2021, E.2021/1126, K.2021/952.
+
+### Literatür
+
+- Aslan, Tutku Ecem, "Konkordatoda Teminat Mektuplarının Durumu", Hacettepe Hukuk Fakültesi Dergisi, C.15, S.3, 2025, s.184-207.
+- Çetin, Abdurrahman ve Dinç, Yusuf, "Türkiye'de Teminat Mektupları: Uygulamalar ve Hukuki Sorunlar", Finansal Araştırmalar ve Çalışmalar Dergisi, C.5, S.9, 2013.
+- Doğan, Vahit, Teminat Mektupları, Ankara 2015.
+- Göksu Safi Işık Avukatlık Ortaklığı, "Teminat Mektuplarına İlişkin İhtiyati Tedbir Kararı", 2020 Kış Sayısı.
+- Reisoğlu, Seza, Banka Teminat Mektupları ve Kontrgarantiler, Ankara 2003.
+- Reisoğlu, Seza, "Banka Teminat Mektupları", Türkiye Bankalar Birliği.
+- Tunç Yücel, Müjgan, "Banka Teminat Mektuplarının İhtiyati Tedbire Konu Olması Üzerine Medeni Usul Hukuku Bakış Açısından Bir İnceleme", Bahçeşehir Üniversitesi Hukuk Fakültesi Dergisi, C.8, S.107-108, 2013.`,
+  },
+  {
     slug: "kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi",
     date: "2026-12-04",
     category: "bankacilik",
