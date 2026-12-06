@@ -1,15 +1,9 @@
 {
   "redirects": [
     { "source": "/kariyer", "destination": "/tr/career", "permanent": true },
-    { "source": "/hakkımızda", "destination": "/tr/about", "permanent": true },
-    { "source": "/hakk%C4%B1m%C4%B1zda", "destination": "/tr/about", "permanent": true },
-    { "source": "/hakkimizda", "destination": "/tr/about", "permanent": true },
-    { "source": "/iletişim", "destination": "/tr/contact", "permanent": true },
-    { "source": "/ileti%C5%9Fim", "destination": "/tr/contact", "permanent": true },
-    { "source": "/iletisim", "destination": "/tr/contact", "permanent": true },
-    { "source": "/uzmanlık-alanları", "destination": "/tr/practice", "permanent": true },
-    { "source": "/uzmanl%C4%B1k-alanlar%C4%B1", "destination": "/tr/practice", "permanent": true },
-    { "source": "/uzmanlik-alanlari", "destination": "/tr/practice", "permanent": true },
+    { "source": "/hakk(.*)m(.*)zda", "destination": "/tr/about", "permanent": true },
+    { "source": "/ileti(.*)im", "destination": "/tr/contact", "permanent": true },
+    { "source": "/uzmanl(.*)k-alanlar(.*)", "destination": "/tr/practice", "permanent": true },
     { "source": "/hizmetler", "destination": "/tr/practice", "permanent": true },
     { "source": "/haberler", "destination": "/tr/news", "permanent": true },
     { "source": "/blog", "destination": "/tr/blog", "permanent": true },
