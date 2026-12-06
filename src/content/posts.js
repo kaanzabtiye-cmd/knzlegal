@@ -4,6 +4,8 @@
 export const posts = [
   {
     slug: "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir",
+    updated: "2026-12-06",
+    answer: "İlk talepte ödeme kayıtlı teminat mektubunda ödemenin ihtiyati tedbirle durdurulması istisnadır. Mahkemeler, muhatabın tazmin talebinin açıkça hakkın kötüye kullanılması olduğunun ayrıca inceleme gerektirmeyen belgelerle gösterilmesini arar; asıl sözleşmeye ilişkin olağan bir uyuşmazlık yeterli görülmez. Bankaya gönderilen ihtarname ödemeyi durdurmaz; ödemeyi durduran, bankaya tebliğ edilmiş mahkeme kararıdır.",
     date: "2026-12-05",
     category: "bankacilik",
     lang: "tr",
@@ -409,6 +411,8 @@ Bu kararlar, sonradan verilen onayın kefaleti kendiliğinden geçerli kılmayac
   },
   {
     slug: "kambiyo-senetlerine-ozgu-haciz-yolunda-odeme-emrine-itiraz-ve-sikayet",
+    updated: "2026-12-06",
+    answer: "Çek, bono veya poliçeye dayanan icra takibinde itiraz süresi, ödeme emrinin tebliğinden itibaren beş gündür. İtiraz icra dairesine değil, icra mahkemesine dilekçeyle yapılır. İtiraz takibi kendiliğinden durdurmaz; yalnızca satışı engeller, haciz ve diğer işlemler devam eder. Takibin durması için icra mahkemesinin geçici durdurma kararı vermesi veya itirazı kabul etmesi gerekir.",
     date: "2026-11-30",
     category: "icra",
     lang: "tr",
@@ -669,6 +673,8 @@ Borçlunun, ödeme emrini tebliğ aldığı günden itibaren hangi yola başvura
   },
   {
     slug: "kamu-borclarinin-tecili-ve-taksitlendirilmesi-6183-m48",
+    updated: "2026-12-06",
+    answer: "Vadesinde ödeme, haciz veya satış kendisini çok zor duruma düşürecek olan borçlu, yazılı talep ve tecil faizi karşılığında kamu borcunu 72 aya kadar taksitlendirebilir. Aynı tahsil dairesine olan ve tecil edilen borçların toplamı 10 milyon TL'yi aşmıyorsa teminat aranmaz. Tecil bir hak değildir; idarenin takdirine bağlıdır ve taksitlerin şartlarına uygun ödenmemesi hâlinde geçerliliğini kaybeder.",
     date: "2026-11-28",
     category: "icra",
     lang: "tr",
@@ -802,7 +808,33 @@ Genel rejimdeki teminatsız tecil sınırının 10 milyon TL'ye, azami sürenin 
 - Gerçekçi plan. Ödenemeyecek bir plan tecilin bozulmasına ve borcun yeniden gecikme zammına tabi olmasına yol açar.
 - Güncel uygulama. Tecil edilebilecek alacak türleri ve tanınan süreler, başvuru tarihindeki tebliğ ve iç genelgelere göre teyit edilmelidir.
 
-## 13. Sonuç
+## 13. Sıkça Sorulan Sorular
+
+### Tecil için teminat göstermek şart mıdır?
+
+Her zaman değil. Borçlunun aynı tahsil dairesine olan ve tecil edilen borçlarının toplamı 10 milyon TL'yi aşmıyorsa teminat aranmaz. Sınır aşılırsa aşan kısmın yarısı kadar teminat gösterilir. Sınır her tahsil dairesi için ayrı uygulanır.
+
+### Kamu borcu en fazla kaç aya bölünebilir?
+
+Kanuni üst sınır 72 aydır. Somut süre, tecile yetkili makamın borçlunun mali durumuna ilişkin değerlendirmesine göre belirlenir ve borçlunun talep ettiğinden uzun süre verilmez. Vergi dairelerinde ölçü likidite oranıdır; bazı alacak türleri tecil kapsamı dışında tutulmuş veya daha kısa süreye bağlanmıştır.
+
+### Tecil faizi nasıl hesaplanır?
+
+Tecil faizi 27 Kasım 2026'dan itibaren yıllık %29'dur. Hesap basit faiz esasına göre ve her taksit için ayrı yapılır: taksit tutarı, yıllık oran ve başvuru tarihinden o taksitin ödeme tarihine kadar geçen gün sayısı çarpılır, sonuç 36.000'e bölünür. Vadeden başvuru tarihine kadar geçen süre için ise gecikme zammı işler.
+
+### Taksit ödenmezse tecil bozulur mu?
+
+Taksitlerin tecil şartlarına uygun ödenmemesi hâlinde tecil geçerliliğini kaybeder, borcun tamamı muaccel olur ve ödenmeyen kısma gecikme zammı uygulanır. Genel rejimde borçlu, bozulan tecilin geçerli sayılmasını talep edebilir. Seri: B Sıra No: 20 Tebliğ kapsamındaki tecillerde ise bir takvim yılında en fazla iki taksitin aksaması, aksayan taksit izleyen taksitin süresi içinde faiziyle ödenmek şartıyla ihlal sayılmaz.
+
+### Tecil talebi reddedilirse ne yapılabilir?
+
+İki imkân vardır. Borç, ret yazısında tanınan ve otuz günü geçemeyen süre içinde ödenirse ödeme tarihine kadar faizle tecil edilmiş sayılır. Ret işlemine karşı idari yargıda iptal davası da açılabilir; vergi borçlarında görevli mahkeme vergi mahkemesidir ve dava açma süresi tebliğden itibaren otuz gündür. Dava tahsil işlemlerini kendiliğinden durdurmaz.
+
+### Tecil edilen borç kamu ihalesine katılmaya engel olur mu?
+
+Olmaz. Kamu İhale Genel Tebliği m.17.4.2 uyarınca tecil edilmiş veya taksitlendirilmiş borçlar, vadesindeki ödemeler aksatılmadığı sürece kesinleşmiş vergi borcu sayılmaz. Vadesi geçmiş borcun bulunmadığına ilişkin yazı ise tecil edilen borcun yüzde onu ödenmedikçe verilmez.
+
+## 14. Sonuç
 
 Tecil, 2026 değişiklikleriyle önceki yıllara göre belirgin biçimde daha erişilebilir hâle gelmiştir. Süre iki katına çıkmış, teminat çoğu işletme bakımından fiilen kalkmış, tecil faizi ile gecikme zammı arasındaki fark açılmıştır. Buna karşılık kurumun niteliği değişmemiştir. Tecil hâlâ idarenin takdirine bağlıdır, çok zor durumun mali verilerle ortaya konulmasını gerektirir ve aksayan taksitler sağlanan avantajları geri alabilir.
 
@@ -923,6 +955,8 @@ Borçlu şirketler bakımından sonuç açıktır: vadesi geçmiş kamu borcunun
   },
   {
     slug: "banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari",
+    updated: "2026-12-06",
+    answer: "İş tamamlansa da teminat mektubunun banka kaydı kendiliğinden kapanmaz; mektup muhatapta kaldıkça lehtarın gayrinakdî kredi limiti dolu görünür ve komisyon işlemeye devam eder. Süresiz mektup zamanla da hükümsüz kalmaz. Lehtar önce muhataba belgeye dayalı yazılı ihtar gönderir; sonuç alınamazsa arabuluculuğun ardından mektubun iadesi ve hükümsüzlüğünün tespiti için dava açar.",
     date: "2026-11-26",
     category: "bankacilik",
     lang: "tr",
@@ -1018,7 +1052,33 @@ Süresiz mektuptan kaçınılamadığında asıl sözleşmeye üç hüküm konul
 
 Tarafların ve bankanın altyapısı elverişliyse mektubun elektronik ortamda düzenlenmesi de tercih edilmelidir. İade bildirimi sistem üzerinden yapıldığından aslın teslimine ilişkin gecikmeler ve kayıp riski ortadan kalkar.
 
-## 10. Sonuç
+## 10. Sıkça Sorulan Sorular
+
+### Süresiz teminat mektubu zamanla kendiliğinden hükümsüz olur mu?
+
+Olmaz. Teminat mektubuna özgü bir zamanaşımı hükmü bulunmadığından TBK m.146'daki on yıllık genel süre uygulanır ve bu süre mektubun düzenlendiği tarihte değil, riskin gerçekleştiği tarihte işlemeye başlar. Risk gerçekleşmemişse süre işlemez; beklemek lehtar bakımından çözüm değildir.
+
+### Vadesi dolan teminat mektubu hükümsüz kalır mı?
+
+Mektubun metnine bağlıdır. Vadeye kadar yazılı tazmin talebi ulaşmadığı takdirde hükümsüz olacağı kaydını taşıyan mektupta bankanın sorumluluğu vadede sona erer (TBK m.128/2). Bu kaydı taşımayan vadeli mektupta, risk vade içinde gerçekleşmişse muhatap zamanaşımı süresi içinde tazmin talebinde bulunabilir.
+
+### Bankaya yapılan bildirim mektup kaydını kapatır mı?
+
+Kapatmaz. Banka, muhatabın iradesi veya bir mahkeme kararı olmadan riski sona ermiş sayamaz. Kayıt; mektup aslının iadesi, muhatabın yazılı ibrası, hükümsüzlük kaydı taşıyan mektupta vadenin talepsiz dolması, elektronik mektupta iadenin sistem üzerinden yapılması veya kesinleşmiş mahkeme kararıyla kapanır.
+
+### Mektup iade edilmezse hangi dava açılır?
+
+Muhataba karşı mektubun iadesi ve hükümsüzlüğünün tespiti istenir; kesinleşen karar bankaya ibraz edilerek kayıt kapatılır. Uyuşmazlık her iki tarafın ticari işletmesiyle ilgiliyse dava asliye ticaret mahkemesinde, aksi hâlde asliye hukuk mahkemesinde görülür. Paraya çevirme tehlikesi varsa dava ile birlikte ihtiyati tedbir de talep edilmelidir.
+
+### Dava açmadan önce arabulucuya başvurmak gerekir mi?
+
+Yalnızca iade ve hükümsüzlük tespiti istenen davanın TTK m.5/A kapsamına girip girmediği lafzen açık değildir; komisyon tazmini de isteniyorsa dava kapsamdadır. Dava şartı sonradan tamamlanamadığından, talep yalnızca iadeden ibaret olsa bile dava öncesinde arabulucuya başvurmak güvenli yoldur.
+
+### İade edilmeyen mektup için ödenen komisyon muhataptan istenebilir mi?
+
+İstenebilir. İade borcunda temerrüde düşen muhatap, kusursuzluğunu ispat etmedikçe geç iadeden doğan zararı gidermekle yükümlüdür (TBK m.118). Lehtarın mektubun iade edilmesi gereken tarihi, ihtarın tebliğ tarihini ve bu tarihten sonra bankaya ödediği komisyonları belgelemesi gerekir. Lehtar bu sürede bankaya komisyon ödemekten kaçınamaz.
+
+## 11. Sonuç
 
 Teminat mektubunda asıl borcun sona ermesi ile banka kaydının kapanması ayrı olaylardır ve aradaki sürenin maliyetini lehtar üstlenir. Süresiz mektup zamanla kendiliğinden hükümsüz kalmaz. Hükümsüzlük kaydı taşımayan vadeli mektup da aynı sonucu doğurur. Lehtarın elindeki araçlar sırasıyla belgeye dayalı ihtar, arabuluculuk ve iade ile hükümsüzlük tespiti davasıdır. Komisyon zararının geri alınabilmesi ise temerrüt tarihinin ve ödemelerin baştan itibaren belgelenmesine bağlıdır. Bu nedenle iade süreci işin kabulüyle birlikte başlatılmalı, mektup metni ve sözleşme hükümleri de başlangıçta bu ihtimale göre kurulmalıdır.
 

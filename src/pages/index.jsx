@@ -8,6 +8,8 @@ import { IMAGES } from "../content/images.js";
 import { Constellation, Counter, Drift, EASE, Globe, HorizontalRail, Item, Marquee, Parallax, PinnedShowcase, ReadingBar, Rise, ScrollHero, Stagger, WordFill, Words, motion, useDesktop } from "../components/Motion.jsx";
 
 const KAAN_ID = "kaan-zabtiyeogullari";
+// Yazı başındaki "kısa cevap" kutusunun etiketi (yazının kendi dilinde).
+const ANSWER_LABEL = { tr: "Kısa cevap", en: "Short answer" };
 
 /* ---------------- Ana sayfa ---------------- */
 export function Home() {
@@ -420,6 +422,12 @@ export function Post() {
             <p className="article-summary">{meta.summary}</p>
             {lang !== post.lang && langNote && <div className="note">{langNote}</div>}
             {post.source && <p className="source">Kaynak: {post.source}</p>}
+            {post.answer && (
+              <div className="article-answer">
+                <p className="eyebrow">{ANSWER_LABEL[post.lang] || ANSWER_LABEL.en}</p>
+                <p>{post.answer}</p>
+              </div>
+            )}
             <PostBody body={post.body} />
           </div>
           <aside className="article-side">

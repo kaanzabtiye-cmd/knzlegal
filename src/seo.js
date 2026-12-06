@@ -142,7 +142,7 @@ export function pageSeo(content, lang, route = "home", param = null) {
     description = meta.summary;
     image = IMAGES.post(param);
     type = "article";
-    lastmod = post.date;
+    lastmod = post.updated || post.date;
     // Yazının gövdesi tek dilde yazılır ama beş dilin adresinde de açılır (/fr/blog/... altında menü Fransızca, gövde aynı).
     // Arama motoru bu adresleri birbirinin kopyası sayar. Asıl adres yazının kendi dilindeki adrestir:
     // diğer dillerdeki adresler ona canonical verir, hreflang yalnızca gerçekten o dilde yazılmış sürümleri gösterir
@@ -155,11 +155,12 @@ export function pageSeo(content, lang, route = "home", param = null) {
     const byKaan = !post.author || post.author === t.people.kaan.name;
     extra.push({
       "@context": "https://schema.org", "@type": "Article", headline: meta.title, description: meta.summary,
-      datePublished: post.date, dateModified: post.date, inLanguage: post.lang, image: SITE_URL + image,
+      datePublished: post.date, dateModified: post.updated || post.date, inLanguage: post.lang, image: SITE_URL + image,
       url: SITE_URL + canonicalPath, mainEntityOfPage: SITE_URL + canonicalPath,
       author: byKaan ? personJsonLd(t, lang) : { "@type": "Person", name: post.author },
       publisher: { "@id": ORG_ID },
       articleSection: post.category,
+      ...(post.answer ? { abstract: post.answer } : {}),
       wordCount: stripLinks(post.body).split(/\s+/).filter(Boolean).length,
       isPartOf: { "@type": "Blog", name: t.blog.title, url: SITE_URL + routePath(lang, "blog") },
     });

@@ -41,6 +41,8 @@ Bütün metinler `src/content/` altında:
 
 **Yeni makale eklemek:**
 1. `posts.js` içine yeni bir nesne ekleyin (`slug`, `date`, `category`, `lang`, `body`). En üstteki nesne en yeni sayılır.
+   İsteğe bağlı alanlar: `answer` (yazının başında "Kısa cevap" kutusu olarak görünür), `updated` (son güncelleme tarihi; sitemap ve yapısal veride kullanılır).
+   Gövdede `### Soru?` biçimindeki alt başlıklar ve altındaki paragraf, sayfanın SSS yapısal verisine otomatik girer.
 2. Beş JSON dosyasında `blog.posts` altına aynı `slug` ile `title` ve `summary` ekleyin (özet çeviri yeterli; gövde Türkçe kalabilir, diğer dillerde "Bu yazı Türkçe yayımlanmıştır" notu otomatik çıkar).
 3. Yeni kategori için `blog.categories` altına ekleyin.
 
