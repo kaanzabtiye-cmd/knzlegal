@@ -128,8 +128,8 @@ html[dir="rtl"] .nf-links a::after { transform-origin: right; }
 .brand-text { font-family: var(--font-head); font-size: 1.35rem; letter-spacing: .04em; white-space: nowrap; }
 .brand-text b { font-weight: 700; }
 .nav { display: flex; gap: 2px; margin-inline: auto; }
-.nav a { padding: 10px 13px; font-size: .9rem; font-weight: 600; position: relative; opacity: .85; transition: opacity .2s; white-space: nowrap; }
-.nav a::after { content: ""; position: absolute; inset-inline: 13px; bottom: 5px; height: 1px; background: var(--gold); transform: scaleX(0); transition: transform .35s var(--ease); transform-origin: left; }
+.nav a { padding: 10px 12px; font-size: .9rem; font-weight: 600; position: relative; opacity: .85; transition: opacity .2s; white-space: nowrap; }
+.nav a::after { content: ""; position: absolute; inset-inline: 12px; bottom: 5px; height: 1px; background: var(--gold); transform: scaleX(0); transition: transform .35s var(--ease); transform-origin: left; }
 .nav a:hover, .nav a.active { opacity: 1; }
 .nav a:hover::after, .nav a.active::after { transform: scaleX(1); }
 .header-tools { display: flex; align-items: center; gap: 14px; flex: none; }
@@ -144,7 +144,8 @@ html[dir="rtl"] .nf-links a::after { transform-origin: right; }
 .header.open .nav-toggle span:nth-child(2) { opacity: 0; }
 .header.open .nav-toggle span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 .mobile-nav { display: none; }
-@media (max-width: 1060px) {
+/* Üst menü yedi başlıkla Türkçede yaklaşık 1230 px ister; daha dar ekranlarda mobil menüye geçilir. */
+@media (max-width: 1230px) {
   .nav, .header-cta, .lang { display: none; }
   .nav-toggle { display: flex; }
   /* Menü başlığın altına mutlak konumla açılır. position: fixed kullanılmaz: başlıktaki backdrop-filter,

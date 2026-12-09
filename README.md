@@ -46,7 +46,7 @@ Bütün metinler `src/content/` altında:
 2. Beş JSON dosyasında `blog.posts` altına aynı `slug` ile `title` ve `summary` ekleyin (özet çeviri yeterli; gövde Türkçe kalabilir, diğer dillerde "Bu yazı Türkçe yayımlanmıştır" notu otomatik çıkar).
 3. Yeni kategori için `blog.categories` altına ekleyin.
 
-**Rehberler sayfası (`/tr/guides`):** kalıcı rehber niteliğindeki yazıya `posts.js` içinde `guide: true` eklemek yeterlidir; yazı Rehberler sayfasında kategorisinin altında listelenir, adresi `/blog/...` altında kalır. Sayfa metinleri her JSON'da `guides` altındadır. Sayfa masaüstü üst menüde yer almaz (yer yok); mobil menüden, footer'dan ve Blog sayfasından bağlanır.
+**Rehberler sayfası (`/tr/guides`):** kalıcı rehber niteliğindeki yazıya `posts.js` içinde `guide: true` eklemek yeterlidir; yazı Rehberler sayfasında kategorisinin altında listelenir, adresi `/blog/...` altında kalır. Sayfa metinleri her JSON'da `guides` altındadır.
 
 **Uzmanlık alanları:** her JSON'da `practice.items` sırası aynı olmalı (dil değiştirince aynı alan açık kalır). `id` adres çubuğunda görünür.
 
