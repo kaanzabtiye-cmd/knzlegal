@@ -4,6 +4,7 @@
 export const posts = [
   {
     slug: "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir",
+    guide: true,
     updated: "2026-12-06",
     answer: "İlk talepte ödeme kayıtlı teminat mektubunda ödemenin ihtiyati tedbirle durdurulması istisnadır. Mahkemeler, muhatabın tazmin talebinin açıkça hakkın kötüye kullanılması olduğunun ayrıca inceleme gerektirmeyen belgelerle gösterilmesini arar; asıl sözleşmeye ilişkin olağan bir uyuşmazlık yeterli görülmez. Bankaya gönderilen ihtarname ödemeyi durdurmaz; ödemeyi durduran, bankaya tebliğ edilmiş mahkeme kararıdır.",
     date: "2026-12-05",
@@ -222,6 +223,7 @@ Teminat mektubunun paraya çevrilmesine karşı ihtiyati tedbir, bağımsızlık
   },
   {
     slug: "kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi",
+    guide: true,
     date: "2026-12-04",
     category: "bankacilik",
     lang: "tr",
@@ -411,6 +413,7 @@ Bu kararlar, sonradan verilen onayın kefaleti kendiliğinden geçerli kılmayac
   },
   {
     slug: "kambiyo-senetlerine-ozgu-haciz-yolunda-odeme-emrine-itiraz-ve-sikayet",
+    guide: true,
     updated: "2026-12-06",
     answer: "Çek, bono veya poliçeye dayanan icra takibinde itiraz süresi, ödeme emrinin tebliğinden itibaren beş gündür. İtiraz icra dairesine değil, icra mahkemesine dilekçeyle yapılır. İtiraz takibi kendiliğinden durdurmaz; yalnızca satışı engeller, haciz ve diğer işlemler devam eder. Takibin durması için icra mahkemesinin geçici durdurma kararı vermesi veya itirazı kabul etmesi gerekir.",
     date: "2026-11-30",
@@ -673,6 +676,7 @@ Borçlunun, ödeme emrini tebliğ aldığı günden itibaren hangi yola başvura
   },
   {
     slug: "kamu-borclarinin-tecili-ve-taksitlendirilmesi-6183-m48",
+    guide: true,
     updated: "2026-12-06",
     answer: "Vadesinde ödeme, haciz veya satış kendisini çok zor duruma düşürecek olan borçlu, yazılı talep ve tecil faizi karşılığında kamu borcunu 72 aya kadar taksitlendirebilir. Aynı tahsil dairesine olan ve tecil edilen borçların toplamı 10 milyon TL'yi aşmıyorsa teminat aranmaz. Tecil bir hak değildir; idarenin takdirine bağlıdır ve taksitlerin şartlarına uygun ödenmemesi hâlinde geçerliliğini kaybeder.",
     date: "2026-11-28",
@@ -955,6 +959,7 @@ Borçlu şirketler bakımından sonuç açıktır: vadesi geçmiş kamu borcunun
   },
   {
     slug: "banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari",
+    guide: true,
     updated: "2026-12-06",
     answer: "İş tamamlansa da teminat mektubunun banka kaydı kendiliğinden kapanmaz; mektup muhatapta kaldıkça lehtarın gayrinakdî kredi limiti dolu görünür ve komisyon işlemeye devam eder. Süresiz mektup zamanla da hükümsüz kalmaz. Lehtar önce muhataba belgeye dayalı yazılı ihtar gönderir; sonuç alınamazsa arabuluculuğun ardından mektubun iadesi ve hükümsüzlüğünün tespiti için dava açar.",
     date: "2026-11-26",
@@ -2529,6 +2534,9 @@ Bu nedenle gelecekteki reform tartışmaları — özellikle UNCITRAL Working Gr
    hideIn içindeki site dillerinde yazı listelenmez, doğrudan bağlantısı çalışmaya devam eder.
    versions: { dil: slug } aynı konunun o dilde yazılmış sürümünü gösterir; arama motorlarına hreflang ile bildirilir (src/seo.js). */
 export const postsFor = (lang) => posts.filter((p) => !(p.hideIn || []).includes(lang));
+
+/** Kalıcı rehberler: guide: true işaretli yazılar. Rehberler sayfası (/tr/guides) bunları kategoriye göre gruplar. */
+export const guidesFor = (lang) => postsFor(lang).filter((p) => p.guide);
 
 /** Gövdedeki [metin](blog:slug) ve [metin](https://...) bağlantılarını düz metne indirir (SEO sayımı, SSS şeması). */
 export const LINK_RE = /\[([^\]]+)\]\((blog:[a-z0-9-]+|https?:\/\/[^)\s]+)\)/g;

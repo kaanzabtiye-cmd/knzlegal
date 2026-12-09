@@ -11,6 +11,7 @@
     "about": "À propos",
     "practice": "Domaines d'expertise",
     "blog": "Blog et articles",
+    "guides": "Guides",
     "news": "Actualités",
     "career": "Carrières",
     "contact": "Contact"
@@ -634,6 +635,18 @@
       "tr": "Cet article est publié en turc.",
       "en": "Cet article est publié en anglais."
     }
+  },
+  "guides": {
+    "title": "Guides juridiques",
+    "heroSub": "Études de référence en droit turc sur les difficultés les plus fréquentes en pratique : lettres de garantie bancaire, cautionnement, poursuites sur effets de commerce et dettes publiques, à la lumière des textes et de la jurisprudence.",
+    "updated": "Dernière mise à jour",
+    "published": "Publié le",
+    "read": "Lire le guide",
+    "back": "Tous les guides",
+    "langNote": "Les guides sont rédigés en turc ; les titres et les résumés sont donnés en français.",
+    "moreTitle": "Actualité juridique",
+    "moreText": "Les analyses des nouveaux textes et des décisions récentes sont publiées dans la rubrique Blog et articles.",
+    "disclaimer": "Les guides sont établis à titre d'information générale et ne constituent pas un conseil juridique."
   },
   "news": {
     "title": "Actualités et annonces",

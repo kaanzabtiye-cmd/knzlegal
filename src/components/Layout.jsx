@@ -6,6 +6,9 @@ import { GlowCursor } from "./Motion.jsx";
 import { OFFICE_EMAIL, PHONES, SOCIAL } from "../content/office.js";
 
 export { OFFICE_EMAIL, PHONES, SOCIAL };
+// Masaüstü üst menüde yer almayan sayfalar. Rehberler mobil menüde, footer'da ve Blog sayfasında bağlanır:
+// üst menüde sekizinci başlığa yer yok (Türkçe, Fransızca ve Rusçada satır taşıyor).
+const TOP_NAV_HIDDEN = ["home", "guides"];
 const LANG_NAMES = { tr: "Türkçe", en: "English", fr: "Français", ar: "العربية", ru: "Русский" };
 
 export async function copyText(text) {
@@ -44,7 +47,7 @@ function Header() {
           <Logo light={dark} size={56} />
         </Link>
         <nav className="nav" id="nav" aria-label="Main">
-          {ROUTES.filter((r) => r !== "home").map((r) => (
+          {ROUTES.filter((r) => !TOP_NAV_HIDDEN.includes(r)).map((r) => (
             <NavLink key={r} to={href(r)} className={({ isActive }) => (isActive ? "active" : undefined)}>
               {t.nav[r]}
             </NavLink>

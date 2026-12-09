@@ -11,6 +11,7 @@
     "about": "Hakkımızda",
     "practice": "Uzmanlık Alanlarımız",
     "blog": "Blog ve Makaleler",
+    "guides": "Rehberler",
     "news": "Bizden Haberler",
     "career": "Kariyer",
     "contact": "İletişim"
@@ -634,6 +635,18 @@
       "tr": "Bu yazı Türkçe yayımlanmıştır.",
       "en": "Bu yazı İngilizce yayımlanmıştır."
     }
+  },
+  "guides": {
+    "title": "Hukuki Rehberler",
+    "heroSub": "Banka teminat mektupları, kefalet, kambiyo takipleri ve kamu borçlarında uygulamada sık karşılaşılan sorunları mevzuat ve yargı kararları çerçevesinde inceleyen başvuru çalışmaları.",
+    "updated": "Son güncelleme",
+    "published": "Yayım tarihi",
+    "read": "Rehberi oku",
+    "back": "Tüm rehberler",
+    "langNote": "",
+    "moreTitle": "Güncel gelişmeler",
+    "moreText": "Yeni düzenlemelere ve kararlara ilişkin değerlendirmeler Blog ve Makaleler bölümünde yer almaktadır.",
+    "disclaimer": "Rehberler genel bilgilendirme amacıyla hazırlanmıştır; hukuki danışmanlık niteliği taşımaz."
   },
   "news": {
     "title": "Haber ve Duyurular",

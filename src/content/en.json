@@ -11,6 +11,7 @@
     "about": "About Us",
     "practice": "Practice Areas",
     "blog": "Blog & Articles",
+    "guides": "Guides",
     "news": "News",
     "career": "Careers",
     "contact": "Contact"
@@ -634,6 +635,18 @@
       "tr": "This article is published in Turkish.",
       "en": "This article is published in English."
     }
+  },
+  "guides": {
+    "title": "Legal Guides",
+    "heroSub": "Reference studies on Turkish law, examining the problems that arise most often in practice with bank letters of guarantee, suretyship, enforcement on negotiable instruments and public debts in the light of legislation and case law.",
+    "updated": "Last updated",
+    "published": "Published",
+    "read": "Read the guide",
+    "back": "All guides",
+    "langNote": "The guides are written in Turkish; titles and summaries are given in English.",
+    "moreTitle": "Current developments",
+    "moreText": "Commentary on new regulations and decisions is published under Blog & Articles.",
+    "disclaimer": "The guides are prepared for general information and do not constitute legal advice."
   },
   "news": {
     "title": "News and Announcements",

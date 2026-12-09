@@ -1,7 +1,7 @@
 // Sayfa bazlı SEO verisinin tek kaynağı. React'e ve tarayıcıya bağımlı değildir:
 // hem tarayıcıdaki <Seo> bileşeni (src/i18n.jsx) hem de build betikleri
 // (scripts/sitemap.mjs, scripts/head.mjs) aynı fonksiyonları kullanır.
-import { posts, stripLinks } from "./content/posts.js";
+import { guidesFor, posts, stripLinks } from "./content/posts.js";
 import { IMAGES } from "./content/images.js";
 import { ADDRESS, OFFICE_EMAIL, PHONES, SOCIAL } from "./content/office.js";
 
@@ -11,7 +11,7 @@ export const LANGS = ["tr", "en", "fr", "ar", "ru"];
 export const DEFAULT_LANG = "tr";
 
 // Dil bağımsız sayfa yolları: /tr/hakkimizda yerine tek biçim /tr/about kullanılır (sitemap ve hreflang sadeliği için).
-export const ROUTES = ["home", "about", "practice", "blog", "news", "career", "contact"];
+export const ROUTES = ["home", "about", "practice", "blog", "guides", "news", "career", "contact"];
 // Menüde yer almayan, yalnızca footer ve formlardan bağlanan sayfalar (KVKK aydınlatma metni).
 export const LEGAL_ROUTES = ["privacy"];
 export const isRoute = (r) => ROUTES.includes(r) || LEGAL_ROUTES.includes(r);
@@ -167,6 +167,25 @@ export function pageSeo(content, lang, route = "home", param = null) {
     const faq = postFaq(stripLinks(post.body));
     if (faq.length >= 2) extra.push(faqPage(faq));
     extra.push(breadcrumbs([homeCrumb, [t.blog.title, routePath(lang, "blog")], [meta.title, paths[lang]]]));
+  }
+  else if (route === "guides") {
+    // Rehberler sayfası: guide işaretli yazıların listesi. Yazıların adresi /blog/... altında kalır.
+    if (param) return null;
+    title = t.guides.title; description = t.guides.heroSub;
+    // Sayfadaki sıra: kategoriye göre gruplu (ilk görülen kategori önce), grup içinde yeniden eskiye.
+    const all = guidesFor(lang).filter((p) => t.blog.posts[p.slug]);
+    const cats = [...new Set(all.map((p) => p.category))];
+    const list = cats.flatMap((c) => all.filter((p) => p.category === c));
+    lastmod = list.map((p) => p.updated || p.date).sort().pop() || null;
+    extra.push(breadcrumbs([homeCrumb, [title, paths[lang]]]));
+    extra.push({
+      "@context": "https://schema.org", "@type": "CollectionPage", name: title, description: clip(description, 300, 300),
+      url: SITE_URL + paths[lang], inLanguage: lang, publisher: { "@id": ORG_ID },
+      mainEntity: {
+        "@type": "ItemList", numberOfItems: list.length,
+        itemListElement: list.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: t.blog.posts[p.slug].title, url: SITE_URL + routePath(p.lang, "blog", p.slug) })),
+      },
+    });
   }
   else if (route === "news") { title = t.news.title; description = t.news.sub; extra.push(breadcrumbs([homeCrumb, [title, paths[lang]]])); }
   else if (route === "career") { title = t.career.subtitle; description = t.career.heroSub; extra.push(breadcrumbs([homeCrumb, [title, paths[lang]]])); }

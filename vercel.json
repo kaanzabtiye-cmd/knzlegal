@@ -7,6 +7,8 @@
     { "source": "/hizmetler", "destination": "/tr/practice", "permanent": true },
     { "source": "/haberler", "destination": "/tr/news", "permanent": true },
     { "source": "/blog", "destination": "/tr/blog", "permanent": true },
+    { "source": "/rehberler", "destination": "/tr/guides", "permanent": true },
+    { "source": "/:lang(tr|en|fr|ar|ru)/rehberler", "destination": "/:lang/guides", "permanent": true },
     { "source": "/kvkk", "destination": "/tr/privacy", "permanent": true },
     { "source": "/:lang(tr|en|fr|ar|ru)/kvkk", "destination": "/:lang/privacy", "permanent": true },
     { "source": "/:lang(tr|en|fr|ar|ru)/people", "destination": "/:lang/about#kaan", "permanent": true },

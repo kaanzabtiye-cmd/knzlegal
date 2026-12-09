@@ -727,3 +727,30 @@ html[lang="ar"] .press-body .tag { letter-spacing: 0; }
 .form-privacy a:hover, .cookie p a:hover { color: var(--ink); }
 .legal-body { margin-inline: auto; }
 .legal-body h2:first-of-type { margin-top: 1.4em; }
+
+/* ---------- rehberler ---------- */
+.blog-tools { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; margin-bottom: 36px; }
+.blog-tools .filters { margin-bottom: 0; }
+.blog-tools .textlink { flex: none; margin-top: 6px; }
+.ggroup + .ggroup { margin-top: clamp(56px, 7vw, 96px); }
+.ggroup .section-head { margin-bottom: clamp(20px, 2.5vw, 32px); }
+.glist { border-top: 1px solid var(--line-2); }
+.grow { display: grid; grid-template-columns: 64px minmax(0, 1fr) clamp(200px, 24vw, 300px); gap: clamp(18px, 3vw, 44px); align-items: start; padding: clamp(26px, 3.2vw, 40px) 0; border-bottom: 1px solid var(--line); }
+.grow > .num { font-family: var(--font-head); font-size: 1.9rem; line-height: 1.1; color: var(--gold); font-weight: 500; }
+.grow-body { display: flex; flex-direction: column; gap: 12px; }
+.grow-body h3 { margin: 0; font-size: clamp(1.35rem, 2.1vw, 1.8rem); line-height: 1.25; transition: color .3s; }
+.grow:hover h3 { color: var(--gold-ink); }
+.grow-body p { margin: 0; color: var(--ink-2); max-width: 70ch; }
+.grow-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; margin-top: 6px; font-size: .8rem; color: var(--muted); font-weight: 600; }
+.grow-meta .more { margin-top: 0; }
+.grow .more .arrow { transition: transform .3s var(--ease); }
+.grow:hover .more .arrow { transform: translateX(4px); }
+html[dir="rtl"] .grow:hover .more .arrow { transform: translateX(-4px) scaleX(-1); }
+.grow-img { aspect-ratio: 4 / 3; border-radius: var(--radius); }
+.grow:hover .photo img { transform: scale(1.05); }
+.guides-note { font-size: .84rem; color: var(--muted); margin: 28px 0 clamp(48px, 6vw, 80px); }
+@media (max-width: 800px) {
+  .grow { grid-template-columns: 44px minmax(0, 1fr); }
+  .grow > .num { font-size: 1.5rem; }
+  .grow-img { display: none; }
+}

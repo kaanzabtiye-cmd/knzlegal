@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useLocation, useParams } from "react-router-dom";
 import { Seo, useI18n } from "../i18n.jsx";
-import { posts, postsFor, relatedFor } from "../content/posts.js";
+import { guidesFor, posts, postsFor, relatedFor } from "../content/posts.js";
 import { Arrow, ContactSection, ComposedNotice, CopyButton, Photo, PostBody, PostCard, PracticeCard, PrivacyNote, SectionHead } from "../components/Shared.jsx";
 import { OFFICE_EMAIL, PHONES, SOCIAL } from "../components/Layout.jsx";
 import { IMAGES } from "../content/images.js";
@@ -367,7 +367,7 @@ export function NotFound() {
 
 /* ---------------- Blog ---------------- */
 export function Blog() {
-  const { t, lang } = useI18n();
+  const { t, lang, dir, href } = useI18n();
   const [filter, setFilter] = useState("all");
   const cats = { all: t.blog.allPosts, ...t.blog.categories };
   const list = postsFor(lang).filter((p) => filter === "all" || p.category === filter);
@@ -377,7 +377,10 @@ export function Blog() {
       <PageHero eyebrow={t.home.insightsEyebrow} title={t.blog.title} />
       <section className="section blog-band">
         <div className="wrap">
-          <div className="filters reveal">{Object.entries(cats).map(([k, label]) => <button key={k} type="button" aria-pressed={k === filter} onClick={() => setFilter(k)}>{label}</button>)}</div>
+          <div className="blog-tools reveal">
+            <div className="filters">{Object.entries(cats).map(([k, label]) => <button key={k} type="button" aria-pressed={k === filter} onClick={() => setFilter(k)}>{label}</button>)}</div>
+            <Link className="textlink" to={href("guides")}>{t.guides.title} <Arrow dir={dir} /></Link>
+          </div>
           <div className="bgrid" key={filter}>{list.map((p, i) => <PostCard key={p.slug} post={p} index={i} />)}</div>
           {t.blog.downloads?.length > 0 && (
             <div className="downloads reveal">
@@ -408,7 +411,9 @@ export function Post() {
         <header className="article-hero">
           <Photo className="article-cover" src={IMAGES.post(slug)} index={1} alt="" eager />
           <div className="wrap article-head">
-            <Link className="crumb light" to={href("blog")}>{t.blog.back}</Link>
+            {post.guide
+              ? <Link className="crumb light" to={href("guides")}>{t.guides.back}</Link>
+              : <Link className="crumb light" to={href("blog")}>{t.blog.back}</Link>}
             <span className="tag">{t.blog.categories[post.category] || post.category}</span>
             <h1>{meta.title}</h1>
             <div className="article-meta">
@@ -442,6 +447,65 @@ export function Post() {
           <div className="bgrid">{more.map((p, i) => <PostCard key={p.slug} post={p} index={i} />)}</div>
         </div>
       </article>
+    </>
+  );
+}
+
+/* ---------------- Rehberler ---------------- */
+/** Kalıcı rehberler (posts.js içinde guide: true), kategoriye göre gruplanır. Yazıların adresi /blog/... altında kalır. */
+export function Guides() {
+  const { t, lang, dir, href, fmtDate } = useI18n();
+  const g = t.guides;
+  const list = guidesFor(lang).filter((p) => t.blog.posts[p.slug]);
+  const groups = [];
+  list.forEach((p) => {
+    let group = groups.find((x) => x.category === p.category);
+    if (!group) { group = { category: p.category, items: [] }; groups.push(group); }
+    group.items.push({ post: p });
+  });
+  // Numaralar sayfadaki sıraya göre verilir (gruplar arasında kesintisiz).
+  groups.flatMap((x) => x.items).forEach((item, i) => { item.n = i + 1; });
+  const foreign = list.some((p) => p.lang !== lang);
+  return (
+    <>
+      <Seo route="guides" />
+      <PageHero eyebrow={t.nav.guides} title={g.title} sub={g.heroSub} />
+      <section className="section guides-band">
+        <div className="wrap">
+          {foreign && g.langNote && <div className="note reveal">{g.langNote}</div>}
+          {groups.map((group) => (
+            <div className="ggroup" key={group.category}>
+              <SectionHead title={t.blog.categories[group.category] || group.category} />
+              <div className="glist">
+                {group.items.map(({ post, n }) => {
+                  const meta = t.blog.posts[post.slug];
+                  const stamp = post.updated || post.date;
+                  return (
+                    <Link className="grow reveal" to={href("blog", post.slug)} key={post.slug}>
+                      <span className="num" aria-hidden="true">{String(n).padStart(2, "0")}</span>
+                      <div className="grow-body">
+                        <h3>{meta.title}</h3>
+                        <p>{meta.summary}</p>
+                        <div className="grow-meta">
+                          <span>{post.updated ? g.updated : g.published}: <time dateTime={stamp}>{fmtDate(stamp)}</time></span>
+                          <span className="more">{g.read} <Arrow dir={dir} /></span>
+                        </div>
+                      </div>
+                      <Photo className="grow-img" src={IMAGES.post(post.slug)} index={n + 2} alt="" />
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+          <p className="guides-note reveal">{g.disclaimer}</p>
+          <div className="cta-row reveal">
+            <div><h2>{g.moreTitle}</h2><p className="lead">{g.moreText}</p></div>
+            <div className="cta-actions"><Link className="btn btn-gold" to={href("blog")}>{t.nav.blog} <Arrow dir={dir} /></Link></div>
+          </div>
+        </div>
+      </section>
+      <ContactSection compact />
     </>
   );
 }
