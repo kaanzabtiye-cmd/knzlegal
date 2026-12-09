@@ -224,6 +224,8 @@ Teminat mektubunun paraya çevrilmesine karşı ihtiyati tedbir, bağımsızlık
   {
     slug: "kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi",
     guide: true,
+    updated: "2026-12-09",
+    answer: "Kredi sözleşmesine verilen kefalet, kefilin sorumlu olacağı azami miktarı, kefalet tarihini ve müteselsil kefalette bu sıfatı kendi el yazısıyla yazmasına bağlıdır. Evli kefilde ayrıca eşin yazılı rızası en geç kefaletin kurulduğu anda alınmış olmalıdır; sonradan verilen onay kefaleti kendiliğinden geçerli kılmaz. Şirket ortağı veya yöneticisinin şirketle ilgili kefaletinde eş rızası aranmaz, ancak el yazısı koşulları aynen geçerlidir. Bu koşullardan biri eksikse kefalet baştan itibaren hüküm doğurmaz.",
     date: "2026-12-04",
     category: "bankacilik",
     lang: "tr",

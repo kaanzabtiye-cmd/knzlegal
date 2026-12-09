@@ -148,6 +148,7 @@ html[dir="rtl"] .nf-links a::after { transform-origin: right; }
 @media (max-width: 1230px) {
   .nav, .header-cta, .lang { display: none; }
   .nav-toggle { display: flex; }
+  .header-tools { margin-inline-start: auto; } /* menü düğmesi satırın sonunda (LTR'de sağda, Arapçada solda) */
   /* Menü başlığın altına mutlak konumla açılır. position: fixed kullanılmaz: başlıktaki backdrop-filter,
      Chrome'da fixed çocukları başlığın kutusuna hapseder ve menü sıfır yükseklikte kalır. */
   .mobile-nav { display: block; position: absolute; top: var(--header-h); inset-inline: 0; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); background: var(--bg); transform: translateY(-8px); opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s var(--ease); overflow: auto; }
