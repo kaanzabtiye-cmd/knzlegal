@@ -534,6 +534,10 @@
       }
     ],
     "posts": {
+      "bankacilik-ve-finans-hukuku-2026-yillik-bulten": {
+        "title": "Banking and Finance Law 2026: Annual Bulletin and 2027 Calendar",
+        "summary": "KNZ Legal's annual bulletin reviews ten developments that shaped Turkish banking and finance law in 2026 and the dates to watch in 2027. This page summarises the ten chapters and sets out the 2027 calendar; the full 34-page bulletin, with an English executive summary, is available as a PDF."
+      },
       "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir": {
         "title": "Interim Injunctions against Calls on Bank Guarantees under Turkish Law",
         "summary": "This Turkish-language guide explains when a Turkish court will restrain a call on a first-demand bank guarantee. It covers the abuse-of-right threshold and the evidence courts expect, the position of the issuing bank, security and procedural deadlines, liability for a wrongful injunction, the statutory bar on injunctions over public procurement guarantees, concordat and arbitration scenarios, and drafting safeguards."
@@ -634,6 +638,11 @@
     "langNotes": {
       "tr": "This article is published in Turkish.",
       "en": "This article is published in English."
+    },
+    "download": {
+      "title": "Full text",
+      "button": "Download the PDF",
+      "pages": "pages"
     }
   },
   "guides": {
@@ -646,11 +655,21 @@
     "langNote": "The guides are written in Turkish; titles and summaries are given in English.",
     "moreTitle": "Current developments",
     "moreText": "Commentary on new regulations and decisions is published under Blog & Articles.",
-    "disclaimer": "The guides are prepared for general information and do not constitute legal advice."
+    "disclaimer": "The guides are prepared for general information and do not constitute legal advice.",
+    "featured": {
+      "eyebrow": "Annual bulletin",
+      "read": "View the bulletin"
+    }
   },
   "news": {
     "title": "News and Announcements",
     "items": [
+      {
+        "date": "2026-12-10",
+        "title": "Banking and Finance Law 2026 bulletin published",
+        "text": "KNZ Legal's annual bulletin is now online. It covers ten developments that shaped Turkish banking and finance law in 2026 and the dates to watch in 2027. The full 34-page text, in Turkish with an English executive summary, can be downloaded as a PDF.",
+        "post": "bankacilik-ve-finans-hukuku-2026-yillik-bulten"
+      },
       {
         "date": "2026-11-06",
         "title": "Istanbul: aviation law conference",

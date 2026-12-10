@@ -433,7 +433,9 @@ export function Post() {
                 <p>{post.answer}</p>
               </div>
             )}
+            {post.download && <DownloadBox post={post} />}
             <PostBody body={post.body} />
+            {post.download && <DownloadBox post={post} />}
           </div>
           <aside className="article-side">
             <div className="side-card">
@@ -448,6 +450,22 @@ export function Post() {
         </div>
       </article>
     </>
+  );
+}
+
+/** Yazıya bağlı indirilebilir dosya (posts.js içinde download: { href, pages, size }). */
+function DownloadBox({ post }) {
+  const { t } = useI18n();
+  const d = t.blog.download;
+  const { href, pages, size } = post.download;
+  return (
+    <div className="article-download">
+      <div>
+        <p className="eyebrow">{d.title}</p>
+        <p className="article-download-meta">PDF · {pages} {d.pages} · {size}</p>
+      </div>
+      <a className="btn btn-gold" href={href} download>{d.button}</a>
+    </div>
   );
 }
 
@@ -466,6 +484,8 @@ export function Guides() {
   // Numaralar sayfadaki sıraya göre verilir (gruplar arasında kesintisiz).
   groups.flatMap((x) => x.items).forEach((item, i) => { item.n = i + 1; });
   const foreign = list.some((p) => p.lang !== lang);
+  // Öne çıkan yayın (posts.js içinde featured: true; en yenisi). Menüde ayrı yeri yoktur, Rehberler'in başında durur.
+  const featured = postsFor(lang).find((p) => p.featured && t.blog.posts[p.slug]);
   return (
     <>
       <Seo route="guides" />
@@ -473,6 +493,17 @@ export function Guides() {
       <section className="section guides-band">
         <div className="wrap">
           {foreign && g.langNote && <div className="note reveal">{g.langNote}</div>}
+          {featured && g.featured && (
+            <Link className="gfeature reveal" to={href("blog", featured.slug)}>
+              <Photo className="gfeature-img" src={IMAGES.post(featured.slug)} index={1} alt="" />
+              <div className="gfeature-body">
+                <p className="eyebrow">{g.featured.eyebrow}</p>
+                <h2>{t.blog.posts[featured.slug].title}</h2>
+                <p>{t.blog.posts[featured.slug].summary}</p>
+                <span className="more">{g.featured.read} <Arrow dir={dir} /></span>
+              </div>
+            </Link>
+          )}
           {groups.map((group) => (
             <div className="ggroup" key={group.category}>
               <SectionHead title={t.blog.categories[group.category] || group.category} />

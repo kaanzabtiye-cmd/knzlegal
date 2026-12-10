@@ -97,8 +97,30 @@ export function PostBody({ body }) {
   };
   const blocks = [];
   let ul = null;
+  let table = null; // "| a | b |" satırları tablo olur; ilk satır başlık, "| --- |" ayırıcı satırı atlanır
+  const cells = (line) => line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
   body.split("\n").forEach((raw, i) => {
     const line = raw.replace(/\r$/, "");
+    if (line.trim().startsWith("|")) {
+      ul = null;
+      const row = cells(line);
+      if (row.every((c) => /^:?-{3,}:?$/.test(c))) return;
+      if (!table) {
+        table = [];
+        blocks.push(
+          <div className="table-wrap" key={i}>
+            <table>
+              <thead><tr>{row.map((c, k) => <th key={k} scope="col">{inline(c, `${i}-${k}`)}</th>)}</tr></thead>
+              <tbody>{table}</tbody>
+            </table>
+          </div>
+        );
+      } else {
+        table.push(<tr key={i}>{row.map((c, k) => <td key={k}>{inline(c, `${i}-${k}`)}</td>)}</tr>);
+      }
+      return;
+    }
+    table = null;
     if (!line.trim()) { ul = null; return; }
     if (line.startsWith("## ")) { ul = null; blocks.push(<h2 key={i}>{line.slice(3)}</h2>); }
     else if (line.startsWith("### ")) { ul = null; blocks.push(<h3 key={i}>{line.slice(4)}</h3>); }

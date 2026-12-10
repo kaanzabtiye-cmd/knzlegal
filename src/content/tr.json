@@ -534,6 +534,10 @@
       }
     ],
     "posts": {
+      "bankacilik-ve-finans-hukuku-2026-yillik-bulten": {
+        "title": "Bankacılık ve Finans Hukuku 2026: Yıllık Bülten ve 2027 Takvimi",
+        "summary": "KNZ Legal'in yıllık bülteni, 2026'da bankacılık ve finans hukukunu etkileyen on gelişmeyi ve 2027'de izlenecek tarihleri bir araya getirmektedir. Bu sayfada on başlığın özeti ve 2027 takvimi yer almakta; 34 sayfalık bültenin tamamı PDF olarak indirilebilmektedir."
+      },
       "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir": {
         "title": "Banka Teminat Mektubunun Paraya Çevrilmesine Karşı İhtiyati Tedbir",
         "summary": "İlk talepte ödeme kayıtlı teminat mektubunda muhatabın tazmin talebi, ancak açıkça hakkın kötüye kullanılması oluşturduğu belgeyle gösterilebiliyorsa ihtiyati tedbirle durdurulabilir. Yazıda tedbirin şartları ve ispat ölçüsü, bankanın konumu, teminat ve süreler, haksız tedbirden doğan sorumluluk, kamu ihalelerindeki tedbir yasağı, konkordato ve tahkim bakımından özel durumlar ile mektup metninde alınabilecek önlemler incelenmektedir."
@@ -634,6 +638,11 @@
     "langNotes": {
       "tr": "Bu yazı Türkçe yayımlanmıştır.",
       "en": "Bu yazı İngilizce yayımlanmıştır."
+    },
+    "download": {
+      "title": "Tam metin",
+      "button": "PDF olarak indir",
+      "pages": "sayfa"
     }
   },
   "guides": {
@@ -646,11 +655,21 @@
     "langNote": "",
     "moreTitle": "Güncel gelişmeler",
     "moreText": "Yeni düzenlemelere ve kararlara ilişkin değerlendirmeler Blog ve Makaleler bölümünde yer almaktadır.",
-    "disclaimer": "Rehberler genel bilgilendirme amacıyla hazırlanmıştır; hukuki danışmanlık niteliği taşımaz."
+    "disclaimer": "Rehberler genel bilgilendirme amacıyla hazırlanmıştır; hukuki danışmanlık niteliği taşımaz.",
+    "featured": {
+      "eyebrow": "Yıllık bülten",
+      "read": "Bülteni incele"
+    }
   },
   "news": {
     "title": "Haber ve Duyurular",
     "items": [
+      {
+        "date": "2026-12-10",
+        "title": "Bankacılık ve Finans Hukuku 2026 bülteni yayımlandı",
+        "text": "KNZ Legal'in yıllık bülteni yayımlandı. Bülten, 2026'da bankacılık ve finans hukukunu etkileyen on gelişmeyi ve 2027'de izlenecek tarihleri ele almaktadır; 34 sayfalık metin PDF olarak indirilebilir.",
+        "post": "bankacilik-ve-finans-hukuku-2026-yillik-bulten"
+      },
       {
         "date": "2026-11-06",
         "title": "İstanbul: havacılık hukuku konferansı",

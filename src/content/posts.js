@@ -3,6 +3,88 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "### " = alt başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "bankacilik-ve-finans-hukuku-2026-yillik-bulten",
+    featured: true,
+    date: "2026-12-10",
+    category: "bankacilik",
+    lang: "tr",
+    download: { href: "/bulten/knz-legal-bankacilik-ve-finans-hukuku-2026.pdf", pages: 34, size: "4,8 MB" },
+    related: ["fon-krizi-ve-7596-sayili-kanun", "golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi", "adil-katilim-bankasinin-tmsfye-devri-5411-m71"],
+    body: `## 1. Bültenin kapsamı
+
+Bülten, 2026 yılında bankacılık ve finans hukukunu doğrudan etkileyen on başlığı ele almakta ve her biri için 2027'de izlenmesi gereken tarihleri ortaya koymaktadır. Yılın bütün mevzuat değişiklikleri sıralanmamış; kredi kullanan, teminat veren, ihracat yapan ve sermaye piyasasında yatırımı bulunan şirketler ile bu alanda çalışan hukukçular bakımından sonuç doğuran gelişmeler seçilmiştir.
+
+Her bölümde olayın özeti, uygulamadaki anlamı ve 2027'de izlenecek hususlar yer almakta; bunlara sayısal veriler, örnek sözleşme maddeleri ve müvekkil kontrol listeleri eşlik etmektedir. Bülten 34 sayfadır ve başında İngilizce bir yönetici özeti bulunmaktadır.
+
+> Bülten genel bilgilendirme amacıyla hazırlanmıştır ve hukuki danışmanlık niteliği taşımaz. 10 Aralık 2026 tarihi itibarıyla yayımlanmış metinler esas alınmıştır; 2027'ye ilişkin beklentiler yayımlanmış takvim ve programlara dayanan senaryolardır.
+
+## 2. On başlık
+
+### Fon krizi ve 7596 sayılı Kanun
+
+Sermaye Piyasası Kurulu 17 Eylül 2026'da yedi portföy yönetim şirketine ait 131 yatırım fonunun tasfiyesine karar vermiş, 7596 sayılı Kanun yalnızca bu fonlar için özel bir tasfiye ve geri kazanım rejimi kurmuştur. Ödemeler pay sayısına göre değil, endekslenen net yatırım tutarına göre hesaplanmaktadır. Kanun [ayrı bir yazıda](blog:fon-krizi-ve-7596-sayili-kanun) incelenmiştir.
+
+### Sınırda karbon düzenlemesi
+
+Avrupa Birliği'nin Sınırda Karbon Düzenleme Mekanizması 1 Ocak 2026'da uygulama dönemine geçmiştir. Sertifika satışı 1 Şubat 2027'de başlayacak, ilk yıllık beyan 30 Eylül 2027'ye kadar verilecektir. Hukuki yükümlülük ithalatçıda olmakla birlikte ekonomik yük sözleşme yoluyla ihracatçıya dönebilmektedir.
+
+### Bankacılık düzenlemeleri
+
+Kredi arzı 2026'da büyüme sınırları ve sermaye kurallarıyla yönlendirilmiştir. Kalkınma ve yatırım bankalarında tek borçluya kullandırılabilecek kredi ana sermayenin yüzde 30'uyla sınırlanmış, mevcut aşımların giderilmesi için 1 Nisan 2027'ye kadar süre tanınmıştır. [Kredi büyüme sınırlarına ilişkin değerlendirme](blog:tcmb-kredi-buyume-sinirlari-2026-49) bu sitede yayımlanmıştır.
+
+### İcra hukuku ve yargı paketleri
+
+7589 sayılı Kanun, İcra ve İflas Kanunu'nun 114. maddesini değiştirmiştir. İhale bedelini süresinde yatırmayan alıcıya teklif ettiği bedelin yüzde beşi oranında idari para cezası verilecek; tamamı mirasla edinilmiş taşınmazlarda ortaklığın giderilmesi satışının ilk artırması yalnızca malik mirasçılar arasında yapılacaktır.
+
+### Teminat mektupları ve kredi sözleşmeleri
+
+Yargıtay'ın 2026 tarihli iki kararı, kefilin sorumluluğunun kapsamını sözleşme metninin belirlediğini göstermiştir. Kefilin tazmin edilmemiş teminat mektubu bedelini depo etme yükümlülüğü ancak açık bir sözleşme hükmüyle doğmakta; genel kredi sözleşmesinin eki sayılan sözleşmelerden doğan borçlar ise kefalet limiti içinde kapsamda kalmaktadır. Konuya ilişkin rehberler: [kefaletin geçerlilik şartları](blog:kredi-sozlesmelerinde-kefaletin-gecerlilik-sartlari-ve-esin-rizasi) ve [teminat mektubunun iadesi](blog:banka-teminat-mektubunun-iadesi-ve-lehtarin-hukuki-imkanlari).
+
+### Uluslararası kredi ve finansman anlaşmaları
+
+Cumhurbaşkanı kararıyla onaylanan kredi ve hibe anlaşmaları, finanse ettikleri projelerde ihale usulünü, vergi yükünü, denetim yetkisini ve uyuşmazlık çözümünü değiştirmektedir. Bültende, Aralık 2026'da yayımlanan ve Orta Koridor üzerindeki ulaştırma projelerinin hazırlığına 15 milyon avro ayıran EPIC zeyilnamesi örnek olay olarak incelenmiştir.
+
+### Yaptırımlar ve bankacılık
+
+Amerika Birleşik Devletleri Hazine Bakanlığının 4 Eylül 2026 tarihli yaptırım kararından 61 gün sonra bir Türk yatırım bankasının faaliyet izni kaldırılmıştır. Süreç, yabancı bir yaptırım kararının iç hukukta Bankacılık Kanunu'nun kendi araçlarıyla sonuç doğurduğunu göstermektedir. [Golden Global Yatırım Bankası kararı](blog:golden-global-yatirim-bankasi-faaliyet-izninin-kaldirilmasi) ayrıca ele alınmıştır.
+
+### Konkordato ve Cebrî İcra Kanunu Taslağı
+
+İlanlardan derlenen verilere göre 2026'nın ilk on ayında geçici mühlet kararları yaklaşık yüzde 29 azalmış, ret ve iflas kararları artmıştır. Cebrî İcra Kanunu Taslağı mühlet sürelerini kısaltmakta, mühlet içinde teminat mektubunun tazminini mahkeme kararına bağlamakta ve yabancı para alacaklarını mühlet tarihindeki kurdan sabitlemektedir. Taslak yasalaşmamıştır.
+
+### Kripto varlık ve ödeme hizmetleri
+
+Kripto varlık hizmet sağlayıcılarının yetkilendirilmesi uygulama aşamasına geçmiş, işlem vergisi önerisi kanun teklifinden çıkarılmış, Merkez Bankası iki elektronik para kuruluşunun faaliyet iznini iptal etmiştir.
+
+### Bankalara müdahale
+
+2026 sonbaharında, on haftadan kısa bir sürede beş banka ile iki faktoring şirketinde ortaklık haklarının kullanımı ya da yönetim Tasarruf Mevduatı Sigorta Fonuna geçmiştir. Bültende üç ayrı hukuki araç ile bunların kredi borçlusu, hesap sahibi ve teminat mektubu muhatabı bakımından sonuçları karşılaştırılmıştır. Bkz. [Adil Katılım Bankası'nın devri](blog:adil-katilim-bankasinin-tmsfye-devri-5411-m71).
+
+## 3. 2027 takvimi
+
+Aşağıdaki tabloda bültende ele alınan başlıklarda 2027 için belirlenmiş ya da beklenen tarihler yer almaktadır. Yalnızca "kesin" olarak işaretlenen satırlar yürürlükteki mevzuata ya da yayımlanmış kararlara dayanmaktadır; diğer satırlar programlara ve açıklamalara dayanan beklentilerdir ve değişebilir.
+
+| Tarih | Gelişme | Durum |
+| --- | --- | --- |
+| 1 Ocak | TFRS 18'e uygun yeni finansal tablo düzeni | Kesin |
+| 18 Ocak | Adil Katılım Bankası devir kararına karşı dava süresinin sonu | Kesin |
+| 1 Şubat | SKDM sertifikalarının satışının başlaması | Kesin |
+| Mart ortası | Tasfiyedeki fonlarda altı aylık azami sürenin dolması | Uzatılabilir |
+| Mart sonu | İki faktoring şirketinde pay devri için tanınan altı aylık sürenin dolması | Kesin |
+| 1 Nisan | Kalkınma ve yatırım bankalarında kredi sınırı aşımlarının giderilmesi | Kesin |
+| 30 Nisan | Türkiye ETS'de 2026 yılına ilişkin doğrulanmış raporlar | Kesin |
+| 17 Ağustos | Adil Katılım Bankası'nda dokuz aylık çözüm süresinin dolması | Uzatılabilir |
+| 30 Eylül | İlk yıllık SKDM beyanı ve sertifika teslimi | Kesin |
+| Yıl içinde | Nihai Basel III standartlarının uygulanmaya başlaması | Beklenen |
+| Yıl içinde | EPIC Katkı Anlaşması ve ilk Yönlendirme Komitesi toplantısı | Beklenen |
+| Yıl içinde | Kripto varlık hizmet sağlayıcılarında yetkilendirmelerin tamamlanması | Beklenen |
+| Yıl içinde | İcra ve iflas hukuku ile konkordatoya ilişkin reform | Belirsiz |
+
+## 4. Bültenin tamamı
+
+Dipnotları, kaynakçası, örnek sözleşme maddeleri ve kontrol listeleriyle birlikte bültenin tamamı aşağıdaki bağlantıdan PDF olarak indirilebilir.`
+  },
+  {
     slug: "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir",
     guide: true,
     updated: "2026-12-06",
@@ -2036,7 +2118,7 @@ Düzenlemenin kredi sözleşmeleri bakımından hatırlattığı temel husus, ta
     date: "2026-11-11",
     category: "yatirim",
     lang: "tr",
-    related: ["dunya-varlik-yonetim-temerrudu-tahvil-sahibi-kiminle-konusacak"],
+    related: ["dunya-varlik-yonetim-temerrudu-tahvil-sahibi-kiminle-konusacak", "bankacilik-ve-finans-hukuku-2026-yillik-bulten"],
     author: "Kaan Zabtiyeoğulları",
     body: `Eylül 2026'da yedi portföy yönetim şirketinin 131 fonu SPK kararlarıyla tasfiyeye alındı; 455.758 yatırımcı bu süreçten etkilendi. 27 Ekim 2026 tarihli Resmî Gazete'de yayımlanan 7596 sayılı Kanun bu fonlar için özel bir tasfiye rejimi getirdi ve 17 Eylül 2026'dan itibaren geçerli sayıldı. İletişim Başkanlığı'nın 3 Kasım 2026 tarihli, Fon Koordinasyon Kurulu'nun dokuzuncu toplantısına ilişkin açıklamasına göre 30 Ekim 2026 itibarıyla 100 fonda 247.839 yatırımcıya toplam 97,3 milyar TL ödeme yapıldı; bunun 29,3 milyar TL'si Atlas, Pusula ve Tera fonlarının olağanüstü tasfiyesinde, 68 milyar TL'si A1 Capital, Bulls, Pardus ve Hedef fonlarının olağan tasfiyesinde ödendi.
 

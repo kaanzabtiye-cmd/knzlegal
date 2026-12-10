@@ -534,6 +534,10 @@
       }
     ],
     "posts": {
+      "bankacilik-ve-finans-hukuku-2026-yillik-bulten": {
+        "title": "Droit bancaire et financier 2026 : bulletin annuel et calendrier 2027",
+        "summary": "Le bulletin annuel de KNZ Legal passe en revue dix évolutions qui ont marqué le droit bancaire et financier turc en 2026 et les échéances à suivre en 2027. Cette page résume les dix chapitres et présente le calendrier 2027 ; le bulletin complet de 34 pages, avec un résumé en anglais, est disponible en PDF."
+      },
       "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir": {
         "title": "Mesures provisoires contre l'appel d'une garantie bancaire en droit turc",
         "summary": "Rédigé en turc, ce guide expose dans quels cas le juge turc peut suspendre l'appel d'une garantie bancaire à première demande : le critère de l'abus de droit manifeste et les preuves attendues, la position de la banque émettrice, la sûreté à fournir et les délais de procédure, la responsabilité en cas de mesure injustifiée, l'interdiction légale visant les garanties des marchés publics, les situations de concordat et d'arbitrage, ainsi que les précautions rédactionnelles."
@@ -634,6 +638,11 @@
     "langNotes": {
       "tr": "Cet article est publié en turc.",
       "en": "Cet article est publié en anglais."
+    },
+    "download": {
+      "title": "Texte intégral",
+      "button": "Télécharger le PDF",
+      "pages": "pages"
     }
   },
   "guides": {
@@ -646,11 +655,21 @@
     "langNote": "Les guides sont rédigés en turc ; les titres et les résumés sont donnés en français.",
     "moreTitle": "Actualité juridique",
     "moreText": "Les analyses des nouveaux textes et des décisions récentes sont publiées dans la rubrique Blog et articles.",
-    "disclaimer": "Les guides sont établis à titre d'information générale et ne constituent pas un conseil juridique."
+    "disclaimer": "Les guides sont établis à titre d'information générale et ne constituent pas un conseil juridique.",
+    "featured": {
+      "eyebrow": "Bulletin annuel",
+      "read": "Consulter le bulletin"
+    }
   },
   "news": {
     "title": "Actualités et annonces",
     "items": [
+      {
+        "date": "2026-12-10",
+        "title": "Parution du bulletin Droit bancaire et financier 2026",
+        "text": "Le bulletin annuel de KNZ Legal est en ligne. Il présente dix évolutions qui ont marqué le droit bancaire et financier turc en 2026 et les échéances à suivre en 2027. Le texte complet de 34 pages, en turc avec un résumé en anglais, est téléchargeable en PDF.",
+        "post": "bankacilik-ve-finans-hukuku-2026-yillik-bulten"
+      },
       {
         "date": "2026-11-06",
         "title": "Istanbul : conférence de droit aérien",
