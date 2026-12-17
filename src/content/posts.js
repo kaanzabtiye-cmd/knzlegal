@@ -3,6 +3,125 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "### " = alt başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "anayasa-mahkemesinin-kripto-varlik-karari-spk-duzenleme-ve-erisim-engeli-yetkileri",
+    date: "2026-12-18",
+    category: "sermaye-piyasasi",
+    lang: "tr",
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Anayasa Mahkemesi (Mahkeme), 26 Mart 2026 tarihli ve E.2024/150, K.2026/65 sayılı kararıyla, 6362 sayılı Sermaye Piyasası Kanunu'na (Kanun) 2024 yılında eklenen kripto varlık rejiminin bir bölümünü iptal etmiştir. Karar 17 Aralık 2026 tarihli ve 33463 sayılı Resmî Gazete'de yayımlanmıştır. İptal hükümleri dokuz ay sonra, 17 Eylül 2027 tarihinde yürürlüğe girecektir.
+
+İptal iki kümede toplanmaktadır. Birincisi, Sermaye Piyasası Kurulu'na (Kurul) kripto varlık hizmet sağlayıcıların (KVHS) kuruluşu, sermayesi, belirli pay devirlerindeki oy hakları ve müşteri sözleşmeleri konusunda tanınan düzenleme yetkileridir. İkincisi, Kurulun yargı kararı olmaksızın internet içeriğinin çıkarılmasına ve erişimin engellenmesine karar verebilmesidir. Bu ikinci küme kripto varlıklarla sınırlı değildir; izinsiz sermaye piyasası faaliyetlerini, izinsiz kitle fonlamasını, yurt dışından sunulan kaldıraçlı işlemleri ve piyasa dolandırıcılığı incelemelerini de kapsar.
+
+Mahkeme kripto varlık piyasasının izne ve denetime bağlanmasına dokunmamıştır. Anayasa'ya aykırı bulunan, Kurula bırakılan yetkinin çerçevesinin Kanun'da çizilmemiş olmasıdır. Karar bu nedenle bir serbestleşme getirmemekte, yasa koyucuya dokuz ay içinde yerine getirilmesi gereken bir ödev yüklemektedir. Yazı sırasıyla iptal edilen hükümleri ve gerekçelerini, karşıoyları, ayakta kalan hükümleri ve geçiş dönemini ele almaktadır.
+
+> Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık veya yatırım tavsiyesi niteliği taşımaz. Değerlendirme, Resmî Gazete'de yayımlanan karar metnine ve 18 Aralık 2026 itibarıyla yürürlükteki mevzuata dayanmaktadır.
+
+## 2. Dava Konusu Düzenleme
+
+26 Haziran 2024 tarihli ve 7518 sayılı Kanun, 2 Temmuz 2024 tarihli ve 32590 sayılı Resmî Gazete'de yayımlanmış ve kripto varlıkları ilk kez sermaye piyasası mevzuatının içine almıştır. Kanun'a eklenen 35/B ve 35/C maddeleri, KVHS'lerin kuruluşunu ve faaliyete başlamasını Kurul iznine bağlamış, ayrıntıların belirlenmesini büyük ölçüde Kurula bırakmıştır. m.99/A izinsiz kripto varlık hizmet sağlayıcılığına karşı tedbirleri; m.99/B, m.110/A ve m.110/B ise KVHS'lerin ve mensuplarının hukuki ve cezai sorumluluğunu düzenlemiştir.
+
+Aynı Kanun erişim engeli usulünü de yeniden kurmuştur. İzinsiz sermaye piyasası faaliyetlerine ilişkin m.99 değiştirilmiş; piyasa bozucu eylemler, bilgi suistimali ve piyasa dolandırıcılığı incelemelerine ilişkin m.101'e yeni bir fıkra eklenmiştir. Böylece içeriğin çıkarılması ve erişimin engellenmesi kararını doğrudan Kurulun vermesi sağlanmıştır.
+
+Kurul bu yetkilere dayanarak 13 Mart 2025 tarihli ve 32840 sayılı Resmî Gazete'de iki tebliğ yayımlamıştır: III-35/B.1 sayılı Kripto Varlık Hizmet Sağlayıcıların Kuruluş ve Faaliyet Esasları Hakkında Tebliğ ile III-35/B.2 sayılı Kripto Varlık Hizmet Sağlayıcıların Çalışma Usul ve Esasları ile Sermaye Yeterliliği Hakkında Tebliğ. Piyasanın bugünkü işleyişi fiilen bu iki metne dayanmaktadır.
+
+İptal davasını 126 milletvekili açmıştır. Mahkeme taleplerin bir kısmını kabul etmiş, bir kısmını reddetmiş, yürürlüğün durdurulması taleplerinin ise tamamını reddetmiştir.
+
+## 3. Düzenleme Yetkisine İlişkin İptaller
+
+### 3.1. Kuruluş ve sermaye (m.35/B/1)
+
+Kanun'un 35/B maddesinin birinci fıkrasının ikinci cümlesi; KVHS'lerin kuruluşuna, ortaklarına, yöneticilerine, personeline, sermayelerine ve sermaye yeterliliğine, yükümlülüklerine, bilgi sistemlerine, pay devirlerine, faaliyetlerine ve faaliyetlerinin durdurulmasına ilişkin esasların Kurulca belirleneceğini öngörmektedir. Mahkeme bu cümleden yalnızca "kuruluşlarına ve" ile "sermayelerine ve sermaye yeterliliğine" ibarelerini iptal etmiştir.
+
+Gerekçe, Anayasa'nın 7 nci maddesindeki yasama yetkisinin devredilmezliği ilkesidir. Mahkemeye göre idareye düzenleme yetkisi verilebilir; ancak kanunun temel ilkeleri koymuş ve çerçeveyi çizmiş olması gerekir. Kuruluş ve sermaye bakımından Kanun ne bir ölçüt içermekte ne de başka bir kanuna atıf yapmaktadır. Bu durumda Kurulun belirlemesi, bir kanunun uygulanması olmaktan çıkar ve asli düzenleme niteliği kazanır.
+
+Cümlenin geri kalanı oybirliğiyle Anayasa'ya uygun bulunmuştur. Ortaklar, yöneticiler, personel, bilgi sistemleri ve pay devirleri bakımından Kanun çerçeveyi kendisi çizmiş, Kurula teknik ve türev nitelikte bir alan bırakmıştır. Ayrım öğreticidir: aynı cümlede, aynı kalıpla verilen yetkilerin bir kısmı ayakta kalmış, bir kısmı düşmüştür. Belirleyici olan "Kurulca belirlenir" ifadesi değildir; Kanun'un o konuda başka ne söylediğidir. Nitekim KVHS'lerin anonim ortaklık biçiminde kurulması ve paylarının tamamının nama yazılı olması gibi kuruluş şartları Kanun'da değil, III-35/B.1 sayılı Tebliğ'in 5 inci maddesinde yer almaktadır.
+
+Üye Hakyemez sonuca katılmış, ancak aykırılığı Anayasa'nın 7 nci maddesinde değil 13 üncü, 35 inci ve 48 inci maddelerinde görmüştür: ona göre sorun yetki devri değil, temel hak sınırlamasının esaslarının kanunda yer almamasıdır. Üye Çınar iptale karşı oy kullanmıştır. İki gerekçe arasındaki fark kuramsal görünse de sonuç doğurur. Yasama yetkisinin devredilmezliği gerekçesi, herhangi bir temel hakka dokunmasa dahi çerçevesiz her yetkilendirmeyi kapsar; temel hak gerekçesi ise denetimi bir hak sınırlamasının varlığına bağlar.
+
+### 3.2. Devri zorunlu paylarda oy hakkı (m.35/B/3 (d))
+
+Kanun, sermayenin veya oy haklarının doğrudan ya da dolaylı olarak yüzde on veya daha fazlasını temsil eden paylara ya da imtiyazlı paylara sahip ortakların, mali güce ilişkin olan dışındaki nitelikleri sonradan kaybetmesi hâlinde paylarını altı ay içinde devretmesini zorunlu kılmaktadır. Bendin ikinci cümlesi, bu süre içinde anılan paylara ait oy haklarının kimlerce ve nasıl kullanılacağının Kurulca belirleneceğini öngörüyordu.
+
+Mahkeme, Kanun'da bu konuda hiçbir ölçüt bulunmadığını saptamıştır. Mülkiyet hakkına yönelik sınırlama kanunilik şartını karşılamadığından cümle Anayasa'nın 13 üncü ve 35 inci maddeleri yönünden iptal edilmiştir. Devir yükümlülüğünün kendisi yürürlüktedir.
+
+### 3.3. Müşteri sözleşmeleri (m.35/C/1)
+
+İptal edilen üçüncü yetki, KVHS ile müşterisi arasındaki sözleşmelere ilişkindir. m.35/C/1'in ikinci cümlesi; sözleşmelerin düzenlenmesi, kapsamı, değiştirilmesi, ücret ve masraflar, sona erme, fesih ve asgari içerik konularını Kurulun belirlemesine bırakıyordu. Mahkeme bunu sözleşme özgürlüğüne (Anayasa m.48) yönelik bir sınırlama olarak nitelemiş, Kanun'da objektif bir ölçüt bulunmadığı için Anayasa'nın 13 üncü maddesindeki kanunilik şartının karşılanmadığına hükmetmiştir. Aynı fıkranın, sağlayıcının müşterisine karşı sorumluluğunu kaldıran veya sınırlayan sözleşme şartlarını geçersiz sayan hükmü yürürlüktedir.
+
+Karşıoy kullanan Güleç ve Çınar'a göre Kurulun tip sözleşme kuralları koyması zayıf tarafı koruyan bir araçtır; sözleşme özgürlüğünü daraltmaz, işler kılar. Çoğunluk ile azınlık yatırımcının korunması gerektiği noktasında ayrışmamaktadır. Ayrışma, korumanın esaslarını kimin koyacağı noktasındadır.
+
+## 4. Erişim Engeli Yetkisine İlişkin İptaller
+
+Kararın etki alanı en geniş bölümü budur. 7518 sayılı Kanun, sayılan hâllerde internet üzerinden yapılan yayınlar bakımından içeriğin çıkarılmasına ve/veya erişimin engellenmesine Kurulun kendisinin karar vermesini ve kararın uygulanmak üzere Erişim Sağlayıcıları Birliği'ne gönderilmesini öngörmüştür. Önceki düzende, örneğin m.99/4 bakımından, Kurul yalnızca başvuruda bulunuyor, erişimi Bilgi Teknolojileri ve İletişim Kurumu engelliyordu.
+
+Mahkeme bu yetkiyi kuran dört hükmü iptal etmiştir:
+
+| Hüküm | Konu | Aykırı bulunan Anayasa maddeleri |
+| --- | --- | --- |
+| m.99/3, birinci cümle | İzinsiz sermaye piyasası faaliyeti | 13, 36, 38, 48 |
+| m.99/4, ilgili ibare | İzinsiz kitle fonlaması ve Türkiye'de yerleşik kişilere yönelik yurt dışında kaldıraçlı işlem | 13, 36, 38, 48 |
+| m.99/A/3, birinci cümle | Kripto varlıklara ilişkin aykırı ilan ve reklam, izinsiz danışmanlık ve portföy yöneticiliği, izinsiz hizmet sağlayıcılığı | 13, 36, 38, 48 |
+| m.101/3, birinci cümle | Piyasa bozucu eylem, bilgi suistimali ve piyasa dolandırıcılığı incelemeleri | 13, 48 |
+
+Bu hükümlerin devamındaki cümleler, uygulanma imkânı kalmadığından 6216 sayılı Kanun'un 43 üncü maddesinin dördüncü fıkrası uyarınca iptal edilmiştir.
+
+Gerekçe iki adımlıdır. Mahkeme önce tedbirin idari nitelikte olduğunu ve kendi başına bir suç isnadı sayılmayacağını kabul etmiştir. Buna karşın tedbir; bir ceza soruşturması, kovuşturması veya mahkûmiyet aranmaksızın yalnızca Kurulun tespitine dayanmakta ve geçici değil nihai sonuç doğurmaktadır. Suç oluşturan bir fiilin işlendiği kabulüne dayanan böyle bir tedbirin yargı kararı olmadan uygulanması masumiyet karinesiyle bağdaşmamaktadır.
+
+İkinci adım ölçülülüktür. Hükümler sitenin tamamına erişimin engellenmesine imkân tanımakta, daha hafif araçlar arasında bir kademelendirme öngörmemekte ve muhataba karar öncesinde söz hakkı vermemektedir. m.99/4 bakımından tedbirin Kurulun yalnızca bilgi edinmesi üzerine uygulanabilmesi, m.101/3 bakımından ise yetkinin hangi hâllerde kullanılacağına ilişkin bir ölçütün Kanun'da yer almaması ayrıca vurgulanmıştır.
+
+Beş üye (Fidan, Güleç, İnce, Akçil ve Çınar) bu iptallere katılmamıştır. Karşıoya göre Kurul içerik çıkarma ile erişim engeli arasında somut olaya göre seçim yapabilmekte, kararlar idari yargı denetimine tabi bulunmakta ve rejim 5651 sayılı Kanun'daki genel usulden ayrılmaktadır. Üye Bağcı m.99/3'ün iptaline farklı gerekçeyle katılmıştır.
+
+Çoğunluk gerekçesi, yeni düzenlemede aranacak asgari güvenceleri de göstermektedir: yargısal denetimin tedbirden önceye veya hemen sonrasına alınması, kademeli tedbir ve muhataba savunma imkânı.
+
+## 5. Anayasa'ya Uygun Bulunan Hükümler
+
+Sorumluluk rejimi aynen korunmuştur. m.99/B/3 ve m.99/B/4'ün ikinci cümlelerinde, m.110/A/1'de ve m.110/B/1'in birinci cümlesinde geçen "mensupları" ibarelerine yönelik iptal talepleri oybirliğiyle reddedilmiştir. Bu hükümler sırasıyla KVHS'nin karşılayamadığı zararlardan mensupların kusurları oranında sorumluluğunu, KVHS'lerde zimmet suçunu ve zimmet sayılan işlemleri yapanların şahsen iflasına karar verilebilmesini düzenlemektedir.
+
+Yöneticiler ve çalışanlar bakımından sonuç açıktır: iptal kararı kişisel sorumluluk riskini azaltmamıştır. Kurul izni alma zorunluluğu da yürürlüktedir.
+
+## 6. İptal Hükümlerinin Yürürlüğü ve Geçiş Dönemi
+
+Mahkeme, iptal hükümlerinin kararın Resmî Gazete'de yayımlanmasından dokuz ay sonra yürürlüğe girmesine oybirliğiyle karar vermiştir (Anayasa m.153/3; 6216 sayılı Kanun m.66/3). Gerekçe, derhâl yürürlüğün doğuracağı hukuki boşluğun kamu yararını ihlal edecek nitelikte görülmesidir. Buna göre:
+
+- 17 Eylül 2027 tarihine kadar iptal edilen hükümler yürürlüktedir. Kurulun erişim engeli yetkisi sürmekte, III-35/B.1 ve III-35/B.2 sayılı Tebliğler uygulanmaktadır.
+- İptal kararları geriye yürümez (Anayasa m.153/5). Verilmiş izinler ve tesis edilmiş işlemler karar nedeniyle kendiliğinden geçersiz hâle gelmez.
+- Yürürlüğün durdurulması talepleri reddedildiğinden hükümlerin geçiş dönemindeki uygulanması bakımından bir askı hâli yoktur.
+
+Asıl soru 17 Eylül 2027 sonrasına ilişkindir. Yasa koyucu bu tarihe kadar düzenleme yapmazsa iki sonuç doğar.
+
+Birincisi, Tebliğlerin kuruluş, sermaye ve müşteri sözleşmelerine ilişkin hükümleri kanuni dayanağını yitirir ve idari yargıda tartışmaya açık hâle gelir.
+
+İkincisi, erişim engeli bakımından iptal, m.99'un 7518 sayılı Kanun'dan önceki metnini kendiliğinden geri getirmez. Boşluk bu nedenle yalnızca kripto varlıkları değil, izinsiz sermaye piyasası faaliyetlerine karşı internet üzerinden uygulanan tedbirlerin tamamını etkiler. Dokuz aylık sürenin gerekçesi de buradadır.
+
+## 7. Uygulamaya Etkiler ve İzlenmesi Gereken Hususlar
+
+- KVHS'ler. Bugün için yükümlülüklerde değişiklik yoktur; izin, sermaye yeterliliği ve raporlama kuralları aynen uygulanır. Belirsizlik 2027'nin ikinci yarısına ilişkindir: kuruluş ve sermaye şartları kanunla yeniden belirlenirse Tebliğlerdeki eşiklerden farklılaşabilir. Sermaye ve ortaklık yapısı planlamasında bu ihtimalin hesaba katılması gerekir.
+- Pay sahipleri. Niteliklerini sonradan kaybeden ortak bakımından altı aylık devir süresi işlemeye devam eder. Bu sürede oy haklarının kullanımına ilişkin Kurul belirlemeleri geçiş dönemi sonuna kadar geçerlidir.
+- Müşteri sözleşmeleri. Mevcut sözleşmeler geçerliliğini korur. Kurulun asgari içerik ve ücret kuralları 17 Eylül 2027'ye kadar bağlayıcıdır. Sonrasında kanuni bir düzenleme gelmezse sözleşme içeriğinin denetimi genel hükümlere, özellikle genel işlem koşullarına ve tüketici mevzuatına kalır.
+- Erişim engeli muhatapları. Geçiş döneminde Kurul kararlarına karşı başvurulacak yol idari yargıdır. Mahkemenin ölçülülük değerlendirmesi, somut işlemin hukuka uygunluğu tartışılırken ileri sürülebilecek bir ölçüt sunar.
+- Yasama süreci. İzlenmesi gereken, Türkiye Büyük Millet Meclisi'ne sunulacak değişiklik teklifinin zamanlaması ve içeriğidir: kuruluş ve sermaye şartlarının kanun metnine ne ölçüde taşınacağı ve erişim engeline hangi yargısal güvencenin ekleneceği.
+
+Kararın önemi kripto varlık piyasasını aşmaktadır. Düzenleyici kurumlara "esaslar Kurulca belirlenir" kalıbıyla yetki veren hükümler mevzuatta yaygındır. Mahkemenin m.35/B/1 içinde yaptığı ayrım, bu kalıbın tek başına aykırılık doğurmadığını, ancak kanunun konuya ilişkin hiçbir ölçüt içermediği durumda yetkinin ayakta kalamayacağını göstermektedir.
+
+## 8. Sonuç
+
+Mahkeme kripto varlık rejiminin omurgasını korumuştur: izin zorunluluğu, Kurulun denetim yetkisi ve mensupların sorumluluğu yürürlüktedir. İptal edilen, kuruluş ve sermaye şartlarının, devri zorunlu paylardaki oy haklarının ve müşteri sözleşmelerinin esaslarını kanuni ölçüt olmaksızın Kurula bırakan hükümler ile yargı kararı aranmayan erişim engeli yetkisidir.
+
+Belirleyici tarih 17 Eylül 2027'dir. Bu tarihe kadar mevcut düzen değişmeden işleyecek, sonrası ise yasa koyucunun yapacağı düzenlemeye bağlı olacaktır.
+
+## Kaynakça
+
+- Anayasa Mahkemesi, 26.03.2026 tarihli ve E.2024/150, K.2026/65 sayılı Karar, Resmî Gazete 17.12.2026, Sayı: 33463.
+- 6362 sayılı Sermaye Piyasası Kanunu m.35/B, m.35/C, m.99, m.99/A, m.99/B, m.101, m.110/A ve m.110/B.
+- 7518 sayılı Sermaye Piyasası Kanununda Değişiklik Yapılmasına Dair Kanun, Resmî Gazete 02.07.2024, Sayı: 32590.
+- Türkiye Cumhuriyeti Anayasası m.7, m.13, m.35, m.36, m.38, m.48 ve m.153.
+- 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun m.43/4 ve m.66/3.
+- Sermaye Piyasası Kurulu, III-35/B.1 sayılı Kripto Varlık Hizmet Sağlayıcıların Kuruluş ve Faaliyet Esasları Hakkında Tebliğ ve III-35/B.2 sayılı Kripto Varlık Hizmet Sağlayıcıların Çalışma Usul ve Esasları ile Sermaye Yeterliliği Hakkında Tebliğ, Resmî Gazete 13.03.2025, Sayı: 32840.
+- 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun.`,
+  },
+  {
     slug: "bankacilik-ve-finans-hukuku-2026-yillik-bulten",
     featured: true,
     date: "2026-12-10",
