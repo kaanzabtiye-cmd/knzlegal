@@ -3,6 +3,153 @@
 // Gövde biçimi: satır başı "## " = ara başlık, "### " = alt başlık, "- " = madde, "> " = alıntı, diğer satırlar = paragraf.
 export const posts = [
   {
+    slug: "tahakkuku-hukuka-aykiri-kamu-alacaginda-banka-haczi-danistay-13-daire-karari",
+    date: "2026-12-24",
+    category: "icra",
+    lang: "tr",
+    related: ["kamu-borclarinin-tecili-ve-taksitlendirilmesi-6183-m48", "kamu-alacaklarinda-gecikme-zammi-ve-tecil-faizi-12028-sayili-karar", "teminat-mektubunun-paraya-cevrilmesine-karsi-ihtiyati-tedbir"],
+    author: "Kaan Zabtiyeoğulları",
+    body: `## 1. Giriş
+
+Danıştay Onüçüncü Dairesi (Daire), 29 Eylül 2026 tarihli ve E.2026/4229, K.2026/2907 sayılı kararıyla Gaziantep Bölge İdare Mahkemesi 2. İdari Dava Dairesinin kesin nitelikteki bir kararını kanun yararına bozmuştur. Karar 24 Aralık 2026 tarihli ve 33470 sayılı Resmî Gazete'de yayımlanmıştır.
+
+Uyuşmazlık, Akçakale Belediyesinin Türk Telekomünikasyon A.Ş. adına 2023 yılı için tahakkuk ettirdiği 1.257.743,70 TL tutarındaki geçiş hakkı ücretinden doğmuştur. Belediye bu alacak için 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun (6183 sayılı Kanun) uyarınca ödeme emri düzenlemiş, şirketin banka hesabına haciz uygulamış ve bloke edilen tutarın kendi hesabına aktarılmasını bankadan istemiştir. Şirket bu işlemlerin her birini ayrı ayrı dava etmiş, ilk derecede davaların tamamı reddedilmiştir.
+
+Daire, aktarma işleminin dayanağı olan tahakkukun hukuka aykırılığının yargı kararıyla ortaya konulduğunu, bu durumda aktarma işleminin de hukuka uygun sayılamayacağını belirtmiştir. Olay elektronik haberleşme sektörüne özgüdür; ortaya koyduğu sorun ise her kamu alacağı bakımından geçerlidir. Tahakkuk, ödeme emri, haciz ve tahsilat birbirine bağlı fakat ayrı ayrı dava edilen işlemlerdir ve dayanak işleme ilişkin yargılama sürerken tahsilat tamamlanabilmektedir.
+
+Yazıda sırasıyla ücretin hukuki çerçevesi, işlem zinciri ve yargılama süreci, Danıştay Başsavcısı ile Dairenin gerekçeleri, kanun yararına bozmanın sonuçları ve kararda incelenmeyen teminat mektubu sorunu ele alınmaktadır.
+
+> Bu yazı genel bilgilendirme amaçlıdır; hukuki danışmanlık niteliği taşımaz. Değerlendirme, Resmî Gazete'de yayımlanan karar metnine ve 24 Aralık 2026 itibarıyla yürürlükteki mevzuata dayanmaktadır. Olaya ilişkin bilgiler karar metninde aktarıldığı kadarıyla esas alınmıştır.
+
+## 2. Geçiş Hakkı Ücretinin Hukuki Çerçevesi
+
+5809 sayılı Elektronik Haberleşme Kanunu, işletmecilerin şebeke ve altyapı kurmak, bakım ve onarım yapmak gibi amaçlarla kamu ve özel mülkiyet alanlarının altından, üstünden ve üzerinden geçmesi için tanınan hakları geçiş hakkı olarak tanımlamaktadır (m.3, m.22). İşletmeci ile geçiş hakkı sağlayıcısı, ilgili mevzuata ve Bilgi Teknolojileri ve İletişim Kurumu düzenlemelerine aykırı olmamak kaydıyla geçiş hakkına ilişkin anlaşmaları serbestçe yapabilir (m.25).
+
+Ücretin sınırı ikincil mevzuatta çizilmiştir. 27 Aralık 2012 tarihli ve 28510 sayılı Resmî Gazete'de yayımlanan Sabit ve Mobil Haberleşme Altyapısı veya Şebekelerinde Kullanılan Her Türlü Kablo ve Benzeri Gerecin Taşınmazlardan Geçirilmesine İlişkin Yönetmelik (Yönetmelik) uyarınca, gerçek kişiler ile özel hukuk tüzel kişilerine ait mülkiyet alanları dışında kalan yerlerde istenecek ücret, Yönetmelik'in ekindeki tarifede gösterilen üst sınırları aşamaz (m.9/1). Üst sınırlar her mali yılın başında Üretici Fiyatları Endeksi (ÜFE) oranında artırılır (m.9/2). Öğretide, geçiş hakkı sağlayan kamu idarelerinin tarifeyle bağdaşmayan bedel taleplerine dikkat çekilmiştir (Bak, 2018).
+
+Belediyenin ücret alma yetkisi bakımından Danıştay Başsavcısının düşüncesinde, belediyelerin meclislerince düzenlenecek tarifelere göre ücret almasına ilişkin 2464 sayılı Belediye Gelirleri Kanunu'nun 97 nci maddesine yer verilmiştir. Aynı düşüncede, belediyelerin tasarrufundaki yerlerden ücretsiz geçiş hakkı sağlanacağına ilişkin bir kural bulunmadığı, bu nedenle ticari geçişlerin ücretlendirilmesinde hukuka aykırılık görülmediği belirtilmiştir. Tartışma bu nedenle ücretin alınıp alınamayacağına değil, nasıl hesaplandığına ilişkindir.
+
+Kararda aktarıldığına göre süreç bir Sayıştay bulgusuyla başlamıştır. Denetimlerde telekomünikasyon altyapı ve şebekelerinden alınması gereken geçiş hakkı bedellerinin takip ve tahsilinin yapılmadığı saptanmış, Akçakale Belediye Meclisi 10 Aralık 2021 tarihli ve 99 sayılı kararıyla bir geçiş hakkı ve ücret tarifesi kabul etmiştir. Bulgunun niteliği, benzer tahakkukların başka belediyelerde de gündeme gelebileceğini göstermektedir.
+
+## 3. İşlem Zinciri ve Yargılama Süreci
+
+Belediye alacağını dört aşamada takip etmiş, şirket her aşamayı ayrı bir iptal davasına konu etmiştir.
+
+| İşlem | Tarih ve yargılama | Danıştay |
+| --- | --- | --- |
+| Tahakkuk | 26.01.2023 tarihli ve 41 sayılı tahakkuk icmali. Şanlıurfa 2. İdare Mahkemesi, 29.12.2023, E.2023/390, K.2023/2206: ret. İstinaf reddi: 27.03.2025. | Bozma, 17.03.2026 |
+| Ödeme emri | 14.06.2023 tarihli ödeme emri. Şanlıurfa 1. İdare Mahkemesi, 24.06.2024, E.2023/900, K.2024/1274: ret. İstinaf reddi: 27.03.2025. | Bozma, 14.05.2026 |
+| Haciz bildirisi | 18.12.2023 tarihli ve 7205 sayılı haciz bildirisi. Şanlıurfa 2. İdare Mahkemesi, 25.04.2024, E.2023/1903, K.2024/696: ret. İstinaf reddi. | Kararda belirtilmemiştir |
+| Aktarma talebi | Bankaya yazılan E-53229621-000-9567 sayılı yazı. Şanlıurfa 3. İdare Mahkemesi, 24.09.2025, E.2025/185, K.2025/1356: ret. İstinafta kesin ret: 26.02.2026, E.2025/2277, K.2026/869. | Kanun yararına bozma, 29.09.2026 |
+
+Bankadan aktarım iki kez istenmiştir. 22 Ocak 2024 tarihli ilk talebe karşı açılan dava da reddedilmiştir (Şanlıurfa 3. İdare Mahkemesi, E.2024/115). Belediye, bu dosyada yürütmenin durdurulması isteminin reddedilmesi üzerine aktarımı ikinci kez istemiş; kanun yararına bozmaya konu dava bu ikinci işleme karşı açılmıştır.
+
+Tarihler birlikte okunduğunda sürecin kritik noktası görülmektedir. Bölge İdare Mahkemesi aktarma işlemine ilişkin istinaf başvurusunu 26 Şubat 2026'da kesin olarak reddetmiştir. Daire, zincirin ilk halkası olan tahakkuka ilişkin istinaf kararını bundan on dokuz gün sonra, 17 Mart 2026 tarihli ve E.2026/177, K.2026/945 sayılı kararıyla bozmuştur. Ödeme emrine ilişkin bozma kararı 14 Mayıs 2026 tarihli ve E.2026/1465, K.2026/1829 sayılıdır. Başka bir anlatımla, tahsilata ilişkin yargılama, dayanak işleme ilişkin yargılamadan önce kesinleşmiştir.
+
+## 4. Derece Mahkemelerinin Gerekçesi
+
+Şanlıurfa 3. İdare Mahkemesi davayı şu gerekçelerle reddetmiştir.
+
+- 6183 sayılı Kanun uyarınca ödeme emrinin tebliğine rağmen alacak ödenmezse haciz uygulanır ve haczedilen tutar alacaklı idarenin hesabına aktarılır.
+- Tahakkuka, ödeme emrine ve haciz bildirisine karşı açılan davalar reddedilmiştir. Haciz işlemi hakkında yürütmenin durdurulması veya iptal kararı bulunmadığı sürece hacze karşı dava açılmış olması tahsile engel değildir.
+- Alacağın kesinleşmediği veya vadesinin dolmadığı yönündeki iddialar ödeme emri aşamasında incelenebilecek iddialardır.
+- Teminat mektubu para veya para yerine geçen bir evrak niteliğinde değildir; belediyenin teminat mektubu karşılığında tahsilden vazgeçme zorunluluğu yoktur.
+
+Şirket, Dairenin 2022 yılına ait 2.295.759,45 TL tutarındaki saha dolabı tahakkukuna ilişkin 17 Mart 2025 tarihli ve E.2025/210, K.2025/1230 sayılı bozma kararını da dosyaya sunmuştur. Mahkeme, başka bir alacak kalemine ilişkin bu kararın görülmekte olan uyuşmazlıkta sonuç doğurmayacağı kanaatine varmıştır.
+
+Bölge İdare Mahkemesi kararı usul ve hukuka uygun bulmuş, istinaf başvurusunu 2577 sayılı İdari Yargılama Usulü Kanunu'nun (İYUK) 45 inci maddesinin üçüncü fıkrası uyarınca kesin olarak reddetmiştir.
+
+Bu gerekçe, kararların verildiği tarihteki dosya durumu bakımından kendi içinde tutarlıdır: dayanak işlemlere karşı açılan davalar reddedilmiş, yürütmenin durdurulması kararı verilmemiştir. Sorun, zincirin ilk halkasına ilişkin yargılamanın henüz sona ermemiş olmasından kaynaklanmaktadır.
+
+## 5. Danıştay'ın Değerlendirmesi
+
+### 5.1. Başvuru yolu
+
+İYUK m.51 uyarınca idare ve vergi mahkemeleri ile bölge idare mahkemelerinin kesin olarak verdiği kararlar ile istinaf veya temyiz incelemesinden geçmeden kesinleşen kararlardan, niteliği bakımından yürürlükteki hukuka aykırı bir sonucu ifade edenler, ilgili bakanlıkların göstereceği lüzum üzerine veya kendiliğinden Danıştay Başsavcısı tarafından kanun yararına temyiz edilebilir. Olayda Başsavcılık, hem şirketin hem belediyenin dilekçeleri üzerine konuyu incelemiştir.
+
+### 5.2. Başsavcının gerekçesi: kesinleşmemiş alacak
+
+Başsavcı sonuca alacağın kesinleşmemiş olmasından hareketle varmıştır. Düşünceye göre 6183 sayılı Kanun uyarınca ödeme emri düzenlenebilmesi için alacağın miktar ve borçlu yönünden netleşmesi, tahakkuk aşamasından geçerek kesinleşmesi ve vadesinde ödenmemiş olması gerekir; kesinleşme süreci tamamlanmamış alacak için cebren tahsil yoluna gidilemez. Tahakkuka ve ödeme emrine ilişkin davalar Dairenin bozma kararları nedeniyle derdest olduğundan, alacak tahsil edilebilir nitelik kazanmamıştır.
+
+### 5.3. Dairenin gerekçesi: dayanağın hukuka aykırılığı
+
+Daire farklı bir yol izlemiş ve tahakkuka ilişkin 17 Mart 2026 tarihli kendi bozma kararını esas almıştır. O karardaki hesap şöyledir.
+
+- Belediye tarifesinde 2021 yılı için metre başına 1,79 TL belirlenmiştir. Bu bedel 2022 için %79,89, 2023 için %97,72 oranındaki ÜFE artışlarıyla 6,39 TL'ye ulaşmıştır.
+- Yönetmelik'e göre 2023 yılı üst sınırı, 2014 yılı birim fiyatı olan 0,75 TL'nin her yıl ÜFE oranında artırılmasıyla 6,82 TL olarak hesaplanmaktadır. Belediyenin esas aldığı 6,39 TL bu sınırın altındadır ve birim bedelin tespitinde hukuka aykırılık yoktur.
+- Buna karşılık belediye birim bedeli önce 3 ile, ardından saha tespit raporundaki 65.610 metrelik kablo uzunluğuyla çarpmıştır. Yönetmelik'te bu yönde bir düzenleme bulunmadığı gibi, idare de hesabın neye dayandığını açıklamamıştır.
+
+Kararda yer alan verilerle yapılan basit bir hesap, çarpanın etkisini göstermektedir. 6,39 TL ile 65.610 metrenin çarpımı 419.247,90 TL'dir; üst sınır olan 6,82 TL uygulansa dahi tutar 447.460,20 TL'yi geçmemektedir. Tahakkuk ettirilen 1.257.743,70 TL'nin üçte ikisi, yani 838.495,80 TL, dayanağı gösterilmeyen çarpandan kaynaklanmaktadır. Daire doğru tutarı kendisi belirlememiş, tahakkukun bu hâliyle hukuka uygun olmadığını saptamakla yetinmiştir.
+
+Kanun yararına bozma kararındaki sonuç bu saptamaya dayanmaktadır. Aktarma işlemi 26 Ocak 2023 tarihli tahakkuka dayanılarak tesis edilmiştir. Dayanağın hukuka aykırılığı yargı kararıyla ortaya konulduğundan, aktarma işleminde hukuka uygunluk, istinaf başvurusunun reddine ilişkin Bölge İdare Mahkemesi kararında ise hukuki isabet bulunmamaktadır.
+
+### 5.4. İki gerekçe arasındaki fark
+
+Başsavcı ile Daire aynı sonuca varmış, ancak farklı gerekçelere dayanmıştır. Fark, kararın nasıl okunacağını belirlemektedir.
+
+Başsavcının gerekçesi daha geniştir: dayanak işleme ilişkin dava derdest olduğu sürece alacağın cebren tahsil edilemeyeceği sonucuna götürür. Bu sonuç İYUK m.27/1 ile birlikte okunduğunda tartışmaya açıktır; anılan hükme göre Danıştayda veya idare mahkemelerinde dava açılması, dava edilen işlemin yürütülmesini durdurmaz. Daire bu gerekçeyi benimsememiş, somut olayda tahakkukun hukuka aykırılığının yargı kararıyla saptanmış olmasına dayanmıştır.
+
+Karar bu nedenle "dava sürerken haciz uygulanamaz" biçiminde okunmamalıdır. Kararın ortaya koyduğu, dayanak işlemin hukuka aykırılığı saptandığında ona bağlı tahsil işlemlerinin de ayakta kalamayacağıdır. Yaklaşım, Danıştay Vergi Dava Daireleri Kurulunun 7 Haziran 2023 tarihli ve E.2022/52, K.2023/655 sayılı kararındaki ilkeyle aynı doğrultudadır: idari işlemin sebep unsuru sonradan ortadan kalkarsa işlem dayanaktan yoksun kalır ve hukuka uygunluk denetimi işlemin tesis edildiği tarihteki durumla sınırlı tutulamaz.
+
+Zamanlama da bu okumayı desteklemektedir. Bölge İdare Mahkemesi kararını verdiğinde tahakkuka ilişkin ret kararı henüz bozulmamıştı. Daire buna rağmen istinaf kararını isabetsiz bulmuştur. Zincirin son halkasına ilişkin kararın hukuka uygunluğu, ilk halkanın sonradan belli olan akıbetine göre değerlendirilmiştir.
+
+## 6. Kanun Yararına Bozmanın Sonuçları
+
+Kanun yararına bozma, kesinleşmiş kararın hukuki sonuçlarını ortadan kaldırmaz (İYUK m.51/2). Dairenin hüküm fıkrası da bozmanın "hükmün hukuki sonuçlarına etkili olmamak üzere" yapıldığını belirtmektedir. Aktarma işlemine karşı açılan davanın reddi kesin hüküm olarak varlığını sürdürmekte, şirket bu karara dayanarak haczedilen tutarın iadesini isteyememektedir. Kararın işlevi, Resmî Gazete'de yayımlanarak (m.51/3) aynı hukuki sorunun sonraki uyuşmazlıklarda doğru çözülmesini sağlamaktır.
+
+Şirket bakımından sonucu belirleyecek olan, bozma üzerine yeniden Bölge İdare Mahkemesinin önüne gelen tahakkuk ve ödeme emri davalarıdır. Bu davalar iptalle sonuçlanırsa idare, kararın gereklerine göre en geç otuz gün içinde işlem tesis etmek zorundadır (İYUK m.28/1). İptal kararı işlemi tesis edildiği tarihten itibaren ortadan kaldırdığından, iptal edilen tahakkuka dayanılarak tahsil edilmiş tutarın iadesi de kararın gerekleri arasındadır.
+
+Bu noktada Anayasa Mahkemesinin 10 Temmuz 2013 tarihli ve E.2012/107, K.2013/90 sayılı kararı hatırlanmalıdır. İYUK m.28/1'de yer alan ve haciz veya ihtiyati haciz uygulamalarıyla ilgili davalarda verilen kararların ancak kesinleştikten sonra uygulanmasını öngören cümle bu kararla iptal edilmiştir. Hacze ilişkin iptal ve yürütmenin durdurulması kararları da diğer kararlar gibi kesinleşme beklenmeksizin uygulanır.
+
+Kesinleşen ret kararı bakımından akla gelebilecek yol yargılamanın yenilenmesidir. İYUK m.53/1 (c) bendi, karara esas alınan bir ilam hükmünün kesinleşen bir mahkeme kararıyla bozularak ortadan kalkmasını yenileme sebebi saymaktadır; süre, sebebin istemde bulunan yönünden gerçekleştiği tarihi izleyen günden başlamak üzere altmış gündür (m.53/3). Aktarma davasındaki ret kararı, tahakkuka ve ödeme emrine ilişkin ret kararlarına dayanmıştır. Bu kararların akıbetine göre anılan bendin koşullarının oluşup oluşmadığı ayrıca değerlendirilmesi gereken bir sorudur; Daire kararında bu konu ele alınmamıştır.
+
+## 7. Kararda İncelenmeyen Soru: Teminat Mektubu
+
+İlk derece mahkemesi, teminat mektubunun para veya para yerine geçen bir evrak niteliğinde olmadığını, bu nedenle belediyenin teminat mektubu karşılığında tahsilden vazgeçmek zorunda bulunmadığını belirtmiştir. Daire bu konuyu incelememiştir. İfade Danıştay'ın görüşü olarak aktarılamaz; konu açık kalmıştır.
+
+Soru iki ayrı düzlemde ele alınmalıdır.
+
+Birincisi mektubun niteliğidir. 6183 sayılı Kanun m.10, teminat olarak kabul edilecek değerleri saymaktadır. İlk sırada para, ikinci sırada bankalar tarafından verilen süresiz ve şartsız teminat mektupları ile sigorta şirketlerinin süresiz ve şartsız kefalet senetleri yer almaktadır (7417 sayılı Kanun'la değişik bent). Kanun'un kendi sisteminde teminat mektubu paradan hemen sonra gelen güvencedir. Mahkemenin mektubun niteliğine ilişkin ifadesi bu hükümle birlikte okunduğunda tartışmaya açıktır.
+
+İkincisi idarenin yükümlülüğüdür. Kanun, teminatın hacze etkisini belirli hâllerle sınırlı olarak düzenlemiştir. Borçlu teminat gösterdiğinde ihtiyati haciz kaldırılır (m.16). Tecilde alacak kural olarak teminat karşılığında ertelenir (m.48). Kesin haczin teminat karşılığında kaldırılmasını idare bakımından zorunlu kılan genel bir hüküm ise Kanun'da yer almamaktadır. 2018'de eklenen m.74/A yalnızca Hazine ve Maliye Bakanlığına bağlı tahsil dairelerince haczedilen menkul ve gayrimenkul mallara ilişkindir ve ödeme koşuluna bağlıdır. Bu çerçevede mahkemenin vardığı sonuç, gerekçesindeki niteleme tartışmalı olsa da, Kanun'un sistemiyle bağdaştırılabilir.
+
+Uygulama bakımından çıkan sonuç, teminat mektubunun asıl işlevini idare önünde değil mahkeme önünde göreceğidir. Yürütmenin durdurulması kararları teminat karşılığında verilir; durumun gereklerine göre teminat aranmayabilir (İYUK m.27/6). Bloke edilen tutarın aktarılmasının durdurulması istenirken teminat mektubu sunulmasının önerilmesi, kamu alacağının güvencesiz kalacağı yönündeki kaygıyı karşılar ve parayı hesapta tutmanın gerekçesini güçlendirir. Teminat mektubu [tecil ve taksitlendirme](blog:kamu-borclarinin-tecili-ve-taksitlendirilmesi-6183-m48) başvurusunda da kullanılabilir; ancak tecil ayrı koşullara bağlı ve idarenin takdirinde olan bir imkândır.
+
+## 8. Uygulamaya Etkiler
+
+Borçlu şirketler bakımından karardan şu sonuçlar çıkarılabilir.
+
+- Her işlem ayrı dava konusudur. Tahakkuk, ödeme emri, haciz ve aktarma talebi ayrı ayrı dava edilmiş, davalar farklı mahkemelerde görülmüştür. Ödeme emrine karşı dava süresi tebliğden itibaren on beş gündür ve bu aşamada ileri sürülebilecek itirazlar sınırlıdır: böyle bir borcun bulunmadığı, borcun kısmen ödendiği veya zamanaşımına uğradığı (6183 sayılı Kanun m.58). Tahakkuka yönelik esaslı itirazların yeri tahakkuk davasıdır.
+- Dava açılması tahsili durdurmaz. Vergi mahkemelerinde tarhiyata karşı açılan davalar tahsil işlemlerini kendiliğinden durdurur (İYUK m.27/4). İdare mahkemesinin görevine giren belediye ücretlerinde bu kural işlemez; yürütmenin durdurulması ayrıca istenmelidir (m.27/1, m.27/2). İstem reddedilirse, davanın reddine ilişkin karara karşı istinaf veya temyiz yoluna başvurulurken yeniden ileri sürülebilir (m.52/1).
+- Tahakkuk hesabının her unsuru denetlenmelidir. Olayda birim fiyat üst sınırın altındadır ve birim bedelin tespitinde hukuka aykırılık görülmemiştir. Tahakkuk, dayanağı gösterilmeyen tek bir çarpan nedeniyle hukuka aykırı bulunmuştur. Birim fiyat, endeks, ölçüm ve çarpanların her birinin mevzuattaki karşılığı ayrı ayrı sorulmalıdır.
+- Kanun yararına bozma kararı emsal olarak ileri sürülebilir, ancak kesinleşmiş hükmü değiştirmez. Koruma, karar kesinleşmeden önce sağlanmalıdır.
+- Yürütmenin durdurulması kararı alındığında, kararın hesabın bulunduğu bankaya da gecikmeksizin ulaştırılması uygulamada önem taşır.
+
+Alacaklı idareler bakımından da iki sonuç vardır.
+
+- Birim bedelin üst sınırın altında kalması tahakkuku tek başına hukuka uygun kılmaz. Hesapta kullanılan her çarpanın dayanağı gösterilebilmelidir.
+- Dayanak işleme ilişkin dava kanun yolunda iken tahsilatın tamamlanması, davanın idare aleyhine sonuçlanması hâlinde iade yükümlülüğü doğurur.
+
+## 9. Sonuç
+
+Daire, hukuka aykırı bir tahakkuka dayanan aktarma işleminin hukuka uygun sayılamayacağını saptamış, aksi yöndeki kesin istinaf kararını kanun yararına bozmuştur. Gerekçe alacağın kesinleşmemiş olmasına değil, dayanak işlemin hukuka aykırılığının yargı kararıyla ortaya konulmuş olmasına dayanmaktadır.
+
+Kararın gösterdiği asıl güçlük zamanlamadır. Tahsilata ilişkin yargılama, tahakkuka ilişkin yargılamadan önce kesinleşmiş; tahakkukun hukuka aykırılığı saptandığında idarenin tahsilatı tamamlamasının önünde yargısal bir engel kalmamıştı. Kanun yararına bozma bu sonucu geri almamaktadır. Benzer durumdaki borçlu için belirleyici olan, tahakkuk davasının sonucu ve bu sonuç alınana kadar yürütmenin durdurulmasının sağlanıp sağlanamadığıdır. Teminat mektubunun bu süreçteki yeri ise Danıştay'ın önüne gelmeyi bekleyen bir sorudur.
+
+## Kaynakça
+
+- Danıştay Onüçüncü Dairesi, 29.09.2026 tarihli ve E.2026/4229, K.2026/2907 sayılı Karar, Resmî Gazete 24.12.2026, Sayı: 33470.
+- Danıştay Onüçüncü Dairesi, 17.03.2026 tarihli ve E.2026/177, K.2026/945 sayılı Karar; 14.05.2026 tarihli ve E.2026/1465, K.2026/1829 sayılı Karar; 17.03.2025 tarihli ve E.2025/210, K.2025/1230 sayılı Karar (anılan Resmî Gazete'de yayımlanan kararda aktarıldığı biçimiyle).
+- Danıştay Vergi Dava Daireleri Kurulu, 07.06.2023 tarihli ve E.2022/52, K.2023/655 sayılı Karar.
+- Anayasa Mahkemesi, 10.07.2013 tarihli ve E.2012/107, K.2013/90 sayılı Karar, Resmî Gazete 22.11.2013, Sayı: 28829.
+- 2577 sayılı İdari Yargılama Usulü Kanunu m.27, m.28, m.45, m.51, m.52 ve m.53.
+- 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun m.10, m.16, m.48, m.55, m.58, m.74/A ve m.79.
+- 5809 sayılı Elektronik Haberleşme Kanunu m.3, m.22, m.23 ve m.25.
+- 2464 sayılı Belediye Gelirleri Kanunu m.97.
+- Sabit ve Mobil Haberleşme Altyapısı veya Şebekelerinde Kullanılan Her Türlü Kablo ve Benzeri Gerecin Taşınmazlardan Geçirilmesine İlişkin Yönetmelik, Resmî Gazete 27.12.2012, Sayı: 28510.
+- Bak, B. (2018). "Özel Bir Zorunlu Mecra Geçirme İrtifakı Olarak Elektronik Haberleşme Hukukunda Geçiş Hakkı", Ankara Üniversitesi Hukuk Fakültesi Dergisi, 67(4), 657-695.`,
+  },
+  {
     slug: "anayasa-mahkemesinin-kripto-varlik-karari-spk-duzenleme-ve-erisim-engeli-yetkileri",
     date: "2026-12-18",
     category: "sermaye-piyasasi",
